@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>EarlyWarn - Architecture</title>
+<style>body{font-family:Inter,system-ui,sans-serif;background:#f8fafc;margin:0;padding:24px;color:#1e293b}.box{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px;max-width:1300px}</style></head>
+<body><div class="box">
+<svg viewBox="0 0 1300 760" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#475569"/></marker></defs>
+<rect width="1300" height="760" fill="#ffffff"/>
+<text x="20" y="34" font-size="22" font-weight="700" fill="#1e293b">EarlyWarn – AI Academic Early Warning: System Architecture</text>
+<text x="20" y="56" font-size="13" fill="#64748b">Data → 10 analysed factors → AI engine (trend + peer ML + explainable rules + GenAI) → 12 faculty features → Faculty decides</text>
+
+<text x="20" y="92" font-weight="700" font-size="14" fill="#4f46e5">1. DATA</text>
+<text x="230" y="92" font-weight="700" font-size="14" fill="#4f46e5">2. FACTOR ENGINE (10 factors)</text>
+<text x="500" y="92" font-weight="700" font-size="14" fill="#4f46e5">3. AI ENGINE (FastAPI + pandas + scikit-learn)</text>
+<text x="960" y="92" font-weight="700" font-size="14" fill="#4f46e5">4. FACULTY DASHBOARD (12 features)</text>
+
+<g font-size="12">
+<rect x="20" y="105" width="180" height="56" rx="8" fill="#eef2ff" stroke="#6366f1"/><text x="32" y="128" font-weight="700" font-size="13">students.csv</text><text x="32" y="147" fill="#475569">branch, semester, SGPA</text>
+<rect x="20" y="175" width="180" height="56" rx="8" fill="#eef2ff" stroke="#6366f1"/><text x="32" y="198" font-weight="700" font-size="13">attendance.csv</text><text x="32" y="217" fill="#475569">subject-wise, weekly</text>
+<rect x="20" y="245" width="180" height="66" rx="8" fill="#eef2ff" stroke="#6366f1"/><text x="32" y="268" font-weight="700" font-size="13">progress.csv</text><text x="32" y="285" fill="#475569">assignments (late/missed),</text><text x="32" y="300" fill="#475569">quiz, lab, internal</text>
+<rect x="20" y="335" width="180" height="56" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="4"/><text x="32" y="358" fill="#475569">Synthetic generator</text><text x="32" y="376" fill="#475569">UCI / OULAD-style schema</text>
+<line x1="110" y1="335" x2="110" y2="314" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="20" y="410" width="180" height="56" rx="8" fill="#f0fdfa" stroke="#14b8a6"/><text x="32" y="433" font-weight="700" font-size="13">Student self-assessment</text><text x="32" y="451" fill="#475569">voluntary context input</text>
+
+<rect x="230" y="105" width="230" height="361" rx="8" fill="#ecfeff" stroke="#0891b2"/>
+<text x="244" y="128" fill="#0e7490" font-weight="700">Per student, per subject (pandas)</text>
+<text x="244" y="156">1. Attendance % (overall + subject)</text>
+<text x="244" y="182">2. Attendance decline (slope)</text>
+<text x="244" y="208">3. Assignment completion</text>
+<text x="244" y="234">4. Submission trend (late/missed)</text>
+<text x="244" y="260">5. Quiz performance</text>
+<text x="244" y="286">6. Quiz performance trend</text>
+<text x="244" y="312">7. Laboratory completion</text>
+<text x="244" y="338">8. Internal assessment</text>
+<text x="244" y="364">9. Subject-wise performance</text>
+<text x="244" y="390">10. Academic consistency (std dev)</text>
+<text x="244" y="420" fill="#475569">+ data coverage (weeks, items)</text>
+<text x="244" y="440" fill="#475569">+ week-by-week replay</text>
+
+<line x1="200" y1="133" x2="228" y2="150" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="200" y1="203" x2="228" y2="210" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="200" y1="278" x2="228" y2="278" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+
+<rect x="500" y="105" width="420" height="52" rx="8" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="514" y="127" font-weight="700" font-size="13">① Insufficient-evidence gate</text><text x="514" y="146" fill="#475569">&lt; 6 weeks or &lt; 6 graded items → "Insufficient data", no alert</text>
+<rect x="500" y="172" width="200" height="72" rx="8" fill="#fff" stroke="#64748b"/>
+<text x="512" y="195" font-weight="700" font-size="13">② Trend model</text><text x="512" y="214" fill="#475569">Linear regression slope</text><text x="512" y="231" fill="#475569">(numpy) on att. &amp; quiz</text>
+<rect x="720" y="172" width="200" height="72" rx="8" fill="#fff" stroke="#64748b"/>
+<text x="732" y="195" font-weight="700" font-size="13">③ Peer ML</text><text x="732" y="214" fill="#475569">Isolation Forest per</text><text x="732" y="231" fill="#475569">branch + semester cohort</text>
+<rect x="500" y="260" width="420" height="72" rx="8" fill="#fee2e2" stroke="#e11d48"/>
+<text x="514" y="283" font-weight="700" font-size="13">④ Explainable decision rules + confidence</text><text x="514" y="302" fill="#475569">points per factor with evidence sentence; alert needs ≥45 pts</text><text x="514" y="319" fill="#475569">AND ≥2 independent factors (never attendance alone)</text>
+<rect x="500" y="348" width="200" height="72" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+<text x="512" y="371" font-weight="700" font-size="13">⑤ Simulation engine</text><text x="512" y="390" fill="#475569">Digital Twin what-if,</text><text x="512" y="407" fill="#475569">timeline replay, roadmap</text>
+<rect x="720" y="348" width="200" height="72" rx="8" fill="#f3e8ff" stroke="#9333ea"/>
+<text x="732" y="371" font-weight="700" font-size="13">⑥ GenAI (Groq LLM)</text><text x="732" y="390" fill="#475569">GPT-OSS 120B, auto-selected;</text><text x="732" y="407" fill="#475569">evidence-only + fallback</text>
+<line x1="460" y1="270" x2="498" y2="135" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="600" y1="157" x2="600" y2="170" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="820" y1="157" x2="820" y2="170" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="600" y1="244" x2="640" y2="258" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="820" y1="244" x2="780" y2="258" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="600" y1="332" x2="600" y2="346" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="820" y1="332" x2="820" y2="346" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M110,466 L110,484 L482,484 L482,395 L498,395" fill="none" stroke="#14b8a6" stroke-width="1.6" stroke-dasharray="4" marker-end="url(#a)"/>
+
+<rect x="960" y="105" width="320" height="452" rx="8" fill="#eef2ff" stroke="#6366f1"/>
+<text x="974" y="128" fill="#475569">HTML + Tailwind + Chart.js</text>
+<text x="974" y="158">1. Academic Digital Twin (what-if)</text>
+<text x="974" y="186">2. Subject-wise Root Cause Detection</text>
+<text x="974" y="214">3. Early Warning Timeline</text>
+<text x="974" y="242">4. Explainable AI (evidence per factor)</text>
+<text x="974" y="270">5. Personalized Recovery Roadmap</text>
+<text x="974" y="298">6. Intervention Effectiveness Tracker</text>
+<text x="974" y="326">7. AI Academic Assistant (NL Q&amp;A)</text>
+<text x="974" y="354">8. Student Self-Assessment</text>
+<text x="974" y="382">9. Peer Learning Recommendation</text>
+<text x="974" y="410">10. Smart Workload Detector</text>
+<text x="974" y="438">11. Smart Alert Prioritization</text>
+<text x="974" y="466">12. Insufficient Evidence Detection</text>
+<text x="974" y="500" fill="#475569">+ run on ALL students → CSV report</text>
+<text x="974" y="520" fill="#475569">+ confidence level per alert</text>
+<line x1="920" y1="296" x2="958" y2="296" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="920" y1="384" x2="958" y2="384" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+
+<rect x="500" y="590" width="780" height="66" rx="8" fill="#1e293b"/>
+<text x="520" y="618" font-weight="700" font-size="14" fill="#ffffff">Faculty decision – human in the loop</text>
+<text x="520" y="640" fill="#cbd5e1">Support planned / Reviewed / Not needed → baseline saved → Intervention Tracker measures change. AI suggests, faculty decides.</text>
+<line x1="1120" y1="557" x2="1120" y2="588" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M500,623 L470,623 L470,330 L462,330" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4" marker-end="url(#a)"/>
+<text x="500" y="455" fill="#64748b">feedback loop: decisions + new weekly data</text>
+<text x="500" y="473" fill="#64748b">re-run the engine (POST /api/reload)</text>
+
+<text x="20" y="700" fill="#475569">REST API: /api/summary · /api/students · /api/students/{id} · /what-if · /review · /self-report · /api/priority-queue · /api/workload · /api/interventions · /api/ask · /api/test-all</text>
+<text x="20" y="722" fill="#475569">Tech: Python 3 · FastAPI · pandas · NumPy · scikit-learn · Groq LLM API (GPT-OSS 120B) · HTML / Tailwind / Chart.js</text>
+</g>
+</svg></div></body></html>

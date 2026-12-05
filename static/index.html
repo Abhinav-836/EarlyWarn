@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EarlyWarn - Academic Early Warning</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>body{font-family:Inter,system-ui,sans-serif}.pill{padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.tab{padding:8px 14px;border-radius:8px;font-size:14px;cursor:pointer}.tab.on{background:#4f46e5;color:#fff}.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<header class="bg-white border-b px-6 py-4 flex items-center justify-between flex-wrap gap-3">
+  <div>
+    <h1 class="text-xl font-bold">EarlyWarn <span class="text-indigo-600">· AI Academic Early Warning</span></h1>
+    <p class="text-sm text-slate-500">AI suggests support. Faculty decides. No labels, no disciplinary use.</p>
+  </div>
+  <div class="flex gap-2 items-center">
+    <span id="llmBadge" class="pill"></span>
+    <a href="/architecture" target="_blank" class="px-3 py-2 text-sm rounded border bg-white hover:bg-slate-100">Architecture</a>
+    <a href="/api/test-all" class="px-3 py-2 text-sm rounded bg-indigo-600 text-white hover:bg-indigo-700">Run on all students ⬇ CSV</a>
+  </div>
+</header>
+
+<main class="p-6 grid gap-6">
+  <section id="cards" class="grid grid-cols-2 md:grid-cols-6 gap-4"></section>
+
+  <nav class="flex gap-2 flex-wrap">
+    <span class="tab on" data-t="students">Students</span>
+    <span class="tab" data-t="priority">Priority queue</span>
+    <span class="tab" data-t="assistant">AI Assistant</span>
+    <span class="tab" data-t="workload">Workload detector</span>
+    <span class="tab" data-t="interventions">Intervention tracker</span>
+  </nav>
+
+  <!-- STUDENTS -->
+  <section id="t-students" class="grid md:grid-cols-5 gap-6">
+    <div class="md:col-span-2 card">
+      <div class="p-4 border-b flex gap-2 flex-wrap items-center">
+        <select id="fStatus" class="border rounded px-2 py-1 text-sm">
+          <option value="">All statuses</option><option value="SUPPORT_SUGGESTED">Support suggested</option>
+          <option value="WATCH">Watch</option><option value="INSUFFICIENT_DATA">Insufficient data</option><option value="OK">OK</option>
+        </select>
+        <select id="fBranch" class="border rounded px-2 py-1 text-sm">
+          <option value="">All branches</option><option>CSE</option><option>ECE</option><option>ME</option>
+        </select>
+        <input id="search" placeholder="Search ID…" class="border rounded px-2 py-1 text-sm w-28">
+      </div>
+      <div id="list" class="max-h-[900px] overflow-y-auto divide-y"></div>
+    </div>
+    <div id="detail" class="md:col-span-3 card p-6">
+      <p class="text-slate-400">Select a student to see their academic progress and the evidence behind any recommendation.</p>
+    </div>
+  </section>
+
+  <!-- PRIORITY -->
+  <section id="t-priority" class="card p-5 hidden">
+    <h3 class="font-semibold mb-1">Smart Alert Prioritization – who to review first</h3>
+    <p class="text-sm text-slate-500 mb-3">Priority = severity × confidence + urgency (recent decline). Reviewed students leave the queue.</p>
+    <div id="pq"></div>
+  </section>
+
+  <!-- ASSISTANT -->
+  <section id="t-assistant" class="card p-5 hidden">
+    <h3 class="font-semibold mb-1">AI Academic Assistant</h3>
+    <p class="text-sm text-slate-500 mb-3">Ask in plain English. Answers come only from the computed student data.</p>
+    <div class="flex gap-2 flex-wrap mb-3 text-sm">
+      <button class="ex border rounded px-2 py-1" >Which CSE students need support and why?</button>
+      <button class="ex border rounded px-2 py-1">Who is struggling in DBMS?</button>
+      <button class="ex border rounded px-2 py-1">Which students have declining attendance but good quiz scores?</button>
+    </div>
+    <div class="flex gap-2"><input id="q" class="border rounded px-3 py-2 flex-1" placeholder="Ask about your students…">
+      <button id="askBtn" class="px-4 py-2 rounded bg-indigo-600 text-white">Ask</button></div>
+    <div id="answer" class="mt-4 text-sm whitespace-pre-wrap bg-slate-50 rounded p-4 hidden"></div>
+  </section>
+
+  <!-- WORKLOAD -->
+  <section id="t-workload" class="card p-5 hidden">
+    <h3 class="font-semibold mb-1">Smart Workload Detector</h3>
+    <p class="text-sm text-slate-500 mb-3">Weeks where deadlines cluster for a cohort — and whether submissions suffered that week.</p>
+    <div id="wl"></div>
+  </section>
+
+  <!-- INTERVENTIONS -->
+  <section id="t-interventions" class="card p-5 hidden">
+    <h3 class="font-semibold mb-1">Intervention Effectiveness Tracker</h3>
+    <p class="text-sm text-slate-500 mb-3">Baseline captured when faculty acts; compared with current indicators as new data arrives.</p>
+    <div id="iv"></div>
+  </section>
+
+  <section class="card p-5">
+    <h3 class="font-semibold mb-2">Assumptions we made</h3>
+    <ul id="assumptions" class="list-disc pl-5 text-sm text-slate-600 space-y-1"></ul>
+  </section>
+</main>
+
+<script>
+const LABEL={SUPPORT_SUGGESTED:"Support suggested",WATCH:"Watch",OK:"OK",INSUFFICIENT_DATA:"Insufficient data"};
+const COLOR={SUPPORT_SUGGESTED:"bg-rose-100 text-rose-700",WATCH:"bg-amber-100 text-amber-700",OK:"bg-emerald-100 text-emerald-700",INSUFFICIENT_DATA:"bg-slate-200 text-slate-600"};
+const CONF={High:"bg-indigo-100 text-indigo-700",Medium:"bg-sky-100 text-sky-700",Low:"bg-slate-100 text-slate-600"};
+const pct=v=>v==null?'–':Math.round(v*100)+'%';
+let all=[],charts=[],cur=null;
+
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+  ['students','priority','assistant','workload','interventions'].forEach(n=>document.getElementById('t-'+n).classList.toggle('hidden',n!==t.dataset.t));
+  ({priority:loadPQ,workload:loadWL,interventions:loadIV})[t.dataset.t]?.();
+});
+
+async function init(){
+  const s=await (await fetch('/api/summary')).json(),c=s.counts;
+  llmBadge.textContent=s.llm?'GenAI: Groq connected':'GenAI: template mode';llmBadge.className='pill '+(s.llm?'bg-emerald-100 text-emerald-700':'bg-slate-200');
+  const card=(t,v,cls,st)=>`<button onclick="setStatus('${st}')" class="text-left card p-4 hover:shadow"><div class="text-sm text-slate-500">${t}</div><div class="text-3xl font-bold ${cls}">${v}</div></button>`;
+  cards.innerHTML=card('Students analysed',s.total,'','')+card('Support suggested',c.SUPPORT_SUGGESTED,'text-rose-600','SUPPORT_SUGGESTED')+
+    card('Watch',c.WATCH,'text-amber-600','WATCH')+card('OK',c.OK,'text-emerald-600','OK')+
+    card('Insufficient data (no alert)',c.INSUFFICIENT_DATA,'text-slate-500','INSUFFICIENT_DATA')+
+    `<div class="card p-4"><div class="text-sm text-slate-500">Avg. early-warning lead</div><div class="text-3xl font-bold text-indigo-600">${s.avg_lead_weeks??'–'} wks</div><div class="text-xs text-slate-400">first signal → today</div></div>`;
+  assumptions.innerHTML=s.assumptions.map(a=>`<li>${a}</li>`).join('');
+  loadList();
+}
+function setStatus(s){document.querySelector('[data-t=students]').click();fStatus.value=s;loadList();}
+async function loadList(){
+  all=await (await fetch(`/api/students?${fStatus.value?'status='+fStatus.value+'&':''}${fBranch.value?'branch='+fBranch.value:''}`)).json();renderList();
+}
+function renderList(){
+  const q=search.value.trim().toUpperCase();
+  list.innerHTML=all.filter(r=>!q||r.student_id.includes(q)).map(r=>`
+    <div onclick="show('${r.student_id}')" class="p-3 cursor-pointer hover:bg-indigo-50">
+      <div class="flex justify-between items-center gap-2">
+        <span class="font-semibold">${r.student_id} <span class="text-xs text-slate-400">${r.branch} · Sem ${r.semester}</span></span>
+        <span class="flex gap-1">${r.confidence&&r.status!=='OK'?`<span class="pill ${CONF[r.confidence]}">${r.confidence}</span>`:''}
+        <span class="pill ${COLOR[r.status]}">${LABEL[r.status]}${r.score!=null&&r.status!=='OK'?' · '+r.score:''}</span></span>
+      </div>
+      <div class="text-xs text-slate-500 mt-1 truncate">${r.top_factor}</div>
+      ${r.review?`<div class="text-xs text-indigo-600 mt-1">✔ Faculty: ${r.review.decision.replace('_',' ')}</div>`:''}
+      ${r.self_report?`<div class="text-xs text-teal-600">✉ Student self-assessment received</div>`:''}
+    </div>`).join('')||'<p class="p-4 text-slate-400">No students.</p>';
+}
+
+async function show(id){
+  cur=id;const r=await (await fetch('/api/students/'+id)).json(),f=r.features;
+  charts.forEach(c=>c.destroy());charts=[];
+  const TLC={SUPPORT_SUGGESTED:'bg-rose-500',WATCH:'bg-amber-400',OK:'bg-emerald-400',INSUFFICIENT_DATA:'bg-slate-300'};
+  detail.innerHTML=`
+  <div class="flex justify-between items-start gap-2">
+    <div><h2 class="text-2xl font-bold">${r.student_id}</h2>
+      <p class="text-sm text-slate-500">${r.branch} · Semester ${r.semester} · Section ${r.section} · Previous SGPA ${r.prev_sgpa}</p></div>
+    <div class="flex gap-1 flex-wrap justify-end">${r.confidence?`<span class="pill ${CONF[r.confidence]}">Confidence: ${r.confidence}</span>`:''}
+      <span class="pill ${COLOR[r.status]}">${LABEL[r.status]}${r.score!=null?' · '+r.score+'/100':''}</span></div>
+  </div>
+  <p class="mt-2 text-sm text-slate-600"><b>Why:</b> ${r.reason}</p>
+
+  <div class="grid grid-cols-3 md:grid-cols-6 gap-2 mt-4 text-center">
+    ${[['Attendance',pct(f.att_overall)],['Recent att.',pct(f.att_recent)],['Assignments',`${f.asg_completed}✓ ${f.asg_late}⏱ ${f.asg_missed}✗`],
+       ['Quiz avg',pct(f.quiz_avg)],['Labs done',pct(f.lab_rate)],['Internals',pct(f.internal_pct)]]
+      .map(([k,v])=>`<div class="bg-slate-50 rounded-lg p-2"><div class="text-xs text-slate-500">${k}</div><div class="font-bold text-sm">${v}</div></div>`).join('')}
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4 mt-4">
+    <div><h4 class="text-sm font-semibold mb-1">Weekly attendance %</h4><canvas id="c1" height="150"></canvas></div>
+    <div><h4 class="text-sm font-semibold mb-1">Quiz score % over time</h4><canvas id="c2" height="150"></canvas></div>
+  </div>
+
+  ${r.timeline?.length?`
+  <h3 class="font-semibold mt-5 mb-1">Early Warning Timeline</h3>
+  <p class="text-xs text-slate-500 mb-2">Engine re-run as if it were each week (no future data). ${r.first_signal?`<b>First signal in week ${r.first_signal.week}</b>: ${r.first_signal.signals.join(', ')}`:'No signal so far.'}</p>
+  <div class="flex gap-1">${r.timeline.map(t=>`<div title="${t.signals.join(', ')||'no signals'}" class="flex-1 text-center"><div class="h-6 rounded ${TLC[t.status]}"></div><div class="text-xs text-slate-500">W${t.week}</div></div>`).join('')}</div>`:''}
+
+  <h3 class="font-semibold mt-5 mb-2">Subject-wise Root Cause</h3>
+  <table class="w-full text-sm"><tr class="text-left text-slate-500"><th>Subject</th><th>Attendance</th><th>Quiz</th><th>Submissions</th><th>Health</th></tr>
+  ${f.subjects.map((s,i)=>`<tr class="${i===0&&r.factors.length?'bg-rose-50 font-semibold':''}"><td class="py-1">${s.subject}${i===0&&r.factors.length?' ← weakest':''}</td><td>${pct(s.attendance)}</td><td>${pct(s.quiz)}</td><td>${pct(s.submission)}</td><td>${pct(s.health)}</td></tr>`).join('')}</table>
+
+  ${r.factors.length?`
+  <h3 class="font-semibold mt-5 mb-2">Explainable AI – what contributed</h3>
+  <div class="space-y-2">${r.factors.map(x=>`
+    <div class="border rounded-lg p-3"><div class="flex justify-between"><b>${x.name}</b><span class="text-sm text-slate-500">+${x.points} pts</span></div>
+      <div class="text-sm text-slate-700">${x.evidence}</div><div class="text-sm text-indigo-700 mt-1">→ ${x.action}</div></div>`).join('')}</div>`:''}
+
+  ${r.roadmap?.length?`
+  <h3 class="font-semibold mt-5 mb-2">Personalized Recovery Roadmap</h3>
+  <div class="grid md:grid-cols-4 gap-2">${r.roadmap.map(w=>`<div class="bg-emerald-50 rounded-lg p-3 text-sm"><div class="font-bold text-emerald-700">Week ${w.week}</div><div class="font-semibold">${w.goal}</div><div class="text-slate-600 mt-1">${w.target}</div></div>`).join('')}</div>`:''}
+
+  ${r.peer_learning?.peers?.length?`
+  <h3 class="font-semibold mt-5 mb-2">Peer Learning Recommendation – ${r.peer_learning.subject}</h3>
+  <div class="flex gap-2 flex-wrap">${r.peer_learning.peers.map(p=>`<span class="pill bg-teal-100 text-teal-700">${p.student_id} · Sec ${p.section} · quiz ${p.quiz_avg}%</span>`).join('')}</div>`:''}
+
+  ${r.status!=='INSUFFICIENT_DATA'?`
+  <h3 class="font-semibold mt-5 mb-2">Academic Digital Twin – what if…</h3>
+  <div class="bg-slate-50 rounded-lg p-4 text-sm grid md:grid-cols-2 gap-3">
+    <label>Attendance next weeks: <b id="vA">90%</b><input id="wA" type="range" min="40" max="100" value="90" class="w-full" oninput="vA.textContent=this.value+'%'"></label>
+    <label>Quiz score next weeks: <b id="vQ">70%</b><input id="wQ" type="range" min="20" max="100" value="70" class="w-full" oninput="vQ.textContent=this.value+'%'"></label>
+    <label><input id="wS" type="checkbox" checked> Submits every assignment on time</label>
+    <label><input id="wL" type="checkbox" checked> Completes pending labs</label>
+    <label>Weeks to simulate: <select id="wW" class="border rounded px-1"><option>2</option><option>3</option><option selected>4</option><option>6</option></select></label>
+    <button onclick="twin('${r.student_id}')" class="px-3 py-2 rounded bg-slate-800 text-white">Simulate</button>
+    <div id="twinOut" class="md:col-span-2"></div>
+  </div>`:''}
+
+  <h3 class="font-semibold mt-5 mb-1">Note for faculty ${r.note&&!r.note.includes('This is a suggestion')?'<span class="pill bg-emerald-100 text-emerald-700">GenAI</span>':''}</h3>
+  <p class="text-sm bg-indigo-50 rounded-lg p-3">${r.note}</p>
+
+  <h3 class="font-semibold mt-5 mb-2">Student Self-Assessment (voluntary – adds context, never changes the score)</h3>
+  ${(r.self_reports||[]).map(s=>`<div class="text-sm bg-teal-50 rounded p-2 mb-1"><b>${s.category}</b> · ${s.at}: ${s.text}</div>`).join('')}
+  <div class="flex gap-2 flex-wrap text-sm"><select id="srC" class="border rounded px-2"><option>Subject difficulty</option><option>Health</option><option>Family / personal</option><option>Workload</option><option>Travel / hostel</option><option>Other</option></select>
+    <input id="srT" class="border rounded px-2 py-1 flex-1" placeholder="Student's own words (optional)"><button onclick="selfRep('${r.student_id}')" class="px-3 py-1 rounded border">Submit</button></div>
+
+  <h3 class="font-semibold mt-5 mb-2">Faculty decision ${r.review?`<span class="text-sm text-indigo-600">(saved: ${r.review.decision.replace('_',' ')})</span>`:''}</h3>
+  <div class="flex gap-2 flex-wrap">
+    <button onclick="decide('${r.student_id}','support_planned')" class="px-3 py-2 rounded bg-indigo-600 text-white text-sm">Support planned</button>
+    <button onclick="decide('${r.student_id}','reviewed')" class="px-3 py-2 rounded border text-sm">Reviewed – monitor</button>
+    <button onclick="decide('${r.student_id}','not_needed')" class="px-3 py-2 rounded border text-sm">Not needed</button>
+  </div>`;
+  const mk=(id,data,color)=>charts.push(new Chart(document.getElementById(id),{type:'line',
+    data:{labels:data.map(d=>'W'+d.week),datasets:[{data:data.map(d=>d.pct),borderColor:color,backgroundColor:color+'22',fill:true,tension:.3}]},
+    options:{plugins:{legend:{display:false}},scales:{y:{min:0,max:100}}}}));
+  mk('c1',f.weekly_att,'#4f46e5');mk('c2',f.weekly_quiz,'#0891b2');
+}
+
+async function twin(id){
+  twinOut.innerHTML='Simulating…';
+  const body={attendance:wA.value/100,quiz:wQ.value/100,submit_all:wS.checked,labs_done:wL.checked,weeks:+wW.value};
+  const r=await (await fetch(`/api/students/${id}/what-if`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})).json();
+  twinOut.innerHTML=`<div class="flex items-center gap-3 mt-2 flex-wrap">
+    <span class="pill ${COLOR[r.before.status]}">Now: ${LABEL[r.before.status]} · ${r.before.score}</span> →
+    <span class="pill ${COLOR[r.after.status]}">After ${body.weeks} wks: ${LABEL[r.after.status]} · ${r.after.score}</span>
+    <span class="text-slate-600">${r.weeks_to_ok?`All recoverable factors cleared in <b>${r.weeks_to_ok} week(s)</b> with this behaviour.`:'Not recovered within 10 weeks at this level – try a stronger scenario or add support.'}</span></div>
+    ${r.after.remaining_factors.length?`<div class="text-xs text-slate-500 mt-1">After ${body.weeks} weeks still contributing: ${r.after.remaining_factors.join(', ')}${r.fixed_factors?.length?` <i>(${r.fixed_factors.join(', ')} = past marks, cannot change – address in end-sem prep)</i>`:''}.</div>`:''}`;
+}
+async function decide(id,d){await fetch(`/api/students/${id}/review`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({decision:d})});show(id);loadList();}
+async function selfRep(id){await fetch(`/api/students/${id}/self-report`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({category:srC.value,text:srT.value})});show(id);loadList();}
+
+async function loadPQ(){
+  const q=await (await fetch('/api/priority-queue?limit=15')).json();
+  pq.innerHTML=`<table class="w-full text-sm"><tr class="text-left text-slate-500"><th>#</th><th>Student</th><th>Status</th><th>Priority</th><th>Confidence</th><th>Main reason</th></tr>
+  ${q.map((r,i)=>`<tr class="border-t cursor-pointer hover:bg-indigo-50" onclick="document.querySelector('[data-t=students]').click();show('${r.student_id}')"><td class="py-2">${i+1}</td><td class="font-semibold">${r.student_id}</td><td><span class="pill ${COLOR[r.status]}">${LABEL[r.status]}</span></td><td>${r.priority}</td><td>${r.confidence}</td><td class="text-slate-600">${r.why}</td></tr>`).join('')}</table>`;
+}
+async function loadWL(){
+  const w=await (await fetch('/api/workload')).json();
+  wl.innerHTML=`<table class="w-full text-sm"><tr class="text-left text-slate-500"><th>Cohort</th><th>Week</th><th>Deadlines</th><th>Breakdown</th><th>Missed that week</th></tr>
+  ${w.map(x=>`<tr class="border-t"><td class="py-2">${x.cohort}</td><td>W${x.week}</td><td class="font-bold ${x.deadlines>=12?'text-rose-600':'text-amber-600'}">${x.deadlines}</td><td>${Object.entries(x.types).map(([k,v])=>v+' '+k).join(', ')}</td><td>${x.missed_rate??'–'}%</td></tr>`).join('')}</table>
+  <p class="text-xs text-slate-500 mt-2">Suggestion: spread clashing deadlines across weeks; a workload spike can explain missed submissions for a whole cohort, not one student.</p>`;
+}
+async function loadIV(){
+  const v=await (await fetch('/api/interventions')).json();
+  iv.innerHTML=v.length?`<table class="w-full text-sm"><tr class="text-left text-slate-500"><th>Student</th><th>Decision</th><th>Since</th><th>Score (then → now)</th><th>Recent att. (then → now)</th><th>Recent quiz (then → now)</th></tr>
+  ${v.map(x=>`<tr class="border-t"><td class="py-2 font-semibold">${x.student_id}</td><td>${x.decision.replace('_',' ')}</td><td>${x.since}</td><td>${x.baseline_score??'–'} → ${x.current_score??'–'}</td><td>${pct(x.baseline_att)} → ${pct(x.current_att)}</td><td>${pct(x.baseline_quiz)} → ${pct(x.current_quiz)}</td></tr>`).join('')}</table>
+  <p class="text-xs text-slate-500 mt-2">Values update automatically when new weekly data is loaded (POST /api/reload).</p>`:'<p class="text-slate-400 text-sm">No interventions yet – record a faculty decision on a student first.</p>';
+}
+document.querySelectorAll('.ex').forEach(b=>b.onclick=()=>{q.value=b.textContent;askBtn.click();});
+askBtn.onclick=async()=>{
+  if(!q.value.trim())return;answer.classList.remove('hidden');answer.textContent='Thinking…';
+  const r=await (await fetch('/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q.value})})).json();
+  answer.textContent=r.answer+'\n\n— '+r.source;
+};
+q.onkeydown=e=>{if(e.key==='Enter')askBtn.click();};
+fStatus.onchange=loadList;fBranch.onchange=loadList;search.oninput=renderList;
+init();
+</script>
+</body>
+</html>
