@@ -1,0 +1,3777 @@
+student_id,subject,week,present
+S001,DSA,1,1
+S001,DSA,2,1
+S001,DSA,3,1
+S001,DSA,4,1
+S001,DSA,5,1
+S001,DSA,6,1
+S001,DSA,7,1
+S001,DSA,8,1
+S001,DSA,9,1
+S001,DSA,10,1
+S001,DBMS,1,1
+S001,DBMS,2,0
+S001,DBMS,3,1
+S001,DBMS,4,1
+S001,DBMS,5,1
+S001,DBMS,6,1
+S001,DBMS,7,1
+S001,DBMS,8,1
+S001,DBMS,9,1
+S001,DBMS,10,1
+S001,OS,1,1
+S001,OS,2,1
+S001,OS,3,1
+S001,OS,4,1
+S001,OS,5,1
+S001,OS,6,1
+S001,OS,7,1
+S001,OS,8,1
+S001,OS,9,1
+S001,OS,10,1
+S001,CN,1,1
+S001,CN,2,1
+S001,CN,3,1
+S001,CN,4,1
+S001,CN,5,1
+S001,CN,6,1
+S001,CN,7,1
+S001,CN,8,1
+S001,CN,9,1
+S001,CN,10,1
+S002,DSA,1,1
+S002,DSA,2,1
+S002,DSA,3,1
+S002,DSA,4,1
+S002,DSA,5,1
+S002,DSA,6,1
+S002,DSA,7,1
+S002,DSA,8,1
+S002,DSA,9,1
+S002,DSA,10,1
+S002,DBMS,1,1
+S002,DBMS,2,1
+S002,DBMS,3,1
+S002,DBMS,4,1
+S002,DBMS,5,1
+S002,DBMS,6,1
+S002,DBMS,7,1
+S002,DBMS,8,1
+S002,DBMS,9,1
+S002,DBMS,10,0
+S002,OS,1,1
+S002,OS,2,1
+S002,OS,3,1
+S002,OS,4,1
+S002,OS,5,1
+S002,OS,6,1
+S002,OS,7,1
+S002,OS,8,1
+S002,OS,9,1
+S002,OS,10,1
+S002,CN,1,1
+S002,CN,2,1
+S002,CN,3,1
+S002,CN,4,1
+S002,CN,5,1
+S002,CN,6,1
+S002,CN,7,1
+S002,CN,8,0
+S002,CN,9,1
+S002,CN,10,1
+S003,DSA,1,1
+S003,DSA,2,1
+S003,DSA,3,1
+S003,DSA,4,0
+S003,DSA,5,1
+S003,DSA,6,1
+S003,DSA,7,1
+S003,DSA,8,1
+S003,DSA,9,0
+S003,DSA,10,1
+S003,DBMS,1,1
+S003,DBMS,2,1
+S003,DBMS,3,1
+S003,DBMS,4,1
+S003,DBMS,5,1
+S003,DBMS,6,1
+S003,DBMS,7,1
+S003,DBMS,8,0
+S003,DBMS,9,0
+S003,DBMS,10,1
+S003,OS,1,1
+S003,OS,2,1
+S003,OS,3,1
+S003,OS,4,1
+S003,OS,5,1
+S003,OS,6,1
+S003,OS,7,0
+S003,OS,8,0
+S003,OS,9,0
+S003,OS,10,0
+S003,CN,1,1
+S003,CN,2,1
+S003,CN,3,1
+S003,CN,4,1
+S003,CN,5,1
+S003,CN,6,1
+S003,CN,7,1
+S003,CN,8,0
+S003,CN,9,0
+S003,CN,10,0
+S004,DSA,1,1
+S004,DSA,2,0
+S004,DSA,3,1
+S004,DSA,4,1
+S004,DSA,5,1
+S004,DSA,6,0
+S004,DSA,7,1
+S004,DSA,8,1
+S004,DSA,9,1
+S004,DSA,10,1
+S004,DBMS,1,1
+S004,DBMS,2,1
+S004,DBMS,3,1
+S004,DBMS,4,1
+S004,DBMS,5,1
+S004,DBMS,6,1
+S004,DBMS,7,1
+S004,DBMS,8,1
+S004,DBMS,9,1
+S004,DBMS,10,1
+S004,OS,1,1
+S004,OS,2,1
+S004,OS,3,1
+S004,OS,4,1
+S004,OS,5,1
+S004,OS,6,0
+S004,OS,7,1
+S004,OS,8,1
+S004,OS,9,1
+S004,OS,10,0
+S004,CN,1,1
+S004,CN,2,1
+S004,CN,3,0
+S004,CN,4,0
+S004,CN,5,1
+S004,CN,6,1
+S004,CN,7,1
+S004,CN,8,1
+S004,CN,9,1
+S004,CN,10,1
+S005,Thermodynamics,1,1
+S005,Thermodynamics,2,1
+S005,Thermodynamics,3,1
+S005,Thermodynamics,4,1
+S005,Thermodynamics,5,1
+S005,Thermodynamics,6,1
+S005,Thermodynamics,7,1
+S005,Thermodynamics,8,1
+S005,Thermodynamics,9,1
+S005,Thermodynamics,10,1
+S005,Fluid Mechanics,1,1
+S005,Fluid Mechanics,2,1
+S005,Fluid Mechanics,3,1
+S005,Fluid Mechanics,4,0
+S005,Fluid Mechanics,5,1
+S005,Fluid Mechanics,6,1
+S005,Fluid Mechanics,7,1
+S005,Fluid Mechanics,8,1
+S005,Fluid Mechanics,9,1
+S005,Fluid Mechanics,10,1
+S005,Machine Design,1,1
+S005,Machine Design,2,1
+S005,Machine Design,3,1
+S005,Machine Design,4,1
+S005,Machine Design,5,0
+S005,Machine Design,6,1
+S005,Machine Design,7,1
+S005,Machine Design,8,1
+S005,Machine Design,9,1
+S005,Machine Design,10,1
+S005,Manufacturing,1,1
+S005,Manufacturing,2,1
+S005,Manufacturing,3,1
+S005,Manufacturing,4,1
+S005,Manufacturing,5,0
+S005,Manufacturing,6,1
+S005,Manufacturing,7,1
+S005,Manufacturing,8,1
+S005,Manufacturing,9,1
+S005,Manufacturing,10,1
+S006,DSA,1,1
+S006,DSA,2,1
+S006,DSA,3,1
+S006,DSA,4,1
+S006,DSA,5,0
+S006,DSA,6,1
+S006,DSA,7,1
+S006,DSA,8,1
+S006,DSA,9,1
+S006,DSA,10,1
+S006,DBMS,1,1
+S006,DBMS,2,1
+S006,DBMS,3,1
+S006,DBMS,4,1
+S006,DBMS,5,1
+S006,DBMS,6,1
+S006,DBMS,7,1
+S006,DBMS,8,1
+S006,DBMS,9,0
+S006,DBMS,10,1
+S006,OS,1,1
+S006,OS,2,1
+S006,OS,3,1
+S006,OS,4,1
+S006,OS,5,1
+S006,OS,6,1
+S006,OS,7,1
+S006,OS,8,1
+S006,OS,9,1
+S006,OS,10,1
+S006,CN,1,1
+S006,CN,2,1
+S006,CN,3,1
+S006,CN,4,1
+S006,CN,5,1
+S006,CN,6,1
+S006,CN,7,1
+S006,CN,8,1
+S006,CN,9,1
+S006,CN,10,1
+S007,DSA,1,1
+S007,DSA,2,1
+S007,DSA,3,1
+S007,DSA,4,1
+S007,DSA,5,1
+S007,DSA,6,1
+S007,DSA,7,1
+S007,DSA,8,1
+S007,DSA,9,1
+S007,DSA,10,1
+S007,DBMS,1,1
+S007,DBMS,2,0
+S007,DBMS,3,1
+S007,DBMS,4,1
+S007,DBMS,5,1
+S007,DBMS,6,1
+S007,DBMS,7,1
+S007,DBMS,8,1
+S007,DBMS,9,1
+S007,DBMS,10,1
+S007,OS,1,1
+S007,OS,2,1
+S007,OS,3,1
+S007,OS,4,1
+S007,OS,5,1
+S007,OS,6,1
+S007,OS,7,1
+S007,OS,8,1
+S007,OS,9,1
+S007,OS,10,1
+S007,CN,1,0
+S007,CN,2,1
+S007,CN,3,1
+S007,CN,4,1
+S007,CN,5,1
+S007,CN,6,1
+S007,CN,7,1
+S007,CN,8,0
+S007,CN,9,1
+S007,CN,10,1
+S008,DSA,1,1
+S008,DSA,2,1
+S008,DSA,3,1
+S008,DSA,4,1
+S008,DSA,5,1
+S008,DSA,6,1
+S008,DSA,7,1
+S008,DSA,8,1
+S008,DSA,9,1
+S008,DSA,10,1
+S008,DBMS,1,1
+S008,DBMS,2,1
+S008,DBMS,3,1
+S008,DBMS,4,0
+S008,DBMS,5,0
+S008,DBMS,6,1
+S008,DBMS,7,1
+S008,DBMS,8,1
+S008,DBMS,9,1
+S008,DBMS,10,1
+S008,OS,1,1
+S008,OS,2,0
+S008,OS,3,1
+S008,OS,4,1
+S008,OS,5,1
+S008,OS,6,1
+S008,OS,7,1
+S008,OS,8,1
+S008,OS,9,0
+S008,OS,10,1
+S008,CN,1,1
+S008,CN,2,1
+S008,CN,3,1
+S008,CN,4,1
+S008,CN,5,1
+S008,CN,6,1
+S008,CN,7,1
+S008,CN,8,1
+S008,CN,9,1
+S008,CN,10,1
+S009,Thermodynamics,1,1
+S009,Thermodynamics,2,1
+S009,Thermodynamics,3,0
+S009,Thermodynamics,4,0
+S009,Thermodynamics,5,1
+S009,Thermodynamics,6,0
+S009,Thermodynamics,7,1
+S009,Thermodynamics,8,1
+S009,Thermodynamics,9,1
+S009,Thermodynamics,10,1
+S009,Fluid Mechanics,1,1
+S009,Fluid Mechanics,2,1
+S009,Fluid Mechanics,3,1
+S009,Fluid Mechanics,4,1
+S009,Fluid Mechanics,5,1
+S009,Fluid Mechanics,6,1
+S009,Fluid Mechanics,7,1
+S009,Fluid Mechanics,8,1
+S009,Fluid Mechanics,9,1
+S009,Fluid Mechanics,10,1
+S009,Machine Design,1,1
+S009,Machine Design,2,1
+S009,Machine Design,3,1
+S009,Machine Design,4,1
+S009,Machine Design,5,1
+S009,Machine Design,6,1
+S009,Machine Design,7,1
+S009,Machine Design,8,1
+S009,Machine Design,9,1
+S009,Machine Design,10,1
+S009,Manufacturing,1,1
+S009,Manufacturing,2,1
+S009,Manufacturing,3,0
+S009,Manufacturing,4,1
+S009,Manufacturing,5,1
+S009,Manufacturing,6,1
+S009,Manufacturing,7,1
+S009,Manufacturing,8,1
+S009,Manufacturing,9,1
+S009,Manufacturing,10,1
+S010,Thermodynamics,1,1
+S010,Thermodynamics,2,1
+S010,Thermodynamics,3,1
+S010,Thermodynamics,4,1
+S010,Thermodynamics,5,1
+S010,Thermodynamics,6,1
+S010,Thermodynamics,7,1
+S010,Thermodynamics,8,1
+S010,Thermodynamics,9,1
+S010,Thermodynamics,10,1
+S010,Fluid Mechanics,1,1
+S010,Fluid Mechanics,2,1
+S010,Fluid Mechanics,3,1
+S010,Fluid Mechanics,4,1
+S010,Fluid Mechanics,5,0
+S010,Fluid Mechanics,6,1
+S010,Fluid Mechanics,7,1
+S010,Fluid Mechanics,8,1
+S010,Fluid Mechanics,9,1
+S010,Fluid Mechanics,10,1
+S010,Machine Design,1,1
+S010,Machine Design,2,1
+S010,Machine Design,3,1
+S010,Machine Design,4,1
+S010,Machine Design,5,1
+S010,Machine Design,6,1
+S010,Machine Design,7,1
+S010,Machine Design,8,1
+S010,Machine Design,9,1
+S010,Machine Design,10,1
+S010,Manufacturing,1,1
+S010,Manufacturing,2,0
+S010,Manufacturing,3,1
+S010,Manufacturing,4,1
+S010,Manufacturing,5,1
+S010,Manufacturing,6,1
+S010,Manufacturing,7,1
+S010,Manufacturing,8,1
+S010,Manufacturing,9,1
+S010,Manufacturing,10,1
+S011,Thermodynamics,1,1
+S011,Thermodynamics,2,1
+S011,Thermodynamics,3,0
+S011,Thermodynamics,4,1
+S011,Thermodynamics,5,1
+S011,Thermodynamics,6,0
+S011,Thermodynamics,7,1
+S011,Thermodynamics,8,1
+S011,Thermodynamics,9,1
+S011,Thermodynamics,10,1
+S011,Fluid Mechanics,1,1
+S011,Fluid Mechanics,2,1
+S011,Fluid Mechanics,3,1
+S011,Fluid Mechanics,4,1
+S011,Fluid Mechanics,5,1
+S011,Fluid Mechanics,6,1
+S011,Fluid Mechanics,7,1
+S011,Fluid Mechanics,8,1
+S011,Fluid Mechanics,9,1
+S011,Fluid Mechanics,10,1
+S011,Machine Design,1,1
+S011,Machine Design,2,1
+S011,Machine Design,3,1
+S011,Machine Design,4,1
+S011,Machine Design,5,1
+S011,Machine Design,6,1
+S011,Machine Design,7,1
+S011,Machine Design,8,1
+S011,Machine Design,9,1
+S011,Machine Design,10,1
+S011,Manufacturing,1,1
+S011,Manufacturing,2,1
+S011,Manufacturing,3,1
+S011,Manufacturing,4,1
+S011,Manufacturing,5,1
+S011,Manufacturing,6,1
+S011,Manufacturing,7,1
+S011,Manufacturing,8,1
+S011,Manufacturing,9,1
+S011,Manufacturing,10,1
+S012,Thermodynamics,1,1
+S012,Thermodynamics,2,1
+S012,Thermodynamics,3,1
+S012,Thermodynamics,4,1
+S012,Thermodynamics,5,1
+S012,Thermodynamics,6,0
+S012,Thermodynamics,7,1
+S012,Thermodynamics,8,1
+S012,Thermodynamics,9,1
+S012,Thermodynamics,10,1
+S012,Fluid Mechanics,1,1
+S012,Fluid Mechanics,2,0
+S012,Fluid Mechanics,3,1
+S012,Fluid Mechanics,4,0
+S012,Fluid Mechanics,5,1
+S012,Fluid Mechanics,6,1
+S012,Fluid Mechanics,7,1
+S012,Fluid Mechanics,8,1
+S012,Fluid Mechanics,9,1
+S012,Fluid Mechanics,10,1
+S012,Machine Design,1,1
+S012,Machine Design,2,1
+S012,Machine Design,3,1
+S012,Machine Design,4,1
+S012,Machine Design,5,1
+S012,Machine Design,6,1
+S012,Machine Design,7,1
+S012,Machine Design,8,1
+S012,Machine Design,9,1
+S012,Machine Design,10,1
+S012,Manufacturing,1,1
+S012,Manufacturing,2,1
+S012,Manufacturing,3,1
+S012,Manufacturing,4,1
+S012,Manufacturing,5,1
+S012,Manufacturing,6,1
+S012,Manufacturing,7,1
+S012,Manufacturing,8,1
+S012,Manufacturing,9,1
+S012,Manufacturing,10,1
+S013,Thermodynamics,1,1
+S013,Thermodynamics,2,1
+S013,Thermodynamics,3,0
+S013,Thermodynamics,4,0
+S013,Thermodynamics,5,1
+S013,Thermodynamics,6,1
+S013,Thermodynamics,7,1
+S013,Thermodynamics,8,0
+S013,Thermodynamics,9,0
+S013,Thermodynamics,10,0
+S013,Fluid Mechanics,1,1
+S013,Fluid Mechanics,2,1
+S013,Fluid Mechanics,3,1
+S013,Fluid Mechanics,4,1
+S013,Fluid Mechanics,5,1
+S013,Fluid Mechanics,6,1
+S013,Fluid Mechanics,7,0
+S013,Fluid Mechanics,8,0
+S013,Fluid Mechanics,9,0
+S013,Fluid Mechanics,10,1
+S013,Machine Design,1,1
+S013,Machine Design,2,1
+S013,Machine Design,3,1
+S013,Machine Design,4,1
+S013,Machine Design,5,1
+S013,Machine Design,6,1
+S013,Machine Design,7,0
+S013,Machine Design,8,1
+S013,Machine Design,9,0
+S013,Machine Design,10,0
+S013,Manufacturing,1,1
+S013,Manufacturing,2,1
+S013,Manufacturing,3,1
+S013,Manufacturing,4,0
+S013,Manufacturing,5,1
+S013,Manufacturing,6,1
+S013,Manufacturing,7,1
+S013,Manufacturing,8,0
+S013,Manufacturing,9,0
+S013,Manufacturing,10,0
+S014,Thermodynamics,1,1
+S014,Thermodynamics,2,0
+S014,Thermodynamics,3,1
+S014,Thermodynamics,4,1
+S014,Thermodynamics,5,1
+S014,Thermodynamics,6,1
+S014,Thermodynamics,7,0
+S014,Thermodynamics,8,0
+S014,Thermodynamics,9,0
+S014,Thermodynamics,10,0
+S014,Fluid Mechanics,1,1
+S014,Fluid Mechanics,2,1
+S014,Fluid Mechanics,3,1
+S014,Fluid Mechanics,4,1
+S014,Fluid Mechanics,5,0
+S014,Fluid Mechanics,6,1
+S014,Fluid Mechanics,7,0
+S014,Fluid Mechanics,8,0
+S014,Fluid Mechanics,9,0
+S014,Fluid Mechanics,10,0
+S014,Machine Design,1,1
+S014,Machine Design,2,1
+S014,Machine Design,3,1
+S014,Machine Design,4,1
+S014,Machine Design,5,1
+S014,Machine Design,6,1
+S014,Machine Design,7,0
+S014,Machine Design,8,0
+S014,Machine Design,9,0
+S014,Machine Design,10,0
+S014,Manufacturing,1,1
+S014,Manufacturing,2,1
+S014,Manufacturing,3,0
+S014,Manufacturing,4,1
+S014,Manufacturing,5,1
+S014,Manufacturing,6,1
+S014,Manufacturing,7,0
+S014,Manufacturing,8,0
+S014,Manufacturing,9,0
+S014,Manufacturing,10,0
+S015,Signals,1,1
+S015,Signals,2,1
+S015,Signals,3,1
+S015,Signals,4,1
+S015,Signals,5,0
+S015,Signals,6,1
+S015,Signals,7,1
+S015,Signals,8,0
+S015,Signals,9,1
+S015,Signals,10,0
+S015,VLSI,1,1
+S015,VLSI,2,1
+S015,VLSI,3,1
+S015,VLSI,4,1
+S015,VLSI,5,1
+S015,VLSI,6,1
+S015,VLSI,7,1
+S015,VLSI,8,1
+S015,VLSI,9,1
+S015,VLSI,10,1
+S015,Microprocessors,1,1
+S015,Microprocessors,2,1
+S015,Microprocessors,3,1
+S015,Microprocessors,4,1
+S015,Microprocessors,5,1
+S015,Microprocessors,6,1
+S015,Microprocessors,7,1
+S015,Microprocessors,8,1
+S015,Microprocessors,9,1
+S015,Microprocessors,10,1
+S015,CN,1,1
+S015,CN,2,1
+S015,CN,3,0
+S015,CN,4,1
+S015,CN,5,1
+S015,CN,6,1
+S015,CN,7,1
+S015,CN,8,1
+S015,CN,9,1
+S015,CN,10,1
+S016,Signals,1,1
+S016,Signals,2,1
+S016,Signals,3,1
+S016,Signals,4,1
+S016,Signals,5,0
+S016,Signals,6,1
+S016,Signals,7,1
+S016,Signals,8,1
+S016,Signals,9,1
+S016,Signals,10,1
+S016,VLSI,1,1
+S016,VLSI,2,1
+S016,VLSI,3,1
+S016,VLSI,4,1
+S016,VLSI,5,1
+S016,VLSI,6,1
+S016,VLSI,7,1
+S016,VLSI,8,1
+S016,VLSI,9,1
+S016,VLSI,10,1
+S016,Microprocessors,1,1
+S016,Microprocessors,2,1
+S016,Microprocessors,3,1
+S016,Microprocessors,4,1
+S016,Microprocessors,5,0
+S016,Microprocessors,6,1
+S016,Microprocessors,7,1
+S016,Microprocessors,8,1
+S016,Microprocessors,9,1
+S016,Microprocessors,10,1
+S016,CN,1,1
+S016,CN,2,0
+S016,CN,3,1
+S016,CN,4,1
+S016,CN,5,1
+S016,CN,6,1
+S016,CN,7,0
+S016,CN,8,1
+S016,CN,9,1
+S016,CN,10,1
+S017,DSA,1,1
+S017,DSA,2,1
+S017,DSA,3,1
+S017,DSA,4,1
+S017,DSA,5,1
+S017,DSA,6,1
+S017,DSA,7,1
+S017,DSA,8,1
+S017,DSA,9,1
+S017,DSA,10,1
+S017,DBMS,1,1
+S017,DBMS,2,1
+S017,DBMS,3,1
+S017,DBMS,4,1
+S017,DBMS,5,1
+S017,DBMS,6,1
+S017,DBMS,7,1
+S017,DBMS,8,1
+S017,DBMS,9,1
+S017,DBMS,10,1
+S017,OS,1,0
+S017,OS,2,1
+S017,OS,3,1
+S017,OS,4,1
+S017,OS,5,1
+S017,OS,6,1
+S017,OS,7,1
+S017,OS,8,1
+S017,OS,9,1
+S017,OS,10,1
+S017,CN,1,0
+S017,CN,2,1
+S017,CN,3,1
+S017,CN,4,1
+S017,CN,5,1
+S017,CN,6,1
+S017,CN,7,0
+S017,CN,8,1
+S017,CN,9,1
+S017,CN,10,1
+S018,Signals,8,1
+S018,Signals,9,1
+S018,Signals,10,1
+S018,VLSI,8,0
+S018,VLSI,9,1
+S018,VLSI,10,1
+S018,Microprocessors,8,1
+S018,Microprocessors,9,1
+S018,Microprocessors,10,1
+S018,CN,8,1
+S018,CN,9,1
+S018,CN,10,1
+S019,Signals,1,1
+S019,Signals,2,1
+S019,Signals,3,1
+S019,Signals,4,1
+S019,Signals,5,1
+S019,Signals,6,1
+S019,Signals,7,1
+S019,Signals,8,1
+S019,Signals,9,1
+S019,Signals,10,1
+S019,VLSI,1,1
+S019,VLSI,2,0
+S019,VLSI,3,1
+S019,VLSI,4,1
+S019,VLSI,5,1
+S019,VLSI,6,1
+S019,VLSI,7,1
+S019,VLSI,8,1
+S019,VLSI,9,1
+S019,VLSI,10,1
+S019,Microprocessors,1,1
+S019,Microprocessors,2,1
+S019,Microprocessors,3,1
+S019,Microprocessors,4,0
+S019,Microprocessors,5,1
+S019,Microprocessors,6,1
+S019,Microprocessors,7,1
+S019,Microprocessors,8,1
+S019,Microprocessors,9,1
+S019,Microprocessors,10,1
+S019,CN,1,1
+S019,CN,2,1
+S019,CN,3,1
+S019,CN,4,0
+S019,CN,5,1
+S019,CN,6,1
+S019,CN,7,1
+S019,CN,8,1
+S019,CN,9,1
+S019,CN,10,1
+S020,Signals,1,0
+S020,Signals,2,1
+S020,Signals,3,1
+S020,Signals,4,1
+S020,Signals,5,1
+S020,Signals,6,1
+S020,Signals,7,0
+S020,Signals,8,1
+S020,Signals,9,1
+S020,Signals,10,1
+S020,VLSI,1,0
+S020,VLSI,2,1
+S020,VLSI,3,1
+S020,VLSI,4,1
+S020,VLSI,5,1
+S020,VLSI,6,1
+S020,VLSI,7,1
+S020,VLSI,8,1
+S020,VLSI,9,1
+S020,VLSI,10,1
+S020,Microprocessors,1,1
+S020,Microprocessors,2,1
+S020,Microprocessors,3,1
+S020,Microprocessors,4,1
+S020,Microprocessors,5,1
+S020,Microprocessors,6,1
+S020,Microprocessors,7,1
+S020,Microprocessors,8,1
+S020,Microprocessors,9,1
+S020,Microprocessors,10,1
+S020,CN,1,1
+S020,CN,2,1
+S020,CN,3,1
+S020,CN,4,1
+S020,CN,5,1
+S020,CN,6,1
+S020,CN,7,1
+S020,CN,8,1
+S020,CN,9,1
+S020,CN,10,1
+S021,DSA,1,1
+S021,DSA,2,1
+S021,DSA,3,0
+S021,DSA,4,1
+S021,DSA,5,1
+S021,DSA,6,1
+S021,DSA,7,1
+S021,DSA,8,1
+S021,DSA,9,1
+S021,DSA,10,1
+S021,DBMS,1,1
+S021,DBMS,2,0
+S021,DBMS,3,1
+S021,DBMS,4,1
+S021,DBMS,5,1
+S021,DBMS,6,1
+S021,DBMS,7,1
+S021,DBMS,8,1
+S021,DBMS,9,1
+S021,DBMS,10,1
+S021,OS,1,1
+S021,OS,2,1
+S021,OS,3,1
+S021,OS,4,1
+S021,OS,5,1
+S021,OS,6,1
+S021,OS,7,0
+S021,OS,8,1
+S021,OS,9,1
+S021,OS,10,1
+S021,CN,1,1
+S021,CN,2,0
+S021,CN,3,1
+S021,CN,4,1
+S021,CN,5,1
+S021,CN,6,1
+S021,CN,7,1
+S021,CN,8,1
+S021,CN,9,1
+S021,CN,10,1
+S022,Signals,1,1
+S022,Signals,2,1
+S022,Signals,3,0
+S022,Signals,4,1
+S022,Signals,5,1
+S022,Signals,6,1
+S022,Signals,7,1
+S022,Signals,8,1
+S022,Signals,9,1
+S022,Signals,10,1
+S022,VLSI,1,1
+S022,VLSI,2,1
+S022,VLSI,3,0
+S022,VLSI,4,1
+S022,VLSI,5,1
+S022,VLSI,6,1
+S022,VLSI,7,1
+S022,VLSI,8,1
+S022,VLSI,9,1
+S022,VLSI,10,1
+S022,Microprocessors,1,1
+S022,Microprocessors,2,1
+S022,Microprocessors,3,0
+S022,Microprocessors,4,1
+S022,Microprocessors,5,1
+S022,Microprocessors,6,1
+S022,Microprocessors,7,1
+S022,Microprocessors,8,1
+S022,Microprocessors,9,0
+S022,Microprocessors,10,1
+S022,CN,1,1
+S022,CN,2,0
+S022,CN,3,1
+S022,CN,4,0
+S022,CN,5,1
+S022,CN,6,1
+S022,CN,7,0
+S022,CN,8,1
+S022,CN,9,1
+S022,CN,10,1
+S023,Signals,1,1
+S023,Signals,2,1
+S023,Signals,3,1
+S023,Signals,4,1
+S023,Signals,5,1
+S023,Signals,6,1
+S023,Signals,7,1
+S023,Signals,8,1
+S023,Signals,9,1
+S023,Signals,10,1
+S023,VLSI,1,1
+S023,VLSI,2,1
+S023,VLSI,3,1
+S023,VLSI,4,1
+S023,VLSI,5,1
+S023,VLSI,6,1
+S023,VLSI,7,1
+S023,VLSI,8,1
+S023,VLSI,9,1
+S023,VLSI,10,1
+S023,Microprocessors,1,1
+S023,Microprocessors,2,1
+S023,Microprocessors,3,1
+S023,Microprocessors,4,1
+S023,Microprocessors,5,1
+S023,Microprocessors,6,1
+S023,Microprocessors,7,1
+S023,Microprocessors,8,1
+S023,Microprocessors,9,1
+S023,Microprocessors,10,1
+S023,CN,1,1
+S023,CN,2,1
+S023,CN,3,1
+S023,CN,4,1
+S023,CN,5,1
+S023,CN,6,1
+S023,CN,7,1
+S023,CN,8,1
+S023,CN,9,1
+S023,CN,10,1
+S024,Thermodynamics,8,0
+S024,Thermodynamics,9,1
+S024,Thermodynamics,10,1
+S024,Fluid Mechanics,8,1
+S024,Fluid Mechanics,9,1
+S024,Fluid Mechanics,10,1
+S024,Machine Design,8,1
+S024,Machine Design,9,1
+S024,Machine Design,10,1
+S024,Manufacturing,8,1
+S024,Manufacturing,9,1
+S024,Manufacturing,10,1
+S025,DSA,1,0
+S025,DSA,2,1
+S025,DSA,3,1
+S025,DSA,4,1
+S025,DSA,5,1
+S025,DSA,6,1
+S025,DSA,7,0
+S025,DSA,8,1
+S025,DSA,9,0
+S025,DSA,10,1
+S025,DBMS,1,1
+S025,DBMS,2,1
+S025,DBMS,3,1
+S025,DBMS,4,1
+S025,DBMS,5,1
+S025,DBMS,6,1
+S025,DBMS,7,1
+S025,DBMS,8,1
+S025,DBMS,9,0
+S025,DBMS,10,1
+S025,OS,1,1
+S025,OS,2,1
+S025,OS,3,0
+S025,OS,4,1
+S025,OS,5,1
+S025,OS,6,1
+S025,OS,7,0
+S025,OS,8,1
+S025,OS,9,1
+S025,OS,10,0
+S025,CN,1,1
+S025,CN,2,1
+S025,CN,3,1
+S025,CN,4,1
+S025,CN,5,0
+S025,CN,6,0
+S025,CN,7,1
+S025,CN,8,1
+S025,CN,9,1
+S025,CN,10,0
+S026,DSA,1,1
+S026,DSA,2,1
+S026,DSA,3,1
+S026,DSA,4,1
+S026,DSA,5,1
+S026,DSA,6,1
+S026,DSA,7,1
+S026,DSA,8,1
+S026,DSA,9,1
+S026,DSA,10,1
+S026,DBMS,1,1
+S026,DBMS,2,1
+S026,DBMS,3,1
+S026,DBMS,4,1
+S026,DBMS,5,0
+S026,DBMS,6,1
+S026,DBMS,7,1
+S026,DBMS,8,1
+S026,DBMS,9,1
+S026,DBMS,10,1
+S026,OS,1,1
+S026,OS,2,1
+S026,OS,3,1
+S026,OS,4,1
+S026,OS,5,1
+S026,OS,6,1
+S026,OS,7,0
+S026,OS,8,1
+S026,OS,9,1
+S026,OS,10,1
+S026,CN,1,1
+S026,CN,2,1
+S026,CN,3,1
+S026,CN,4,1
+S026,CN,5,1
+S026,CN,6,1
+S026,CN,7,1
+S026,CN,8,1
+S026,CN,9,1
+S026,CN,10,1
+S027,DSA,1,1
+S027,DSA,2,1
+S027,DSA,3,1
+S027,DSA,4,1
+S027,DSA,5,1
+S027,DSA,6,1
+S027,DSA,7,1
+S027,DSA,8,1
+S027,DSA,9,1
+S027,DSA,10,0
+S027,DBMS,1,1
+S027,DBMS,2,1
+S027,DBMS,3,1
+S027,DBMS,4,1
+S027,DBMS,5,1
+S027,DBMS,6,1
+S027,DBMS,7,0
+S027,DBMS,8,0
+S027,DBMS,9,1
+S027,DBMS,10,0
+S027,OS,1,1
+S027,OS,2,0
+S027,OS,3,1
+S027,OS,4,1
+S027,OS,5,1
+S027,OS,6,1
+S027,OS,7,0
+S027,OS,8,0
+S027,OS,9,0
+S027,OS,10,1
+S027,CN,1,1
+S027,CN,2,1
+S027,CN,3,1
+S027,CN,4,1
+S027,CN,5,1
+S027,CN,6,1
+S027,CN,7,0
+S027,CN,8,1
+S027,CN,9,0
+S027,CN,10,1
+S028,DSA,1,1
+S028,DSA,2,1
+S028,DSA,3,0
+S028,DSA,4,1
+S028,DSA,5,1
+S028,DSA,6,1
+S028,DSA,7,1
+S028,DSA,8,1
+S028,DSA,9,1
+S028,DSA,10,1
+S028,DBMS,1,1
+S028,DBMS,2,1
+S028,DBMS,3,1
+S028,DBMS,4,1
+S028,DBMS,5,1
+S028,DBMS,6,1
+S028,DBMS,7,1
+S028,DBMS,8,1
+S028,DBMS,9,1
+S028,DBMS,10,1
+S028,OS,1,1
+S028,OS,2,1
+S028,OS,3,0
+S028,OS,4,0
+S028,OS,5,1
+S028,OS,6,1
+S028,OS,7,1
+S028,OS,8,1
+S028,OS,9,1
+S028,OS,10,1
+S028,CN,1,1
+S028,CN,2,1
+S028,CN,3,1
+S028,CN,4,1
+S028,CN,5,1
+S028,CN,6,1
+S028,CN,7,1
+S028,CN,8,1
+S028,CN,9,1
+S028,CN,10,1
+S029,Signals,1,1
+S029,Signals,2,1
+S029,Signals,3,1
+S029,Signals,4,1
+S029,Signals,5,1
+S029,Signals,6,1
+S029,Signals,7,0
+S029,Signals,8,0
+S029,Signals,9,1
+S029,Signals,10,0
+S029,VLSI,1,1
+S029,VLSI,2,1
+S029,VLSI,3,1
+S029,VLSI,4,1
+S029,VLSI,5,1
+S029,VLSI,6,1
+S029,VLSI,7,1
+S029,VLSI,8,0
+S029,VLSI,9,1
+S029,VLSI,10,0
+S029,Microprocessors,1,1
+S029,Microprocessors,2,1
+S029,Microprocessors,3,1
+S029,Microprocessors,4,1
+S029,Microprocessors,5,1
+S029,Microprocessors,6,1
+S029,Microprocessors,7,0
+S029,Microprocessors,8,1
+S029,Microprocessors,9,0
+S029,Microprocessors,10,1
+S029,CN,1,1
+S029,CN,2,0
+S029,CN,3,1
+S029,CN,4,1
+S029,CN,5,1
+S029,CN,6,0
+S029,CN,7,1
+S029,CN,8,1
+S029,CN,9,1
+S029,CN,10,1
+S030,DSA,1,1
+S030,DSA,2,1
+S030,DSA,3,1
+S030,DSA,4,1
+S030,DSA,5,1
+S030,DSA,6,1
+S030,DSA,7,1
+S030,DSA,8,0
+S030,DSA,9,1
+S030,DSA,10,1
+S030,DBMS,1,1
+S030,DBMS,2,1
+S030,DBMS,3,1
+S030,DBMS,4,1
+S030,DBMS,5,1
+S030,DBMS,6,1
+S030,DBMS,7,1
+S030,DBMS,8,1
+S030,DBMS,9,1
+S030,DBMS,10,1
+S030,OS,1,1
+S030,OS,2,1
+S030,OS,3,1
+S030,OS,4,1
+S030,OS,5,1
+S030,OS,6,1
+S030,OS,7,0
+S030,OS,8,1
+S030,OS,9,1
+S030,OS,10,1
+S030,CN,1,1
+S030,CN,2,1
+S030,CN,3,1
+S030,CN,4,1
+S030,CN,5,1
+S030,CN,6,1
+S030,CN,7,1
+S030,CN,8,1
+S030,CN,9,1
+S030,CN,10,1
+S031,Signals,1,0
+S031,Signals,2,1
+S031,Signals,3,1
+S031,Signals,4,1
+S031,Signals,5,0
+S031,Signals,6,1
+S031,Signals,7,1
+S031,Signals,8,1
+S031,Signals,9,1
+S031,Signals,10,1
+S031,VLSI,1,0
+S031,VLSI,2,1
+S031,VLSI,3,0
+S031,VLSI,4,1
+S031,VLSI,5,1
+S031,VLSI,6,1
+S031,VLSI,7,1
+S031,VLSI,8,1
+S031,VLSI,9,1
+S031,VLSI,10,1
+S031,Microprocessors,1,1
+S031,Microprocessors,2,1
+S031,Microprocessors,3,1
+S031,Microprocessors,4,1
+S031,Microprocessors,5,1
+S031,Microprocessors,6,1
+S031,Microprocessors,7,0
+S031,Microprocessors,8,1
+S031,Microprocessors,9,0
+S031,Microprocessors,10,1
+S031,CN,1,1
+S031,CN,2,1
+S031,CN,3,1
+S031,CN,4,1
+S031,CN,5,1
+S031,CN,6,1
+S031,CN,7,0
+S031,CN,8,1
+S031,CN,9,1
+S031,CN,10,1
+S032,DSA,1,0
+S032,DSA,2,1
+S032,DSA,3,0
+S032,DSA,4,1
+S032,DSA,5,1
+S032,DSA,6,1
+S032,DSA,7,1
+S032,DSA,8,1
+S032,DSA,9,0
+S032,DSA,10,1
+S032,DBMS,1,1
+S032,DBMS,2,1
+S032,DBMS,3,1
+S032,DBMS,4,0
+S032,DBMS,5,1
+S032,DBMS,6,1
+S032,DBMS,7,1
+S032,DBMS,8,1
+S032,DBMS,9,1
+S032,DBMS,10,1
+S032,OS,1,1
+S032,OS,2,1
+S032,OS,3,1
+S032,OS,4,0
+S032,OS,5,1
+S032,OS,6,1
+S032,OS,7,1
+S032,OS,8,0
+S032,OS,9,0
+S032,OS,10,1
+S032,CN,1,1
+S032,CN,2,0
+S032,CN,3,1
+S032,CN,4,1
+S032,CN,5,0
+S032,CN,6,0
+S032,CN,7,1
+S032,CN,8,1
+S032,CN,9,1
+S032,CN,10,1
+S033,Signals,1,1
+S033,Signals,2,1
+S033,Signals,3,1
+S033,Signals,4,1
+S033,Signals,5,1
+S033,Signals,6,1
+S033,Signals,7,0
+S033,Signals,8,0
+S033,Signals,9,0
+S033,Signals,10,0
+S033,VLSI,1,1
+S033,VLSI,2,0
+S033,VLSI,3,1
+S033,VLSI,4,1
+S033,VLSI,5,0
+S033,VLSI,6,1
+S033,VLSI,7,0
+S033,VLSI,8,0
+S033,VLSI,9,0
+S033,VLSI,10,1
+S033,Microprocessors,1,1
+S033,Microprocessors,2,0
+S033,Microprocessors,3,1
+S033,Microprocessors,4,1
+S033,Microprocessors,5,1
+S033,Microprocessors,6,1
+S033,Microprocessors,7,0
+S033,Microprocessors,8,1
+S033,Microprocessors,9,0
+S033,Microprocessors,10,0
+S033,CN,1,1
+S033,CN,2,1
+S033,CN,3,1
+S033,CN,4,1
+S033,CN,5,0
+S033,CN,6,1
+S033,CN,7,0
+S033,CN,8,0
+S033,CN,9,0
+S033,CN,10,0
+S034,Signals,1,1
+S034,Signals,2,1
+S034,Signals,3,1
+S034,Signals,4,1
+S034,Signals,5,1
+S034,Signals,6,1
+S034,Signals,7,0
+S034,Signals,8,1
+S034,Signals,9,1
+S034,Signals,10,1
+S034,VLSI,1,1
+S034,VLSI,2,1
+S034,VLSI,3,1
+S034,VLSI,4,1
+S034,VLSI,5,1
+S034,VLSI,6,1
+S034,VLSI,7,1
+S034,VLSI,8,1
+S034,VLSI,9,1
+S034,VLSI,10,1
+S034,Microprocessors,1,1
+S034,Microprocessors,2,1
+S034,Microprocessors,3,1
+S034,Microprocessors,4,1
+S034,Microprocessors,5,1
+S034,Microprocessors,6,1
+S034,Microprocessors,7,1
+S034,Microprocessors,8,1
+S034,Microprocessors,9,0
+S034,Microprocessors,10,0
+S034,CN,1,0
+S034,CN,2,1
+S034,CN,3,1
+S034,CN,4,1
+S034,CN,5,1
+S034,CN,6,1
+S034,CN,7,1
+S034,CN,8,1
+S034,CN,9,0
+S034,CN,10,0
+S035,Thermodynamics,1,1
+S035,Thermodynamics,2,1
+S035,Thermodynamics,3,0
+S035,Thermodynamics,4,1
+S035,Thermodynamics,5,1
+S035,Thermodynamics,6,1
+S035,Thermodynamics,7,1
+S035,Thermodynamics,8,1
+S035,Thermodynamics,9,1
+S035,Thermodynamics,10,1
+S035,Fluid Mechanics,1,1
+S035,Fluid Mechanics,2,1
+S035,Fluid Mechanics,3,1
+S035,Fluid Mechanics,4,1
+S035,Fluid Mechanics,5,1
+S035,Fluid Mechanics,6,1
+S035,Fluid Mechanics,7,1
+S035,Fluid Mechanics,8,0
+S035,Fluid Mechanics,9,1
+S035,Fluid Mechanics,10,1
+S035,Machine Design,1,1
+S035,Machine Design,2,0
+S035,Machine Design,3,1
+S035,Machine Design,4,1
+S035,Machine Design,5,0
+S035,Machine Design,6,1
+S035,Machine Design,7,1
+S035,Machine Design,8,1
+S035,Machine Design,9,1
+S035,Machine Design,10,1
+S035,Manufacturing,1,1
+S035,Manufacturing,2,1
+S035,Manufacturing,3,0
+S035,Manufacturing,4,1
+S035,Manufacturing,5,1
+S035,Manufacturing,6,1
+S035,Manufacturing,7,1
+S035,Manufacturing,8,0
+S035,Manufacturing,9,1
+S035,Manufacturing,10,1
+S036,Thermodynamics,1,1
+S036,Thermodynamics,2,1
+S036,Thermodynamics,3,1
+S036,Thermodynamics,4,1
+S036,Thermodynamics,5,1
+S036,Thermodynamics,6,1
+S036,Thermodynamics,7,1
+S036,Thermodynamics,8,1
+S036,Thermodynamics,9,1
+S036,Thermodynamics,10,1
+S036,Fluid Mechanics,1,1
+S036,Fluid Mechanics,2,1
+S036,Fluid Mechanics,3,0
+S036,Fluid Mechanics,4,1
+S036,Fluid Mechanics,5,1
+S036,Fluid Mechanics,6,1
+S036,Fluid Mechanics,7,1
+S036,Fluid Mechanics,8,1
+S036,Fluid Mechanics,9,1
+S036,Fluid Mechanics,10,1
+S036,Machine Design,1,1
+S036,Machine Design,2,1
+S036,Machine Design,3,1
+S036,Machine Design,4,1
+S036,Machine Design,5,1
+S036,Machine Design,6,1
+S036,Machine Design,7,1
+S036,Machine Design,8,1
+S036,Machine Design,9,1
+S036,Machine Design,10,1
+S036,Manufacturing,1,1
+S036,Manufacturing,2,1
+S036,Manufacturing,3,1
+S036,Manufacturing,4,1
+S036,Manufacturing,5,1
+S036,Manufacturing,6,1
+S036,Manufacturing,7,1
+S036,Manufacturing,8,0
+S036,Manufacturing,9,1
+S036,Manufacturing,10,1
+S037,DSA,8,1
+S037,DSA,9,0
+S037,DSA,10,0
+S037,DBMS,8,1
+S037,DBMS,9,1
+S037,DBMS,10,1
+S037,OS,8,1
+S037,OS,9,1
+S037,OS,10,1
+S037,CN,8,1
+S037,CN,9,0
+S037,CN,10,1
+S038,DSA,1,1
+S038,DSA,2,1
+S038,DSA,3,1
+S038,DSA,4,1
+S038,DSA,5,1
+S038,DSA,6,1
+S038,DSA,7,1
+S038,DSA,8,0
+S038,DSA,9,0
+S038,DSA,10,1
+S038,DBMS,1,1
+S038,DBMS,2,1
+S038,DBMS,3,1
+S038,DBMS,4,1
+S038,DBMS,5,1
+S038,DBMS,6,1
+S038,DBMS,7,1
+S038,DBMS,8,0
+S038,DBMS,9,0
+S038,DBMS,10,1
+S038,OS,1,1
+S038,OS,2,1
+S038,OS,3,1
+S038,OS,4,1
+S038,OS,5,1
+S038,OS,6,1
+S038,OS,7,1
+S038,OS,8,0
+S038,OS,9,1
+S038,OS,10,0
+S038,CN,1,1
+S038,CN,2,1
+S038,CN,3,1
+S038,CN,4,1
+S038,CN,5,1
+S038,CN,6,1
+S038,CN,7,1
+S038,CN,8,1
+S038,CN,9,1
+S038,CN,10,0
+S039,DSA,1,1
+S039,DSA,2,1
+S039,DSA,3,1
+S039,DSA,4,1
+S039,DSA,5,1
+S039,DSA,6,1
+S039,DSA,7,0
+S039,DSA,8,0
+S039,DSA,9,0
+S039,DSA,10,0
+S039,DBMS,1,0
+S039,DBMS,2,1
+S039,DBMS,3,1
+S039,DBMS,4,1
+S039,DBMS,5,1
+S039,DBMS,6,1
+S039,DBMS,7,0
+S039,DBMS,8,1
+S039,DBMS,9,1
+S039,DBMS,10,1
+S039,OS,1,1
+S039,OS,2,1
+S039,OS,3,0
+S039,OS,4,1
+S039,OS,5,1
+S039,OS,6,1
+S039,OS,7,1
+S039,OS,8,0
+S039,OS,9,0
+S039,OS,10,0
+S039,CN,1,1
+S039,CN,2,1
+S039,CN,3,1
+S039,CN,4,0
+S039,CN,5,1
+S039,CN,6,1
+S039,CN,7,1
+S039,CN,8,0
+S039,CN,9,1
+S039,CN,10,0
+S040,Signals,1,1
+S040,Signals,2,1
+S040,Signals,3,1
+S040,Signals,4,1
+S040,Signals,5,1
+S040,Signals,6,1
+S040,Signals,7,1
+S040,Signals,8,1
+S040,Signals,9,1
+S040,Signals,10,1
+S040,VLSI,1,1
+S040,VLSI,2,1
+S040,VLSI,3,1
+S040,VLSI,4,1
+S040,VLSI,5,1
+S040,VLSI,6,1
+S040,VLSI,7,1
+S040,VLSI,8,1
+S040,VLSI,9,1
+S040,VLSI,10,1
+S040,Microprocessors,1,1
+S040,Microprocessors,2,1
+S040,Microprocessors,3,1
+S040,Microprocessors,4,1
+S040,Microprocessors,5,1
+S040,Microprocessors,6,1
+S040,Microprocessors,7,1
+S040,Microprocessors,8,1
+S040,Microprocessors,9,1
+S040,Microprocessors,10,1
+S040,CN,1,1
+S040,CN,2,1
+S040,CN,3,1
+S040,CN,4,1
+S040,CN,5,1
+S040,CN,6,1
+S040,CN,7,1
+S040,CN,8,1
+S040,CN,9,1
+S040,CN,10,0
+S041,DSA,1,1
+S041,DSA,2,1
+S041,DSA,3,1
+S041,DSA,4,1
+S041,DSA,5,1
+S041,DSA,6,1
+S041,DSA,7,1
+S041,DSA,8,1
+S041,DSA,9,1
+S041,DSA,10,1
+S041,DBMS,1,1
+S041,DBMS,2,1
+S041,DBMS,3,0
+S041,DBMS,4,0
+S041,DBMS,5,1
+S041,DBMS,6,1
+S041,DBMS,7,0
+S041,DBMS,8,1
+S041,DBMS,9,1
+S041,DBMS,10,1
+S041,OS,1,1
+S041,OS,2,0
+S041,OS,3,1
+S041,OS,4,1
+S041,OS,5,1
+S041,OS,6,0
+S041,OS,7,1
+S041,OS,8,1
+S041,OS,9,1
+S041,OS,10,1
+S041,CN,1,1
+S041,CN,2,1
+S041,CN,3,1
+S041,CN,4,0
+S041,CN,5,1
+S041,CN,6,1
+S041,CN,7,1
+S041,CN,8,1
+S041,CN,9,1
+S041,CN,10,1
+S042,Signals,1,1
+S042,Signals,2,0
+S042,Signals,3,1
+S042,Signals,4,1
+S042,Signals,5,1
+S042,Signals,6,1
+S042,Signals,7,0
+S042,Signals,8,1
+S042,Signals,9,1
+S042,Signals,10,1
+S042,VLSI,1,1
+S042,VLSI,2,1
+S042,VLSI,3,1
+S042,VLSI,4,1
+S042,VLSI,5,1
+S042,VLSI,6,1
+S042,VLSI,7,1
+S042,VLSI,8,1
+S042,VLSI,9,0
+S042,VLSI,10,1
+S042,Microprocessors,1,1
+S042,Microprocessors,2,1
+S042,Microprocessors,3,1
+S042,Microprocessors,4,1
+S042,Microprocessors,5,1
+S042,Microprocessors,6,0
+S042,Microprocessors,7,1
+S042,Microprocessors,8,1
+S042,Microprocessors,9,1
+S042,Microprocessors,10,1
+S042,CN,1,0
+S042,CN,2,1
+S042,CN,3,1
+S042,CN,4,1
+S042,CN,5,0
+S042,CN,6,1
+S042,CN,7,1
+S042,CN,8,0
+S042,CN,9,1
+S042,CN,10,0
+S043,DSA,1,1
+S043,DSA,2,1
+S043,DSA,3,1
+S043,DSA,4,1
+S043,DSA,5,1
+S043,DSA,6,1
+S043,DSA,7,1
+S043,DSA,8,1
+S043,DSA,9,1
+S043,DSA,10,0
+S043,DBMS,1,1
+S043,DBMS,2,1
+S043,DBMS,3,1
+S043,DBMS,4,1
+S043,DBMS,5,1
+S043,DBMS,6,1
+S043,DBMS,7,1
+S043,DBMS,8,1
+S043,DBMS,9,1
+S043,DBMS,10,1
+S043,OS,1,1
+S043,OS,2,1
+S043,OS,3,1
+S043,OS,4,1
+S043,OS,5,1
+S043,OS,6,1
+S043,OS,7,1
+S043,OS,8,1
+S043,OS,9,1
+S043,OS,10,1
+S043,CN,1,1
+S043,CN,2,1
+S043,CN,3,1
+S043,CN,4,1
+S043,CN,5,1
+S043,CN,6,1
+S043,CN,7,1
+S043,CN,8,1
+S043,CN,9,1
+S043,CN,10,0
+S044,Thermodynamics,1,1
+S044,Thermodynamics,2,1
+S044,Thermodynamics,3,1
+S044,Thermodynamics,4,0
+S044,Thermodynamics,5,1
+S044,Thermodynamics,6,1
+S044,Thermodynamics,7,1
+S044,Thermodynamics,8,1
+S044,Thermodynamics,9,1
+S044,Thermodynamics,10,1
+S044,Fluid Mechanics,1,1
+S044,Fluid Mechanics,2,1
+S044,Fluid Mechanics,3,1
+S044,Fluid Mechanics,4,1
+S044,Fluid Mechanics,5,1
+S044,Fluid Mechanics,6,1
+S044,Fluid Mechanics,7,1
+S044,Fluid Mechanics,8,1
+S044,Fluid Mechanics,9,1
+S044,Fluid Mechanics,10,1
+S044,Machine Design,1,1
+S044,Machine Design,2,1
+S044,Machine Design,3,1
+S044,Machine Design,4,1
+S044,Machine Design,5,1
+S044,Machine Design,6,1
+S044,Machine Design,7,1
+S044,Machine Design,8,1
+S044,Machine Design,9,1
+S044,Machine Design,10,1
+S044,Manufacturing,1,1
+S044,Manufacturing,2,1
+S044,Manufacturing,3,1
+S044,Manufacturing,4,1
+S044,Manufacturing,5,1
+S044,Manufacturing,6,1
+S044,Manufacturing,7,1
+S044,Manufacturing,8,1
+S044,Manufacturing,9,1
+S044,Manufacturing,10,1
+S045,DSA,1,1
+S045,DSA,2,1
+S045,DSA,3,1
+S045,DSA,4,1
+S045,DSA,5,1
+S045,DSA,6,1
+S045,DSA,7,1
+S045,DSA,8,1
+S045,DSA,9,0
+S045,DSA,10,1
+S045,DBMS,1,1
+S045,DBMS,2,1
+S045,DBMS,3,1
+S045,DBMS,4,1
+S045,DBMS,5,1
+S045,DBMS,6,1
+S045,DBMS,7,0
+S045,DBMS,8,1
+S045,DBMS,9,1
+S045,DBMS,10,1
+S045,OS,1,1
+S045,OS,2,1
+S045,OS,3,1
+S045,OS,4,1
+S045,OS,5,1
+S045,OS,6,1
+S045,OS,7,1
+S045,OS,8,1
+S045,OS,9,1
+S045,OS,10,1
+S045,CN,1,1
+S045,CN,2,1
+S045,CN,3,1
+S045,CN,4,1
+S045,CN,5,1
+S045,CN,6,1
+S045,CN,7,0
+S045,CN,8,1
+S045,CN,9,0
+S045,CN,10,1
+S046,DSA,1,1
+S046,DSA,2,1
+S046,DSA,3,0
+S046,DSA,4,1
+S046,DSA,5,1
+S046,DSA,6,1
+S046,DSA,7,1
+S046,DSA,8,1
+S046,DSA,9,1
+S046,DSA,10,1
+S046,DBMS,1,0
+S046,DBMS,2,1
+S046,DBMS,3,1
+S046,DBMS,4,1
+S046,DBMS,5,1
+S046,DBMS,6,1
+S046,DBMS,7,1
+S046,DBMS,8,1
+S046,DBMS,9,0
+S046,DBMS,10,1
+S046,OS,1,1
+S046,OS,2,1
+S046,OS,3,1
+S046,OS,4,1
+S046,OS,5,1
+S046,OS,6,0
+S046,OS,7,0
+S046,OS,8,1
+S046,OS,9,1
+S046,OS,10,1
+S046,CN,1,1
+S046,CN,2,0
+S046,CN,3,1
+S046,CN,4,1
+S046,CN,5,1
+S046,CN,6,1
+S046,CN,7,1
+S046,CN,8,0
+S046,CN,9,1
+S046,CN,10,1
+S047,DSA,1,1
+S047,DSA,2,1
+S047,DSA,3,1
+S047,DSA,4,1
+S047,DSA,5,0
+S047,DSA,6,1
+S047,DSA,7,1
+S047,DSA,8,1
+S047,DSA,9,1
+S047,DSA,10,0
+S047,DBMS,1,0
+S047,DBMS,2,1
+S047,DBMS,3,1
+S047,DBMS,4,1
+S047,DBMS,5,1
+S047,DBMS,6,1
+S047,DBMS,7,1
+S047,DBMS,8,0
+S047,DBMS,9,1
+S047,DBMS,10,1
+S047,OS,1,1
+S047,OS,2,1
+S047,OS,3,1
+S047,OS,4,1
+S047,OS,5,1
+S047,OS,6,1
+S047,OS,7,1
+S047,OS,8,1
+S047,OS,9,1
+S047,OS,10,1
+S047,CN,1,1
+S047,CN,2,1
+S047,CN,3,0
+S047,CN,4,1
+S047,CN,5,0
+S047,CN,6,0
+S047,CN,7,1
+S047,CN,8,1
+S047,CN,9,1
+S047,CN,10,1
+S048,Signals,1,1
+S048,Signals,2,1
+S048,Signals,3,1
+S048,Signals,4,1
+S048,Signals,5,1
+S048,Signals,6,1
+S048,Signals,7,1
+S048,Signals,8,1
+S048,Signals,9,1
+S048,Signals,10,1
+S048,VLSI,1,1
+S048,VLSI,2,0
+S048,VLSI,3,0
+S048,VLSI,4,1
+S048,VLSI,5,1
+S048,VLSI,6,1
+S048,VLSI,7,1
+S048,VLSI,8,1
+S048,VLSI,9,1
+S048,VLSI,10,1
+S048,Microprocessors,1,1
+S048,Microprocessors,2,1
+S048,Microprocessors,3,1
+S048,Microprocessors,4,1
+S048,Microprocessors,5,1
+S048,Microprocessors,6,1
+S048,Microprocessors,7,1
+S048,Microprocessors,8,1
+S048,Microprocessors,9,1
+S048,Microprocessors,10,0
+S048,CN,1,1
+S048,CN,2,1
+S048,CN,3,1
+S048,CN,4,1
+S048,CN,5,1
+S048,CN,6,1
+S048,CN,7,1
+S048,CN,8,0
+S048,CN,9,1
+S048,CN,10,1
+S049,Signals,1,1
+S049,Signals,2,1
+S049,Signals,3,1
+S049,Signals,4,1
+S049,Signals,5,1
+S049,Signals,6,1
+S049,Signals,7,1
+S049,Signals,8,1
+S049,Signals,9,1
+S049,Signals,10,1
+S049,VLSI,1,1
+S049,VLSI,2,1
+S049,VLSI,3,1
+S049,VLSI,4,1
+S049,VLSI,5,1
+S049,VLSI,6,1
+S049,VLSI,7,1
+S049,VLSI,8,1
+S049,VLSI,9,1
+S049,VLSI,10,1
+S049,Microprocessors,1,1
+S049,Microprocessors,2,1
+S049,Microprocessors,3,1
+S049,Microprocessors,4,1
+S049,Microprocessors,5,1
+S049,Microprocessors,6,1
+S049,Microprocessors,7,1
+S049,Microprocessors,8,1
+S049,Microprocessors,9,1
+S049,Microprocessors,10,1
+S049,CN,1,1
+S049,CN,2,1
+S049,CN,3,0
+S049,CN,4,1
+S049,CN,5,0
+S049,CN,6,1
+S049,CN,7,0
+S049,CN,8,1
+S049,CN,9,1
+S049,CN,10,1
+S050,DSA,1,0
+S050,DSA,2,1
+S050,DSA,3,1
+S050,DSA,4,1
+S050,DSA,5,1
+S050,DSA,6,1
+S050,DSA,7,1
+S050,DSA,8,1
+S050,DSA,9,1
+S050,DSA,10,1
+S050,DBMS,1,1
+S050,DBMS,2,1
+S050,DBMS,3,0
+S050,DBMS,4,1
+S050,DBMS,5,1
+S050,DBMS,6,1
+S050,DBMS,7,1
+S050,DBMS,8,1
+S050,DBMS,9,1
+S050,DBMS,10,1
+S050,OS,1,1
+S050,OS,2,1
+S050,OS,3,1
+S050,OS,4,1
+S050,OS,5,0
+S050,OS,6,1
+S050,OS,7,1
+S050,OS,8,1
+S050,OS,9,1
+S050,OS,10,1
+S050,CN,1,1
+S050,CN,2,1
+S050,CN,3,1
+S050,CN,4,1
+S050,CN,5,1
+S050,CN,6,1
+S050,CN,7,1
+S050,CN,8,1
+S050,CN,9,1
+S050,CN,10,1
+S051,Signals,8,1
+S051,Signals,9,1
+S051,Signals,10,1
+S051,VLSI,8,0
+S051,VLSI,9,1
+S051,VLSI,10,1
+S051,Microprocessors,8,1
+S051,Microprocessors,9,1
+S051,Microprocessors,10,0
+S051,CN,8,1
+S051,CN,9,1
+S051,CN,10,1
+S052,Thermodynamics,1,1
+S052,Thermodynamics,2,1
+S052,Thermodynamics,3,1
+S052,Thermodynamics,4,1
+S052,Thermodynamics,5,1
+S052,Thermodynamics,6,1
+S052,Thermodynamics,7,1
+S052,Thermodynamics,8,0
+S052,Thermodynamics,9,1
+S052,Thermodynamics,10,1
+S052,Fluid Mechanics,1,1
+S052,Fluid Mechanics,2,1
+S052,Fluid Mechanics,3,0
+S052,Fluid Mechanics,4,1
+S052,Fluid Mechanics,5,1
+S052,Fluid Mechanics,6,1
+S052,Fluid Mechanics,7,1
+S052,Fluid Mechanics,8,1
+S052,Fluid Mechanics,9,1
+S052,Fluid Mechanics,10,1
+S052,Machine Design,1,0
+S052,Machine Design,2,1
+S052,Machine Design,3,1
+S052,Machine Design,4,1
+S052,Machine Design,5,1
+S052,Machine Design,6,1
+S052,Machine Design,7,1
+S052,Machine Design,8,1
+S052,Machine Design,9,1
+S052,Machine Design,10,1
+S052,Manufacturing,1,1
+S052,Manufacturing,2,1
+S052,Manufacturing,3,1
+S052,Manufacturing,4,1
+S052,Manufacturing,5,1
+S052,Manufacturing,6,1
+S052,Manufacturing,7,1
+S052,Manufacturing,8,1
+S052,Manufacturing,9,1
+S052,Manufacturing,10,1
+S053,Thermodynamics,1,1
+S053,Thermodynamics,2,1
+S053,Thermodynamics,3,1
+S053,Thermodynamics,4,1
+S053,Thermodynamics,5,1
+S053,Thermodynamics,6,1
+S053,Thermodynamics,7,1
+S053,Thermodynamics,8,1
+S053,Thermodynamics,9,1
+S053,Thermodynamics,10,0
+S053,Fluid Mechanics,1,1
+S053,Fluid Mechanics,2,1
+S053,Fluid Mechanics,3,1
+S053,Fluid Mechanics,4,1
+S053,Fluid Mechanics,5,1
+S053,Fluid Mechanics,6,1
+S053,Fluid Mechanics,7,1
+S053,Fluid Mechanics,8,1
+S053,Fluid Mechanics,9,1
+S053,Fluid Mechanics,10,1
+S053,Machine Design,1,1
+S053,Machine Design,2,1
+S053,Machine Design,3,1
+S053,Machine Design,4,1
+S053,Machine Design,5,1
+S053,Machine Design,6,1
+S053,Machine Design,7,1
+S053,Machine Design,8,1
+S053,Machine Design,9,1
+S053,Machine Design,10,1
+S053,Manufacturing,1,1
+S053,Manufacturing,2,1
+S053,Manufacturing,3,1
+S053,Manufacturing,4,0
+S053,Manufacturing,5,1
+S053,Manufacturing,6,1
+S053,Manufacturing,7,1
+S053,Manufacturing,8,1
+S053,Manufacturing,9,1
+S053,Manufacturing,10,1
+S054,DSA,1,0
+S054,DSA,2,1
+S054,DSA,3,1
+S054,DSA,4,1
+S054,DSA,5,1
+S054,DSA,6,1
+S054,DSA,7,1
+S054,DSA,8,1
+S054,DSA,9,1
+S054,DSA,10,1
+S054,DBMS,1,1
+S054,DBMS,2,1
+S054,DBMS,3,1
+S054,DBMS,4,1
+S054,DBMS,5,0
+S054,DBMS,6,0
+S054,DBMS,7,1
+S054,DBMS,8,1
+S054,DBMS,9,1
+S054,DBMS,10,1
+S054,OS,1,0
+S054,OS,2,1
+S054,OS,3,1
+S054,OS,4,0
+S054,OS,5,1
+S054,OS,6,1
+S054,OS,7,1
+S054,OS,8,1
+S054,OS,9,0
+S054,OS,10,1
+S054,CN,1,1
+S054,CN,2,1
+S054,CN,3,1
+S054,CN,4,1
+S054,CN,5,1
+S054,CN,6,1
+S054,CN,7,1
+S054,CN,8,1
+S054,CN,9,1
+S054,CN,10,1
+S055,Thermodynamics,1,1
+S055,Thermodynamics,2,0
+S055,Thermodynamics,3,1
+S055,Thermodynamics,4,1
+S055,Thermodynamics,5,1
+S055,Thermodynamics,6,1
+S055,Thermodynamics,7,1
+S055,Thermodynamics,8,1
+S055,Thermodynamics,9,1
+S055,Thermodynamics,10,1
+S055,Fluid Mechanics,1,0
+S055,Fluid Mechanics,2,1
+S055,Fluid Mechanics,3,1
+S055,Fluid Mechanics,4,1
+S055,Fluid Mechanics,5,1
+S055,Fluid Mechanics,6,1
+S055,Fluid Mechanics,7,1
+S055,Fluid Mechanics,8,1
+S055,Fluid Mechanics,9,1
+S055,Fluid Mechanics,10,1
+S055,Machine Design,1,1
+S055,Machine Design,2,0
+S055,Machine Design,3,1
+S055,Machine Design,4,1
+S055,Machine Design,5,1
+S055,Machine Design,6,1
+S055,Machine Design,7,1
+S055,Machine Design,8,1
+S055,Machine Design,9,1
+S055,Machine Design,10,1
+S055,Manufacturing,1,1
+S055,Manufacturing,2,0
+S055,Manufacturing,3,1
+S055,Manufacturing,4,1
+S055,Manufacturing,5,1
+S055,Manufacturing,6,1
+S055,Manufacturing,7,1
+S055,Manufacturing,8,1
+S055,Manufacturing,9,1
+S055,Manufacturing,10,1
+S056,Signals,1,1
+S056,Signals,2,1
+S056,Signals,3,1
+S056,Signals,4,1
+S056,Signals,5,1
+S056,Signals,6,1
+S056,Signals,7,1
+S056,Signals,8,1
+S056,Signals,9,1
+S056,Signals,10,0
+S056,VLSI,1,1
+S056,VLSI,2,1
+S056,VLSI,3,1
+S056,VLSI,4,1
+S056,VLSI,5,1
+S056,VLSI,6,0
+S056,VLSI,7,1
+S056,VLSI,8,1
+S056,VLSI,9,1
+S056,VLSI,10,1
+S056,Microprocessors,1,1
+S056,Microprocessors,2,1
+S056,Microprocessors,3,1
+S056,Microprocessors,4,0
+S056,Microprocessors,5,0
+S056,Microprocessors,6,0
+S056,Microprocessors,7,1
+S056,Microprocessors,8,0
+S056,Microprocessors,9,1
+S056,Microprocessors,10,1
+S056,CN,1,1
+S056,CN,2,1
+S056,CN,3,1
+S056,CN,4,1
+S056,CN,5,0
+S056,CN,6,1
+S056,CN,7,1
+S056,CN,8,1
+S056,CN,9,1
+S056,CN,10,1
+S057,Thermodynamics,1,1
+S057,Thermodynamics,2,1
+S057,Thermodynamics,3,1
+S057,Thermodynamics,4,0
+S057,Thermodynamics,5,1
+S057,Thermodynamics,6,1
+S057,Thermodynamics,7,0
+S057,Thermodynamics,8,0
+S057,Thermodynamics,9,1
+S057,Thermodynamics,10,0
+S057,Fluid Mechanics,1,1
+S057,Fluid Mechanics,2,1
+S057,Fluid Mechanics,3,1
+S057,Fluid Mechanics,4,1
+S057,Fluid Mechanics,5,1
+S057,Fluid Mechanics,6,1
+S057,Fluid Mechanics,7,1
+S057,Fluid Mechanics,8,0
+S057,Fluid Mechanics,9,0
+S057,Fluid Mechanics,10,1
+S057,Machine Design,1,1
+S057,Machine Design,2,1
+S057,Machine Design,3,1
+S057,Machine Design,4,1
+S057,Machine Design,5,1
+S057,Machine Design,6,0
+S057,Machine Design,7,0
+S057,Machine Design,8,1
+S057,Machine Design,9,1
+S057,Machine Design,10,0
+S057,Manufacturing,1,1
+S057,Manufacturing,2,1
+S057,Manufacturing,3,1
+S057,Manufacturing,4,1
+S057,Manufacturing,5,0
+S057,Manufacturing,6,1
+S057,Manufacturing,7,0
+S057,Manufacturing,8,0
+S057,Manufacturing,9,1
+S057,Manufacturing,10,0
+S058,DSA,1,1
+S058,DSA,2,1
+S058,DSA,3,1
+S058,DSA,4,1
+S058,DSA,5,1
+S058,DSA,6,1
+S058,DSA,7,1
+S058,DSA,8,1
+S058,DSA,9,1
+S058,DSA,10,1
+S058,DBMS,1,1
+S058,DBMS,2,1
+S058,DBMS,3,1
+S058,DBMS,4,1
+S058,DBMS,5,1
+S058,DBMS,6,1
+S058,DBMS,7,1
+S058,DBMS,8,1
+S058,DBMS,9,1
+S058,DBMS,10,1
+S058,OS,1,1
+S058,OS,2,1
+S058,OS,3,1
+S058,OS,4,1
+S058,OS,5,1
+S058,OS,6,1
+S058,OS,7,1
+S058,OS,8,1
+S058,OS,9,1
+S058,OS,10,1
+S058,CN,1,1
+S058,CN,2,1
+S058,CN,3,0
+S058,CN,4,1
+S058,CN,5,1
+S058,CN,6,1
+S058,CN,7,1
+S058,CN,8,1
+S058,CN,9,1
+S058,CN,10,1
+S059,DSA,1,1
+S059,DSA,2,1
+S059,DSA,3,1
+S059,DSA,4,1
+S059,DSA,5,1
+S059,DSA,6,1
+S059,DSA,7,1
+S059,DSA,8,1
+S059,DSA,9,1
+S059,DSA,10,1
+S059,DBMS,1,1
+S059,DBMS,2,1
+S059,DBMS,3,1
+S059,DBMS,4,1
+S059,DBMS,5,1
+S059,DBMS,6,1
+S059,DBMS,7,1
+S059,DBMS,8,1
+S059,DBMS,9,1
+S059,DBMS,10,1
+S059,OS,1,1
+S059,OS,2,1
+S059,OS,3,1
+S059,OS,4,1
+S059,OS,5,1
+S059,OS,6,0
+S059,OS,7,1
+S059,OS,8,1
+S059,OS,9,0
+S059,OS,10,1
+S059,CN,1,1
+S059,CN,2,1
+S059,CN,3,1
+S059,CN,4,1
+S059,CN,5,1
+S059,CN,6,1
+S059,CN,7,1
+S059,CN,8,1
+S059,CN,9,1
+S059,CN,10,1
+S060,DSA,1,1
+S060,DSA,2,1
+S060,DSA,3,1
+S060,DSA,4,1
+S060,DSA,5,1
+S060,DSA,6,1
+S060,DSA,7,1
+S060,DSA,8,0
+S060,DSA,9,1
+S060,DSA,10,0
+S060,DBMS,1,1
+S060,DBMS,2,1
+S060,DBMS,3,1
+S060,DBMS,4,1
+S060,DBMS,5,1
+S060,DBMS,6,1
+S060,DBMS,7,1
+S060,DBMS,8,1
+S060,DBMS,9,1
+S060,DBMS,10,1
+S060,OS,1,1
+S060,OS,2,1
+S060,OS,3,1
+S060,OS,4,1
+S060,OS,5,1
+S060,OS,6,1
+S060,OS,7,0
+S060,OS,8,1
+S060,OS,9,1
+S060,OS,10,1
+S060,CN,1,1
+S060,CN,2,1
+S060,CN,3,1
+S060,CN,4,1
+S060,CN,5,1
+S060,CN,6,1
+S060,CN,7,1
+S060,CN,8,1
+S060,CN,9,1
+S060,CN,10,1
+S061,Signals,1,1
+S061,Signals,2,1
+S061,Signals,3,1
+S061,Signals,4,0
+S061,Signals,5,1
+S061,Signals,6,1
+S061,Signals,7,1
+S061,Signals,8,1
+S061,Signals,9,1
+S061,Signals,10,1
+S061,VLSI,1,1
+S061,VLSI,2,1
+S061,VLSI,3,1
+S061,VLSI,4,1
+S061,VLSI,5,1
+S061,VLSI,6,1
+S061,VLSI,7,1
+S061,VLSI,8,1
+S061,VLSI,9,1
+S061,VLSI,10,1
+S061,Microprocessors,1,1
+S061,Microprocessors,2,1
+S061,Microprocessors,3,1
+S061,Microprocessors,4,1
+S061,Microprocessors,5,1
+S061,Microprocessors,6,1
+S061,Microprocessors,7,1
+S061,Microprocessors,8,1
+S061,Microprocessors,9,0
+S061,Microprocessors,10,1
+S061,CN,1,0
+S061,CN,2,1
+S061,CN,3,1
+S061,CN,4,1
+S061,CN,5,1
+S061,CN,6,1
+S061,CN,7,1
+S061,CN,8,1
+S061,CN,9,1
+S061,CN,10,1
+S062,Signals,1,1
+S062,Signals,2,0
+S062,Signals,3,0
+S062,Signals,4,1
+S062,Signals,5,1
+S062,Signals,6,1
+S062,Signals,7,1
+S062,Signals,8,1
+S062,Signals,9,1
+S062,Signals,10,1
+S062,VLSI,1,1
+S062,VLSI,2,1
+S062,VLSI,3,1
+S062,VLSI,4,1
+S062,VLSI,5,1
+S062,VLSI,6,1
+S062,VLSI,7,1
+S062,VLSI,8,1
+S062,VLSI,9,1
+S062,VLSI,10,1
+S062,Microprocessors,1,1
+S062,Microprocessors,2,1
+S062,Microprocessors,3,1
+S062,Microprocessors,4,0
+S062,Microprocessors,5,1
+S062,Microprocessors,6,1
+S062,Microprocessors,7,1
+S062,Microprocessors,8,1
+S062,Microprocessors,9,0
+S062,Microprocessors,10,1
+S062,CN,1,1
+S062,CN,2,1
+S062,CN,3,1
+S062,CN,4,1
+S062,CN,5,1
+S062,CN,6,1
+S062,CN,7,1
+S062,CN,8,1
+S062,CN,9,1
+S062,CN,10,1
+S063,Thermodynamics,1,1
+S063,Thermodynamics,2,1
+S063,Thermodynamics,3,0
+S063,Thermodynamics,4,1
+S063,Thermodynamics,5,1
+S063,Thermodynamics,6,1
+S063,Thermodynamics,7,1
+S063,Thermodynamics,8,1
+S063,Thermodynamics,9,1
+S063,Thermodynamics,10,1
+S063,Fluid Mechanics,1,1
+S063,Fluid Mechanics,2,0
+S063,Fluid Mechanics,3,1
+S063,Fluid Mechanics,4,1
+S063,Fluid Mechanics,5,1
+S063,Fluid Mechanics,6,1
+S063,Fluid Mechanics,7,1
+S063,Fluid Mechanics,8,1
+S063,Fluid Mechanics,9,1
+S063,Fluid Mechanics,10,1
+S063,Machine Design,1,1
+S063,Machine Design,2,0
+S063,Machine Design,3,1
+S063,Machine Design,4,1
+S063,Machine Design,5,1
+S063,Machine Design,6,1
+S063,Machine Design,7,0
+S063,Machine Design,8,1
+S063,Machine Design,9,1
+S063,Machine Design,10,1
+S063,Manufacturing,1,1
+S063,Manufacturing,2,1
+S063,Manufacturing,3,1
+S063,Manufacturing,4,1
+S063,Manufacturing,5,1
+S063,Manufacturing,6,1
+S063,Manufacturing,7,1
+S063,Manufacturing,8,1
+S063,Manufacturing,9,1
+S063,Manufacturing,10,1
+S064,Thermodynamics,1,0
+S064,Thermodynamics,2,1
+S064,Thermodynamics,3,1
+S064,Thermodynamics,4,1
+S064,Thermodynamics,5,1
+S064,Thermodynamics,6,1
+S064,Thermodynamics,7,0
+S064,Thermodynamics,8,1
+S064,Thermodynamics,9,0
+S064,Thermodynamics,10,1
+S064,Fluid Mechanics,1,1
+S064,Fluid Mechanics,2,0
+S064,Fluid Mechanics,3,0
+S064,Fluid Mechanics,4,0
+S064,Fluid Mechanics,5,1
+S064,Fluid Mechanics,6,1
+S064,Fluid Mechanics,7,1
+S064,Fluid Mechanics,8,0
+S064,Fluid Mechanics,9,1
+S064,Fluid Mechanics,10,0
+S064,Machine Design,1,1
+S064,Machine Design,2,1
+S064,Machine Design,3,1
+S064,Machine Design,4,1
+S064,Machine Design,5,1
+S064,Machine Design,6,1
+S064,Machine Design,7,0
+S064,Machine Design,8,1
+S064,Machine Design,9,1
+S064,Machine Design,10,1
+S064,Manufacturing,1,1
+S064,Manufacturing,2,1
+S064,Manufacturing,3,0
+S064,Manufacturing,4,1
+S064,Manufacturing,5,1
+S064,Manufacturing,6,0
+S064,Manufacturing,7,1
+S064,Manufacturing,8,1
+S064,Manufacturing,9,1
+S064,Manufacturing,10,1
+S065,Thermodynamics,1,0
+S065,Thermodynamics,2,1
+S065,Thermodynamics,3,1
+S065,Thermodynamics,4,1
+S065,Thermodynamics,5,1
+S065,Thermodynamics,6,1
+S065,Thermodynamics,7,1
+S065,Thermodynamics,8,0
+S065,Thermodynamics,9,0
+S065,Thermodynamics,10,0
+S065,Fluid Mechanics,1,1
+S065,Fluid Mechanics,2,1
+S065,Fluid Mechanics,3,1
+S065,Fluid Mechanics,4,1
+S065,Fluid Mechanics,5,1
+S065,Fluid Mechanics,6,1
+S065,Fluid Mechanics,7,0
+S065,Fluid Mechanics,8,0
+S065,Fluid Mechanics,9,0
+S065,Fluid Mechanics,10,0
+S065,Machine Design,1,1
+S065,Machine Design,2,0
+S065,Machine Design,3,1
+S065,Machine Design,4,1
+S065,Machine Design,5,1
+S065,Machine Design,6,1
+S065,Machine Design,7,1
+S065,Machine Design,8,1
+S065,Machine Design,9,0
+S065,Machine Design,10,1
+S065,Manufacturing,1,1
+S065,Manufacturing,2,0
+S065,Manufacturing,3,1
+S065,Manufacturing,4,1
+S065,Manufacturing,5,0
+S065,Manufacturing,6,1
+S065,Manufacturing,7,1
+S065,Manufacturing,8,1
+S065,Manufacturing,9,0
+S065,Manufacturing,10,1
+S066,Signals,1,1
+S066,Signals,2,1
+S066,Signals,3,1
+S066,Signals,4,1
+S066,Signals,5,1
+S066,Signals,6,1
+S066,Signals,7,1
+S066,Signals,8,1
+S066,Signals,9,1
+S066,Signals,10,1
+S066,VLSI,1,1
+S066,VLSI,2,1
+S066,VLSI,3,1
+S066,VLSI,4,1
+S066,VLSI,5,1
+S066,VLSI,6,1
+S066,VLSI,7,1
+S066,VLSI,8,1
+S066,VLSI,9,1
+S066,VLSI,10,1
+S066,Microprocessors,1,1
+S066,Microprocessors,2,1
+S066,Microprocessors,3,1
+S066,Microprocessors,4,1
+S066,Microprocessors,5,1
+S066,Microprocessors,6,0
+S066,Microprocessors,7,1
+S066,Microprocessors,8,1
+S066,Microprocessors,9,1
+S066,Microprocessors,10,1
+S066,CN,1,1
+S066,CN,2,1
+S066,CN,3,1
+S066,CN,4,1
+S066,CN,5,1
+S066,CN,6,1
+S066,CN,7,1
+S066,CN,8,1
+S066,CN,9,1
+S066,CN,10,1
+S067,Signals,1,0
+S067,Signals,2,1
+S067,Signals,3,1
+S067,Signals,4,1
+S067,Signals,5,0
+S067,Signals,6,1
+S067,Signals,7,0
+S067,Signals,8,1
+S067,Signals,9,0
+S067,Signals,10,1
+S067,VLSI,1,1
+S067,VLSI,2,1
+S067,VLSI,3,1
+S067,VLSI,4,1
+S067,VLSI,5,1
+S067,VLSI,6,1
+S067,VLSI,7,0
+S067,VLSI,8,1
+S067,VLSI,9,1
+S067,VLSI,10,0
+S067,Microprocessors,1,1
+S067,Microprocessors,2,1
+S067,Microprocessors,3,1
+S067,Microprocessors,4,1
+S067,Microprocessors,5,1
+S067,Microprocessors,6,1
+S067,Microprocessors,7,1
+S067,Microprocessors,8,1
+S067,Microprocessors,9,1
+S067,Microprocessors,10,0
+S067,CN,1,1
+S067,CN,2,1
+S067,CN,3,1
+S067,CN,4,1
+S067,CN,5,1
+S067,CN,6,1
+S067,CN,7,0
+S067,CN,8,1
+S067,CN,9,1
+S067,CN,10,0
+S068,Thermodynamics,1,1
+S068,Thermodynamics,2,1
+S068,Thermodynamics,3,1
+S068,Thermodynamics,4,1
+S068,Thermodynamics,5,1
+S068,Thermodynamics,6,1
+S068,Thermodynamics,7,1
+S068,Thermodynamics,8,1
+S068,Thermodynamics,9,1
+S068,Thermodynamics,10,1
+S068,Fluid Mechanics,1,1
+S068,Fluid Mechanics,2,1
+S068,Fluid Mechanics,3,1
+S068,Fluid Mechanics,4,1
+S068,Fluid Mechanics,5,1
+S068,Fluid Mechanics,6,1
+S068,Fluid Mechanics,7,1
+S068,Fluid Mechanics,8,0
+S068,Fluid Mechanics,9,1
+S068,Fluid Mechanics,10,1
+S068,Machine Design,1,0
+S068,Machine Design,2,1
+S068,Machine Design,3,1
+S068,Machine Design,4,1
+S068,Machine Design,5,1
+S068,Machine Design,6,1
+S068,Machine Design,7,1
+S068,Machine Design,8,0
+S068,Machine Design,9,1
+S068,Machine Design,10,1
+S068,Manufacturing,1,0
+S068,Manufacturing,2,1
+S068,Manufacturing,3,1
+S068,Manufacturing,4,1
+S068,Manufacturing,5,1
+S068,Manufacturing,6,1
+S068,Manufacturing,7,1
+S068,Manufacturing,8,1
+S068,Manufacturing,9,1
+S068,Manufacturing,10,0
+S069,Signals,1,1
+S069,Signals,2,1
+S069,Signals,3,1
+S069,Signals,4,1
+S069,Signals,5,1
+S069,Signals,6,1
+S069,Signals,7,0
+S069,Signals,8,0
+S069,Signals,9,1
+S069,Signals,10,1
+S069,VLSI,1,1
+S069,VLSI,2,1
+S069,VLSI,3,1
+S069,VLSI,4,1
+S069,VLSI,5,1
+S069,VLSI,6,1
+S069,VLSI,7,1
+S069,VLSI,8,1
+S069,VLSI,9,1
+S069,VLSI,10,1
+S069,Microprocessors,1,1
+S069,Microprocessors,2,1
+S069,Microprocessors,3,1
+S069,Microprocessors,4,1
+S069,Microprocessors,5,1
+S069,Microprocessors,6,1
+S069,Microprocessors,7,1
+S069,Microprocessors,8,0
+S069,Microprocessors,9,1
+S069,Microprocessors,10,0
+S069,CN,1,1
+S069,CN,2,1
+S069,CN,3,1
+S069,CN,4,1
+S069,CN,5,1
+S069,CN,6,1
+S069,CN,7,1
+S069,CN,8,0
+S069,CN,9,1
+S069,CN,10,1
+S070,Signals,1,1
+S070,Signals,2,1
+S070,Signals,3,1
+S070,Signals,4,1
+S070,Signals,5,1
+S070,Signals,6,1
+S070,Signals,7,1
+S070,Signals,8,1
+S070,Signals,9,1
+S070,Signals,10,1
+S070,VLSI,1,1
+S070,VLSI,2,1
+S070,VLSI,3,1
+S070,VLSI,4,1
+S070,VLSI,5,0
+S070,VLSI,6,1
+S070,VLSI,7,1
+S070,VLSI,8,1
+S070,VLSI,9,1
+S070,VLSI,10,1
+S070,Microprocessors,1,1
+S070,Microprocessors,2,1
+S070,Microprocessors,3,1
+S070,Microprocessors,4,1
+S070,Microprocessors,5,1
+S070,Microprocessors,6,1
+S070,Microprocessors,7,1
+S070,Microprocessors,8,1
+S070,Microprocessors,9,1
+S070,Microprocessors,10,1
+S070,CN,1,1
+S070,CN,2,1
+S070,CN,3,1
+S070,CN,4,1
+S070,CN,5,1
+S070,CN,6,1
+S070,CN,7,1
+S070,CN,8,1
+S070,CN,9,1
+S070,CN,10,1
+S071,Thermodynamics,1,1
+S071,Thermodynamics,2,1
+S071,Thermodynamics,3,1
+S071,Thermodynamics,4,1
+S071,Thermodynamics,5,1
+S071,Thermodynamics,6,1
+S071,Thermodynamics,7,1
+S071,Thermodynamics,8,1
+S071,Thermodynamics,9,1
+S071,Thermodynamics,10,1
+S071,Fluid Mechanics,1,1
+S071,Fluid Mechanics,2,1
+S071,Fluid Mechanics,3,1
+S071,Fluid Mechanics,4,1
+S071,Fluid Mechanics,5,1
+S071,Fluid Mechanics,6,1
+S071,Fluid Mechanics,7,1
+S071,Fluid Mechanics,8,1
+S071,Fluid Mechanics,9,1
+S071,Fluid Mechanics,10,1
+S071,Machine Design,1,1
+S071,Machine Design,2,1
+S071,Machine Design,3,1
+S071,Machine Design,4,1
+S071,Machine Design,5,1
+S071,Machine Design,6,1
+S071,Machine Design,7,1
+S071,Machine Design,8,1
+S071,Machine Design,9,1
+S071,Machine Design,10,1
+S071,Manufacturing,1,1
+S071,Manufacturing,2,1
+S071,Manufacturing,3,1
+S071,Manufacturing,4,1
+S071,Manufacturing,5,1
+S071,Manufacturing,6,1
+S071,Manufacturing,7,1
+S071,Manufacturing,8,1
+S071,Manufacturing,9,1
+S071,Manufacturing,10,1
+S072,Signals,8,1
+S072,Signals,9,1
+S072,Signals,10,1
+S072,VLSI,8,0
+S072,VLSI,9,1
+S072,VLSI,10,1
+S072,Microprocessors,8,1
+S072,Microprocessors,9,1
+S072,Microprocessors,10,1
+S072,CN,8,1
+S072,CN,9,0
+S072,CN,10,1
+S073,DSA,1,1
+S073,DSA,2,1
+S073,DSA,3,1
+S073,DSA,4,1
+S073,DSA,5,1
+S073,DSA,6,1
+S073,DSA,7,1
+S073,DSA,8,0
+S073,DSA,9,0
+S073,DSA,10,0
+S073,DBMS,1,1
+S073,DBMS,2,0
+S073,DBMS,3,1
+S073,DBMS,4,1
+S073,DBMS,5,1
+S073,DBMS,6,1
+S073,DBMS,7,0
+S073,DBMS,8,1
+S073,DBMS,9,0
+S073,DBMS,10,1
+S073,OS,1,1
+S073,OS,2,1
+S073,OS,3,1
+S073,OS,4,1
+S073,OS,5,1
+S073,OS,6,1
+S073,OS,7,0
+S073,OS,8,0
+S073,OS,9,0
+S073,OS,10,1
+S073,CN,1,1
+S073,CN,2,1
+S073,CN,3,1
+S073,CN,4,1
+S073,CN,5,0
+S073,CN,6,1
+S073,CN,7,0
+S073,CN,8,1
+S073,CN,9,0
+S073,CN,10,1
+S074,Thermodynamics,8,1
+S074,Thermodynamics,9,1
+S074,Thermodynamics,10,0
+S074,Fluid Mechanics,8,1
+S074,Fluid Mechanics,9,1
+S074,Fluid Mechanics,10,1
+S074,Machine Design,8,0
+S074,Machine Design,9,1
+S074,Machine Design,10,0
+S074,Manufacturing,8,1
+S074,Manufacturing,9,1
+S074,Manufacturing,10,1
+S075,Thermodynamics,1,1
+S075,Thermodynamics,2,1
+S075,Thermodynamics,3,1
+S075,Thermodynamics,4,1
+S075,Thermodynamics,5,1
+S075,Thermodynamics,6,1
+S075,Thermodynamics,7,1
+S075,Thermodynamics,8,1
+S075,Thermodynamics,9,1
+S075,Thermodynamics,10,1
+S075,Fluid Mechanics,1,1
+S075,Fluid Mechanics,2,1
+S075,Fluid Mechanics,3,1
+S075,Fluid Mechanics,4,1
+S075,Fluid Mechanics,5,1
+S075,Fluid Mechanics,6,1
+S075,Fluid Mechanics,7,0
+S075,Fluid Mechanics,8,0
+S075,Fluid Mechanics,9,1
+S075,Fluid Mechanics,10,0
+S075,Machine Design,1,1
+S075,Machine Design,2,1
+S075,Machine Design,3,1
+S075,Machine Design,4,1
+S075,Machine Design,5,1
+S075,Machine Design,6,1
+S075,Machine Design,7,0
+S075,Machine Design,8,0
+S075,Machine Design,9,0
+S075,Machine Design,10,0
+S075,Manufacturing,1,1
+S075,Manufacturing,2,0
+S075,Manufacturing,3,1
+S075,Manufacturing,4,1
+S075,Manufacturing,5,0
+S075,Manufacturing,6,1
+S075,Manufacturing,7,0
+S075,Manufacturing,8,1
+S075,Manufacturing,9,0
+S075,Manufacturing,10,0
+S076,Signals,1,1
+S076,Signals,2,1
+S076,Signals,3,1
+S076,Signals,4,1
+S076,Signals,5,1
+S076,Signals,6,1
+S076,Signals,7,0
+S076,Signals,8,0
+S076,Signals,9,1
+S076,Signals,10,1
+S076,VLSI,1,1
+S076,VLSI,2,1
+S076,VLSI,3,1
+S076,VLSI,4,1
+S076,VLSI,5,0
+S076,VLSI,6,0
+S076,VLSI,7,1
+S076,VLSI,8,1
+S076,VLSI,9,1
+S076,VLSI,10,0
+S076,Microprocessors,1,1
+S076,Microprocessors,2,1
+S076,Microprocessors,3,1
+S076,Microprocessors,4,1
+S076,Microprocessors,5,1
+S076,Microprocessors,6,1
+S076,Microprocessors,7,1
+S076,Microprocessors,8,0
+S076,Microprocessors,9,1
+S076,Microprocessors,10,0
+S076,CN,1,1
+S076,CN,2,1
+S076,CN,3,1
+S076,CN,4,0
+S076,CN,5,1
+S076,CN,6,1
+S076,CN,7,0
+S076,CN,8,1
+S076,CN,9,1
+S076,CN,10,1
+S077,DSA,1,1
+S077,DSA,2,1
+S077,DSA,3,1
+S077,DSA,4,1
+S077,DSA,5,1
+S077,DSA,6,1
+S077,DSA,7,1
+S077,DSA,8,1
+S077,DSA,9,1
+S077,DSA,10,1
+S077,DBMS,1,1
+S077,DBMS,2,1
+S077,DBMS,3,1
+S077,DBMS,4,1
+S077,DBMS,5,1
+S077,DBMS,6,0
+S077,DBMS,7,1
+S077,DBMS,8,1
+S077,DBMS,9,1
+S077,DBMS,10,1
+S077,OS,1,1
+S077,OS,2,1
+S077,OS,3,1
+S077,OS,4,1
+S077,OS,5,1
+S077,OS,6,1
+S077,OS,7,1
+S077,OS,8,1
+S077,OS,9,0
+S077,OS,10,1
+S077,CN,1,1
+S077,CN,2,1
+S077,CN,3,1
+S077,CN,4,1
+S077,CN,5,0
+S077,CN,6,1
+S077,CN,7,1
+S077,CN,8,1
+S077,CN,9,1
+S077,CN,10,1
+S078,DSA,1,1
+S078,DSA,2,1
+S078,DSA,3,1
+S078,DSA,4,1
+S078,DSA,5,1
+S078,DSA,6,1
+S078,DSA,7,1
+S078,DSA,8,1
+S078,DSA,9,1
+S078,DSA,10,0
+S078,DBMS,1,1
+S078,DBMS,2,1
+S078,DBMS,3,1
+S078,DBMS,4,1
+S078,DBMS,5,1
+S078,DBMS,6,1
+S078,DBMS,7,1
+S078,DBMS,8,1
+S078,DBMS,9,1
+S078,DBMS,10,1
+S078,OS,1,1
+S078,OS,2,1
+S078,OS,3,1
+S078,OS,4,1
+S078,OS,5,1
+S078,OS,6,1
+S078,OS,7,1
+S078,OS,8,1
+S078,OS,9,1
+S078,OS,10,1
+S078,CN,1,1
+S078,CN,2,1
+S078,CN,3,1
+S078,CN,4,1
+S078,CN,5,1
+S078,CN,6,1
+S078,CN,7,1
+S078,CN,8,1
+S078,CN,9,1
+S078,CN,10,1
+S079,Signals,1,1
+S079,Signals,2,1
+S079,Signals,3,0
+S079,Signals,4,1
+S079,Signals,5,1
+S079,Signals,6,1
+S079,Signals,7,0
+S079,Signals,8,1
+S079,Signals,9,0
+S079,Signals,10,0
+S079,VLSI,1,0
+S079,VLSI,2,1
+S079,VLSI,3,1
+S079,VLSI,4,1
+S079,VLSI,5,1
+S079,VLSI,6,1
+S079,VLSI,7,0
+S079,VLSI,8,0
+S079,VLSI,9,0
+S079,VLSI,10,0
+S079,Microprocessors,1,1
+S079,Microprocessors,2,0
+S079,Microprocessors,3,1
+S079,Microprocessors,4,1
+S079,Microprocessors,5,1
+S079,Microprocessors,6,1
+S079,Microprocessors,7,1
+S079,Microprocessors,8,0
+S079,Microprocessors,9,1
+S079,Microprocessors,10,0
+S079,CN,1,1
+S079,CN,2,1
+S079,CN,3,1
+S079,CN,4,1
+S079,CN,5,1
+S079,CN,6,1
+S079,CN,7,0
+S079,CN,8,0
+S079,CN,9,0
+S079,CN,10,0
+S080,Thermodynamics,1,1
+S080,Thermodynamics,2,1
+S080,Thermodynamics,3,1
+S080,Thermodynamics,4,1
+S080,Thermodynamics,5,1
+S080,Thermodynamics,6,1
+S080,Thermodynamics,7,1
+S080,Thermodynamics,8,1
+S080,Thermodynamics,9,1
+S080,Thermodynamics,10,1
+S080,Fluid Mechanics,1,1
+S080,Fluid Mechanics,2,1
+S080,Fluid Mechanics,3,1
+S080,Fluid Mechanics,4,1
+S080,Fluid Mechanics,5,1
+S080,Fluid Mechanics,6,1
+S080,Fluid Mechanics,7,1
+S080,Fluid Mechanics,8,1
+S080,Fluid Mechanics,9,1
+S080,Fluid Mechanics,10,1
+S080,Machine Design,1,1
+S080,Machine Design,2,1
+S080,Machine Design,3,1
+S080,Machine Design,4,1
+S080,Machine Design,5,1
+S080,Machine Design,6,1
+S080,Machine Design,7,1
+S080,Machine Design,8,1
+S080,Machine Design,9,1
+S080,Machine Design,10,1
+S080,Manufacturing,1,1
+S080,Manufacturing,2,0
+S080,Manufacturing,3,1
+S080,Manufacturing,4,1
+S080,Manufacturing,5,1
+S080,Manufacturing,6,1
+S080,Manufacturing,7,1
+S080,Manufacturing,8,1
+S080,Manufacturing,9,1
+S080,Manufacturing,10,1
+S081,DSA,1,1
+S081,DSA,2,1
+S081,DSA,3,1
+S081,DSA,4,1
+S081,DSA,5,1
+S081,DSA,6,1
+S081,DSA,7,1
+S081,DSA,8,1
+S081,DSA,9,1
+S081,DSA,10,1
+S081,DBMS,1,1
+S081,DBMS,2,1
+S081,DBMS,3,1
+S081,DBMS,4,1
+S081,DBMS,5,1
+S081,DBMS,6,1
+S081,DBMS,7,1
+S081,DBMS,8,1
+S081,DBMS,9,1
+S081,DBMS,10,1
+S081,OS,1,1
+S081,OS,2,1
+S081,OS,3,0
+S081,OS,4,1
+S081,OS,5,1
+S081,OS,6,1
+S081,OS,7,1
+S081,OS,8,1
+S081,OS,9,0
+S081,OS,10,1
+S081,CN,1,1
+S081,CN,2,1
+S081,CN,3,1
+S081,CN,4,1
+S081,CN,5,1
+S081,CN,6,1
+S081,CN,7,1
+S081,CN,8,1
+S081,CN,9,1
+S081,CN,10,1
+S082,Thermodynamics,1,1
+S082,Thermodynamics,2,1
+S082,Thermodynamics,3,1
+S082,Thermodynamics,4,1
+S082,Thermodynamics,5,1
+S082,Thermodynamics,6,1
+S082,Thermodynamics,7,1
+S082,Thermodynamics,8,1
+S082,Thermodynamics,9,1
+S082,Thermodynamics,10,1
+S082,Fluid Mechanics,1,1
+S082,Fluid Mechanics,2,1
+S082,Fluid Mechanics,3,1
+S082,Fluid Mechanics,4,1
+S082,Fluid Mechanics,5,1
+S082,Fluid Mechanics,6,1
+S082,Fluid Mechanics,7,1
+S082,Fluid Mechanics,8,1
+S082,Fluid Mechanics,9,1
+S082,Fluid Mechanics,10,1
+S082,Machine Design,1,0
+S082,Machine Design,2,1
+S082,Machine Design,3,1
+S082,Machine Design,4,1
+S082,Machine Design,5,1
+S082,Machine Design,6,1
+S082,Machine Design,7,1
+S082,Machine Design,8,1
+S082,Machine Design,9,1
+S082,Machine Design,10,1
+S082,Manufacturing,1,1
+S082,Manufacturing,2,1
+S082,Manufacturing,3,1
+S082,Manufacturing,4,1
+S082,Manufacturing,5,1
+S082,Manufacturing,6,1
+S082,Manufacturing,7,1
+S082,Manufacturing,8,1
+S082,Manufacturing,9,1
+S082,Manufacturing,10,1
+S083,Thermodynamics,1,1
+S083,Thermodynamics,2,1
+S083,Thermodynamics,3,1
+S083,Thermodynamics,4,1
+S083,Thermodynamics,5,1
+S083,Thermodynamics,6,1
+S083,Thermodynamics,7,1
+S083,Thermodynamics,8,1
+S083,Thermodynamics,9,1
+S083,Thermodynamics,10,1
+S083,Fluid Mechanics,1,1
+S083,Fluid Mechanics,2,1
+S083,Fluid Mechanics,3,0
+S083,Fluid Mechanics,4,1
+S083,Fluid Mechanics,5,1
+S083,Fluid Mechanics,6,1
+S083,Fluid Mechanics,7,1
+S083,Fluid Mechanics,8,1
+S083,Fluid Mechanics,9,1
+S083,Fluid Mechanics,10,1
+S083,Machine Design,1,1
+S083,Machine Design,2,1
+S083,Machine Design,3,1
+S083,Machine Design,4,1
+S083,Machine Design,5,1
+S083,Machine Design,6,1
+S083,Machine Design,7,1
+S083,Machine Design,8,1
+S083,Machine Design,9,1
+S083,Machine Design,10,1
+S083,Manufacturing,1,1
+S083,Manufacturing,2,1
+S083,Manufacturing,3,1
+S083,Manufacturing,4,1
+S083,Manufacturing,5,1
+S083,Manufacturing,6,1
+S083,Manufacturing,7,1
+S083,Manufacturing,8,0
+S083,Manufacturing,9,1
+S083,Manufacturing,10,1
+S084,Signals,1,1
+S084,Signals,2,1
+S084,Signals,3,1
+S084,Signals,4,1
+S084,Signals,5,1
+S084,Signals,6,1
+S084,Signals,7,0
+S084,Signals,8,0
+S084,Signals,9,0
+S084,Signals,10,1
+S084,VLSI,1,1
+S084,VLSI,2,1
+S084,VLSI,3,1
+S084,VLSI,4,1
+S084,VLSI,5,1
+S084,VLSI,6,1
+S084,VLSI,7,0
+S084,VLSI,8,1
+S084,VLSI,9,1
+S084,VLSI,10,1
+S084,Microprocessors,1,1
+S084,Microprocessors,2,1
+S084,Microprocessors,3,1
+S084,Microprocessors,4,1
+S084,Microprocessors,5,1
+S084,Microprocessors,6,1
+S084,Microprocessors,7,1
+S084,Microprocessors,8,1
+S084,Microprocessors,9,0
+S084,Microprocessors,10,1
+S084,CN,1,1
+S084,CN,2,1
+S084,CN,3,1
+S084,CN,4,1
+S084,CN,5,1
+S084,CN,6,1
+S084,CN,7,1
+S084,CN,8,1
+S084,CN,9,1
+S084,CN,10,0
+S085,DSA,8,1
+S085,DSA,9,1
+S085,DSA,10,1
+S085,DBMS,8,1
+S085,DBMS,9,1
+S085,DBMS,10,1
+S085,OS,8,1
+S085,OS,9,1
+S085,OS,10,1
+S085,CN,8,1
+S085,CN,9,1
+S085,CN,10,1
+S086,Signals,1,1
+S086,Signals,2,1
+S086,Signals,3,1
+S086,Signals,4,1
+S086,Signals,5,1
+S086,Signals,6,1
+S086,Signals,7,1
+S086,Signals,8,1
+S086,Signals,9,1
+S086,Signals,10,1
+S086,VLSI,1,1
+S086,VLSI,2,0
+S086,VLSI,3,1
+S086,VLSI,4,1
+S086,VLSI,5,1
+S086,VLSI,6,1
+S086,VLSI,7,1
+S086,VLSI,8,1
+S086,VLSI,9,1
+S086,VLSI,10,1
+S086,Microprocessors,1,1
+S086,Microprocessors,2,1
+S086,Microprocessors,3,1
+S086,Microprocessors,4,1
+S086,Microprocessors,5,1
+S086,Microprocessors,6,1
+S086,Microprocessors,7,1
+S086,Microprocessors,8,0
+S086,Microprocessors,9,1
+S086,Microprocessors,10,1
+S086,CN,1,1
+S086,CN,2,1
+S086,CN,3,1
+S086,CN,4,1
+S086,CN,5,1
+S086,CN,6,1
+S086,CN,7,0
+S086,CN,8,1
+S086,CN,9,1
+S086,CN,10,1
+S087,DSA,1,1
+S087,DSA,2,1
+S087,DSA,3,1
+S087,DSA,4,1
+S087,DSA,5,1
+S087,DSA,6,1
+S087,DSA,7,1
+S087,DSA,8,0
+S087,DSA,9,1
+S087,DSA,10,0
+S087,DBMS,1,1
+S087,DBMS,2,1
+S087,DBMS,3,1
+S087,DBMS,4,1
+S087,DBMS,5,1
+S087,DBMS,6,1
+S087,DBMS,7,0
+S087,DBMS,8,0
+S087,DBMS,9,0
+S087,DBMS,10,0
+S087,OS,1,1
+S087,OS,2,1
+S087,OS,3,1
+S087,OS,4,1
+S087,OS,5,1
+S087,OS,6,1
+S087,OS,7,0
+S087,OS,8,0
+S087,OS,9,1
+S087,OS,10,1
+S087,CN,1,1
+S087,CN,2,1
+S087,CN,3,1
+S087,CN,4,1
+S087,CN,5,1
+S087,CN,6,1
+S087,CN,7,1
+S087,CN,8,1
+S087,CN,9,0
+S087,CN,10,0
+S088,DSA,1,1
+S088,DSA,2,1
+S088,DSA,3,1
+S088,DSA,4,1
+S088,DSA,5,1
+S088,DSA,6,1
+S088,DSA,7,1
+S088,DSA,8,1
+S088,DSA,9,1
+S088,DSA,10,1
+S088,DBMS,1,1
+S088,DBMS,2,1
+S088,DBMS,3,1
+S088,DBMS,4,1
+S088,DBMS,5,1
+S088,DBMS,6,1
+S088,DBMS,7,1
+S088,DBMS,8,1
+S088,DBMS,9,1
+S088,DBMS,10,1
+S088,OS,1,0
+S088,OS,2,1
+S088,OS,3,1
+S088,OS,4,1
+S088,OS,5,1
+S088,OS,6,1
+S088,OS,7,1
+S088,OS,8,1
+S088,OS,9,1
+S088,OS,10,1
+S088,CN,1,1
+S088,CN,2,1
+S088,CN,3,1
+S088,CN,4,1
+S088,CN,5,1
+S088,CN,6,1
+S088,CN,7,0
+S088,CN,8,1
+S088,CN,9,1
+S088,CN,10,1
+S089,Thermodynamics,1,1
+S089,Thermodynamics,2,1
+S089,Thermodynamics,3,1
+S089,Thermodynamics,4,1
+S089,Thermodynamics,5,1
+S089,Thermodynamics,6,1
+S089,Thermodynamics,7,1
+S089,Thermodynamics,8,1
+S089,Thermodynamics,9,1
+S089,Thermodynamics,10,1
+S089,Fluid Mechanics,1,1
+S089,Fluid Mechanics,2,1
+S089,Fluid Mechanics,3,1
+S089,Fluid Mechanics,4,1
+S089,Fluid Mechanics,5,1
+S089,Fluid Mechanics,6,1
+S089,Fluid Mechanics,7,1
+S089,Fluid Mechanics,8,1
+S089,Fluid Mechanics,9,1
+S089,Fluid Mechanics,10,1
+S089,Machine Design,1,0
+S089,Machine Design,2,1
+S089,Machine Design,3,1
+S089,Machine Design,4,1
+S089,Machine Design,5,1
+S089,Machine Design,6,0
+S089,Machine Design,7,1
+S089,Machine Design,8,1
+S089,Machine Design,9,1
+S089,Machine Design,10,1
+S089,Manufacturing,1,1
+S089,Manufacturing,2,1
+S089,Manufacturing,3,1
+S089,Manufacturing,4,1
+S089,Manufacturing,5,0
+S089,Manufacturing,6,1
+S089,Manufacturing,7,1
+S089,Manufacturing,8,1
+S089,Manufacturing,9,1
+S089,Manufacturing,10,1
+S090,Signals,1,1
+S090,Signals,2,1
+S090,Signals,3,1
+S090,Signals,4,1
+S090,Signals,5,1
+S090,Signals,6,1
+S090,Signals,7,1
+S090,Signals,8,1
+S090,Signals,9,0
+S090,Signals,10,1
+S090,VLSI,1,1
+S090,VLSI,2,1
+S090,VLSI,3,1
+S090,VLSI,4,1
+S090,VLSI,5,1
+S090,VLSI,6,1
+S090,VLSI,7,1
+S090,VLSI,8,0
+S090,VLSI,9,1
+S090,VLSI,10,1
+S090,Microprocessors,1,1
+S090,Microprocessors,2,1
+S090,Microprocessors,3,1
+S090,Microprocessors,4,0
+S090,Microprocessors,5,1
+S090,Microprocessors,6,1
+S090,Microprocessors,7,1
+S090,Microprocessors,8,1
+S090,Microprocessors,9,1
+S090,Microprocessors,10,1
+S090,CN,1,1
+S090,CN,2,1
+S090,CN,3,1
+S090,CN,4,1
+S090,CN,5,1
+S090,CN,6,1
+S090,CN,7,0
+S090,CN,8,1
+S090,CN,9,1
+S090,CN,10,1
+S091,DSA,1,1
+S091,DSA,2,1
+S091,DSA,3,1
+S091,DSA,4,1
+S091,DSA,5,1
+S091,DSA,6,1
+S091,DSA,7,0
+S091,DSA,8,1
+S091,DSA,9,1
+S091,DSA,10,1
+S091,DBMS,1,1
+S091,DBMS,2,1
+S091,DBMS,3,1
+S091,DBMS,4,1
+S091,DBMS,5,1
+S091,DBMS,6,1
+S091,DBMS,7,0
+S091,DBMS,8,1
+S091,DBMS,9,0
+S091,DBMS,10,1
+S091,OS,1,1
+S091,OS,2,1
+S091,OS,3,1
+S091,OS,4,0
+S091,OS,5,1
+S091,OS,6,1
+S091,OS,7,1
+S091,OS,8,1
+S091,OS,9,0
+S091,OS,10,1
+S091,CN,1,1
+S091,CN,2,1
+S091,CN,3,1
+S091,CN,4,1
+S091,CN,5,1
+S091,CN,6,0
+S091,CN,7,0
+S091,CN,8,0
+S091,CN,9,1
+S091,CN,10,0
+S092,Thermodynamics,1,1
+S092,Thermodynamics,2,1
+S092,Thermodynamics,3,0
+S092,Thermodynamics,4,1
+S092,Thermodynamics,5,1
+S092,Thermodynamics,6,1
+S092,Thermodynamics,7,1
+S092,Thermodynamics,8,0
+S092,Thermodynamics,9,1
+S092,Thermodynamics,10,1
+S092,Fluid Mechanics,1,1
+S092,Fluid Mechanics,2,0
+S092,Fluid Mechanics,3,0
+S092,Fluid Mechanics,4,1
+S092,Fluid Mechanics,5,1
+S092,Fluid Mechanics,6,0
+S092,Fluid Mechanics,7,1
+S092,Fluid Mechanics,8,1
+S092,Fluid Mechanics,9,1
+S092,Fluid Mechanics,10,0
+S092,Machine Design,1,0
+S092,Machine Design,2,1
+S092,Machine Design,3,1
+S092,Machine Design,4,1
+S092,Machine Design,5,1
+S092,Machine Design,6,1
+S092,Machine Design,7,0
+S092,Machine Design,8,1
+S092,Machine Design,9,1
+S092,Machine Design,10,1
+S092,Manufacturing,1,1
+S092,Manufacturing,2,1
+S092,Manufacturing,3,0
+S092,Manufacturing,4,1
+S092,Manufacturing,5,1
+S092,Manufacturing,6,0
+S092,Manufacturing,7,1
+S092,Manufacturing,8,1
+S092,Manufacturing,9,1
+S092,Manufacturing,10,1
+S093,Signals,1,0
+S093,Signals,2,1
+S093,Signals,3,1
+S093,Signals,4,1
+S093,Signals,5,0
+S093,Signals,6,1
+S093,Signals,7,1
+S093,Signals,8,1
+S093,Signals,9,1
+S093,Signals,10,1
+S093,VLSI,1,1
+S093,VLSI,2,0
+S093,VLSI,3,1
+S093,VLSI,4,1
+S093,VLSI,5,1
+S093,VLSI,6,1
+S093,VLSI,7,1
+S093,VLSI,8,1
+S093,VLSI,9,1
+S093,VLSI,10,1
+S093,Microprocessors,1,1
+S093,Microprocessors,2,1
+S093,Microprocessors,3,1
+S093,Microprocessors,4,1
+S093,Microprocessors,5,1
+S093,Microprocessors,6,0
+S093,Microprocessors,7,1
+S093,Microprocessors,8,1
+S093,Microprocessors,9,1
+S093,Microprocessors,10,0
+S093,CN,1,0
+S093,CN,2,1
+S093,CN,3,1
+S093,CN,4,1
+S093,CN,5,1
+S093,CN,6,1
+S093,CN,7,1
+S093,CN,8,1
+S093,CN,9,1
+S093,CN,10,1
+S094,Thermodynamics,1,1
+S094,Thermodynamics,2,0
+S094,Thermodynamics,3,1
+S094,Thermodynamics,4,1
+S094,Thermodynamics,5,1
+S094,Thermodynamics,6,1
+S094,Thermodynamics,7,1
+S094,Thermodynamics,8,1
+S094,Thermodynamics,9,1
+S094,Thermodynamics,10,1
+S094,Fluid Mechanics,1,1
+S094,Fluid Mechanics,2,1
+S094,Fluid Mechanics,3,1
+S094,Fluid Mechanics,4,1
+S094,Fluid Mechanics,5,1
+S094,Fluid Mechanics,6,1
+S094,Fluid Mechanics,7,1
+S094,Fluid Mechanics,8,1
+S094,Fluid Mechanics,9,1
+S094,Fluid Mechanics,10,1
+S094,Machine Design,1,0
+S094,Machine Design,2,1
+S094,Machine Design,3,0
+S094,Machine Design,4,1
+S094,Machine Design,5,1
+S094,Machine Design,6,1
+S094,Machine Design,7,1
+S094,Machine Design,8,1
+S094,Machine Design,9,1
+S094,Machine Design,10,1
+S094,Manufacturing,1,1
+S094,Manufacturing,2,1
+S094,Manufacturing,3,1
+S094,Manufacturing,4,1
+S094,Manufacturing,5,1
+S094,Manufacturing,6,0
+S094,Manufacturing,7,1
+S094,Manufacturing,8,1
+S094,Manufacturing,9,1
+S094,Manufacturing,10,1
+S095,DSA,1,1
+S095,DSA,2,1
+S095,DSA,3,1
+S095,DSA,4,1
+S095,DSA,5,1
+S095,DSA,6,1
+S095,DSA,7,1
+S095,DSA,8,1
+S095,DSA,9,1
+S095,DSA,10,1
+S095,DBMS,1,0
+S095,DBMS,2,1
+S095,DBMS,3,1
+S095,DBMS,4,1
+S095,DBMS,5,1
+S095,DBMS,6,1
+S095,DBMS,7,1
+S095,DBMS,8,1
+S095,DBMS,9,1
+S095,DBMS,10,1
+S095,OS,1,1
+S095,OS,2,1
+S095,OS,3,0
+S095,OS,4,1
+S095,OS,5,1
+S095,OS,6,1
+S095,OS,7,1
+S095,OS,8,0
+S095,OS,9,0
+S095,OS,10,1
+S095,CN,1,1
+S095,CN,2,0
+S095,CN,3,1
+S095,CN,4,1
+S095,CN,5,0
+S095,CN,6,1
+S095,CN,7,1
+S095,CN,8,0
+S095,CN,9,1
+S095,CN,10,1
+S096,DSA,1,1
+S096,DSA,2,1
+S096,DSA,3,1
+S096,DSA,4,0
+S096,DSA,5,1
+S096,DSA,6,1
+S096,DSA,7,0
+S096,DSA,8,1
+S096,DSA,9,1
+S096,DSA,10,1
+S096,DBMS,1,1
+S096,DBMS,2,1
+S096,DBMS,3,1
+S096,DBMS,4,1
+S096,DBMS,5,1
+S096,DBMS,6,1
+S096,DBMS,7,1
+S096,DBMS,8,0
+S096,DBMS,9,1
+S096,DBMS,10,1
+S096,OS,1,1
+S096,OS,2,1
+S096,OS,3,1
+S096,OS,4,1
+S096,OS,5,1
+S096,OS,6,0
+S096,OS,7,1
+S096,OS,8,1
+S096,OS,9,0
+S096,OS,10,1
+S096,CN,1,1
+S096,CN,2,1
+S096,CN,3,0
+S096,CN,4,1
+S096,CN,5,1
+S096,CN,6,1
+S096,CN,7,0
+S096,CN,8,0
+S096,CN,9,1
+S096,CN,10,1
+S097,Signals,8,1
+S097,Signals,9,1
+S097,Signals,10,1
+S097,VLSI,8,1
+S097,VLSI,9,1
+S097,VLSI,10,1
+S097,Microprocessors,8,1
+S097,Microprocessors,9,1
+S097,Microprocessors,10,0
+S097,CN,8,1
+S097,CN,9,1
+S097,CN,10,1
+S098,Thermodynamics,1,1
+S098,Thermodynamics,2,1
+S098,Thermodynamics,3,1
+S098,Thermodynamics,4,1
+S098,Thermodynamics,5,1
+S098,Thermodynamics,6,1
+S098,Thermodynamics,7,1
+S098,Thermodynamics,8,1
+S098,Thermodynamics,9,1
+S098,Thermodynamics,10,1
+S098,Fluid Mechanics,1,1
+S098,Fluid Mechanics,2,1
+S098,Fluid Mechanics,3,1
+S098,Fluid Mechanics,4,1
+S098,Fluid Mechanics,5,1
+S098,Fluid Mechanics,6,1
+S098,Fluid Mechanics,7,1
+S098,Fluid Mechanics,8,1
+S098,Fluid Mechanics,9,1
+S098,Fluid Mechanics,10,1
+S098,Machine Design,1,1
+S098,Machine Design,2,1
+S098,Machine Design,3,1
+S098,Machine Design,4,0
+S098,Machine Design,5,1
+S098,Machine Design,6,1
+S098,Machine Design,7,1
+S098,Machine Design,8,1
+S098,Machine Design,9,1
+S098,Machine Design,10,1
+S098,Manufacturing,1,1
+S098,Manufacturing,2,1
+S098,Manufacturing,3,1
+S098,Manufacturing,4,1
+S098,Manufacturing,5,1
+S098,Manufacturing,6,0
+S098,Manufacturing,7,0
+S098,Manufacturing,8,1
+S098,Manufacturing,9,0
+S098,Manufacturing,10,1
+S099,Thermodynamics,1,1
+S099,Thermodynamics,2,1
+S099,Thermodynamics,3,1
+S099,Thermodynamics,4,1
+S099,Thermodynamics,5,1
+S099,Thermodynamics,6,1
+S099,Thermodynamics,7,1
+S099,Thermodynamics,8,1
+S099,Thermodynamics,9,1
+S099,Thermodynamics,10,1
+S099,Fluid Mechanics,1,1
+S099,Fluid Mechanics,2,1
+S099,Fluid Mechanics,3,1
+S099,Fluid Mechanics,4,0
+S099,Fluid Mechanics,5,1
+S099,Fluid Mechanics,6,1
+S099,Fluid Mechanics,7,1
+S099,Fluid Mechanics,8,1
+S099,Fluid Mechanics,9,1
+S099,Fluid Mechanics,10,1
+S099,Machine Design,1,1
+S099,Machine Design,2,1
+S099,Machine Design,3,1
+S099,Machine Design,4,1
+S099,Machine Design,5,1
+S099,Machine Design,6,1
+S099,Machine Design,7,1
+S099,Machine Design,8,1
+S099,Machine Design,9,1
+S099,Machine Design,10,1
+S099,Manufacturing,1,1
+S099,Manufacturing,2,1
+S099,Manufacturing,3,1
+S099,Manufacturing,4,1
+S099,Manufacturing,5,1
+S099,Manufacturing,6,1
+S099,Manufacturing,7,1
+S099,Manufacturing,8,1
+S099,Manufacturing,9,1
+S099,Manufacturing,10,1
+S100,DSA,1,1
+S100,DSA,2,1
+S100,DSA,3,0
+S100,DSA,4,1
+S100,DSA,5,0
+S100,DSA,6,1
+S100,DSA,7,0
+S100,DSA,8,0
+S100,DSA,9,1
+S100,DSA,10,0
+S100,DBMS,1,1
+S100,DBMS,2,1
+S100,DBMS,3,1
+S100,DBMS,4,1
+S100,DBMS,5,1
+S100,DBMS,6,1
+S100,DBMS,7,1
+S100,DBMS,8,1
+S100,DBMS,9,0
+S100,DBMS,10,1
+S100,OS,1,1
+S100,OS,2,1
+S100,OS,3,0
+S100,OS,4,0
+S100,OS,5,1
+S100,OS,6,1
+S100,OS,7,1
+S100,OS,8,0
+S100,OS,9,1
+S100,OS,10,0
+S100,CN,1,1
+S100,CN,2,1
+S100,CN,3,1
+S100,CN,4,1
+S100,CN,5,1
+S100,CN,6,0
+S100,CN,7,1
+S100,CN,8,0
+S100,CN,9,0
+S100,CN,10,1

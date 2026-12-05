@@ -1,0 +1,4577 @@
+student_id,subject,week,type,submitted,late,score,max_score
+S001,DSA,2,assignment,1,0,8.4,10
+S001,DSA,3,quiz,1,0,16.5,20
+S001,DSA,3,lab,1,0,10.0,10
+S001,DSA,4,assignment,1,0,6.2,10
+S001,DSA,6,assignment,1,0,9.5,10
+S001,DSA,6,quiz,1,0,16.5,20
+S001,DSA,6,lab,1,0,10.0,10
+S001,DSA,8,assignment,1,0,8.4,10
+S001,DSA,8,internal,1,0,24.2,30
+S001,DSA,9,quiz,1,0,16.2,20
+S001,DSA,9,lab,1,0,10.0,10
+S001,DSA,10,assignment,1,0,6.7,10
+S001,DBMS,2,assignment,1,1,7.2,10
+S001,DBMS,3,quiz,1,0,14.1,20
+S001,DBMS,3,lab,1,0,10.0,10
+S001,DBMS,4,assignment,1,0,7.2,10
+S001,DBMS,6,assignment,1,0,8.4,10
+S001,DBMS,6,quiz,1,0,17.6,20
+S001,DBMS,6,lab,1,0,10.0,10
+S001,DBMS,8,assignment,1,0,6.6,10
+S001,DBMS,8,internal,1,0,23.7,30
+S001,DBMS,9,quiz,1,0,15.3,20
+S001,DBMS,9,lab,1,0,10.0,10
+S001,DBMS,10,assignment,1,0,7.8,10
+S001,OS,2,assignment,1,0,9.1,10
+S001,OS,3,quiz,1,0,16.8,20
+S001,OS,3,lab,1,0,10.0,10
+S001,OS,4,assignment,1,0,8.4,10
+S001,OS,6,assignment,1,0,6.2,10
+S001,OS,6,quiz,1,0,15.3,20
+S001,OS,6,lab,1,0,10.0,10
+S001,OS,8,assignment,1,0,8.4,10
+S001,OS,8,internal,1,0,24.1,30
+S001,OS,9,quiz,1,0,17.6,20
+S001,OS,9,lab,1,0,10.0,10
+S001,OS,10,assignment,1,0,6.4,10
+S001,CN,2,assignment,1,0,8.7,10
+S001,CN,3,quiz,1,0,15.7,20
+S001,CN,3,lab,1,0,10.0,10
+S001,CN,4,assignment,1,0,8.0,10
+S001,CN,6,assignment,1,0,6.1,10
+S001,CN,6,quiz,1,0,16.5,20
+S001,CN,6,lab,1,0,10.0,10
+S001,CN,8,assignment,1,1,9.6,10
+S001,CN,8,internal,1,0,26.3,30
+S001,CN,9,quiz,1,0,15.5,20
+S001,CN,9,lab,1,0,10.0,10
+S001,CN,10,assignment,1,1,7.2,10
+S002,DSA,2,assignment,1,0,9.9,10
+S002,DSA,3,quiz,1,0,13.4,20
+S002,DSA,3,lab,1,0,10.0,10
+S002,DSA,4,assignment,1,0,9.7,10
+S002,DSA,6,assignment,1,0,6.4,10
+S002,DSA,6,quiz,1,0,14.1,20
+S002,DSA,6,lab,1,0,10.0,10
+S002,DSA,8,assignment,1,0,6.8,10
+S002,DSA,8,internal,1,0,19.6,30
+S002,DSA,9,quiz,1,0,12.9,20
+S002,DSA,9,lab,1,0,10.0,10
+S002,DSA,10,assignment,1,0,7.6,10
+S002,DBMS,2,assignment,1,1,7.1,10
+S002,DBMS,3,quiz,1,0,12.7,20
+S002,DBMS,3,lab,1,0,10.0,10
+S002,DBMS,4,assignment,1,0,7.1,10
+S002,DBMS,6,assignment,1,0,8.2,10
+S002,DBMS,6,quiz,1,0,14.2,20
+S002,DBMS,6,lab,1,0,10.0,10
+S002,DBMS,8,assignment,1,0,6.6,10
+S002,DBMS,8,internal,1,0,20.6,30
+S002,DBMS,9,quiz,1,0,14.1,20
+S002,DBMS,9,lab,1,0,10.0,10
+S002,DBMS,10,assignment,1,0,8.9,10
+S002,OS,2,assignment,1,0,9.1,10
+S002,OS,3,quiz,1,0,13.0,20
+S002,OS,3,lab,1,0,10.0,10
+S002,OS,4,assignment,1,0,6.5,10
+S002,OS,6,assignment,1,0,9.5,10
+S002,OS,6,quiz,1,0,12.6,20
+S002,OS,6,lab,1,0,10.0,10
+S002,OS,8,assignment,1,0,8.5,10
+S002,OS,8,internal,1,0,19.1,30
+S002,OS,9,quiz,1,0,13.0,20
+S002,OS,9,lab,1,0,10.0,10
+S002,OS,10,assignment,1,0,7.2,10
+S002,CN,2,assignment,0,0,0.0,10
+S002,CN,3,quiz,1,0,14.4,20
+S002,CN,3,lab,1,0,10.0,10
+S002,CN,4,assignment,1,0,8.6,10
+S002,CN,6,assignment,1,0,9.5,10
+S002,CN,6,quiz,1,0,12.3,20
+S002,CN,6,lab,1,0,10.0,10
+S002,CN,8,assignment,1,1,7.9,10
+S002,CN,8,internal,1,0,20.3,30
+S002,CN,9,quiz,1,0,12.5,20
+S002,CN,9,lab,1,0,10.0,10
+S002,CN,10,assignment,1,0,9.0,10
+S003,DSA,2,assignment,1,0,8.1,10
+S003,DSA,3,quiz,1,0,14.8,20
+S003,DSA,3,lab,1,0,10.0,10
+S003,DSA,4,assignment,1,1,6.4,10
+S003,DSA,6,assignment,1,0,6.1,10
+S003,DSA,6,quiz,1,0,15.1,20
+S003,DSA,6,lab,1,0,10.0,10
+S003,DSA,8,assignment,1,0,8.0,10
+S003,DSA,8,internal,1,0,22.4,30
+S003,DSA,9,quiz,1,0,15.5,20
+S003,DSA,9,lab,1,0,10.0,10
+S003,DSA,10,assignment,1,0,6.9,10
+S003,DBMS,2,assignment,1,0,6.3,10
+S003,DBMS,3,quiz,1,0,14.4,20
+S003,DBMS,3,lab,1,0,10.0,10
+S003,DBMS,4,assignment,1,0,9.7,10
+S003,DBMS,6,assignment,1,0,9.2,10
+S003,DBMS,6,quiz,1,0,14.7,20
+S003,DBMS,6,lab,1,0,10.0,10
+S003,DBMS,8,assignment,1,0,9.2,10
+S003,DBMS,8,internal,1,0,24.8,30
+S003,DBMS,9,quiz,1,0,15.3,20
+S003,DBMS,9,lab,1,0,10.0,10
+S003,DBMS,10,assignment,1,0,6.4,10
+S003,OS,2,assignment,1,0,6.9,10
+S003,OS,3,quiz,1,0,16.4,20
+S003,OS,3,lab,1,0,10.0,10
+S003,OS,4,assignment,1,0,9.4,10
+S003,OS,6,assignment,1,0,6.0,10
+S003,OS,6,quiz,1,0,14.9,20
+S003,OS,6,lab,1,0,10.0,10
+S003,OS,8,assignment,1,1,6.9,10
+S003,OS,8,internal,1,0,22.2,30
+S003,OS,9,quiz,1,0,14.4,20
+S003,OS,9,lab,1,0,10.0,10
+S003,OS,10,assignment,1,0,8.1,10
+S003,CN,2,assignment,1,0,8.8,10
+S003,CN,3,quiz,1,0,15.4,20
+S003,CN,3,lab,1,0,10.0,10
+S003,CN,4,assignment,1,0,9.8,10
+S003,CN,6,assignment,1,1,7.0,10
+S003,CN,6,quiz,1,0,15.1,20
+S003,CN,6,lab,1,0,10.0,10
+S003,CN,8,assignment,1,0,7.1,10
+S003,CN,8,internal,1,0,22.9,30
+S003,CN,9,quiz,1,0,14.7,20
+S003,CN,9,lab,1,0,10.0,10
+S003,CN,10,assignment,1,0,7.1,10
+S004,DSA,2,assignment,0,0,0.0,10
+S004,DSA,3,quiz,1,0,13.3,20
+S004,DSA,3,lab,1,0,10.0,10
+S004,DSA,4,assignment,1,0,7.0,10
+S004,DSA,6,assignment,1,1,8.7,10
+S004,DSA,6,quiz,1,0,12.9,20
+S004,DSA,6,lab,1,0,10.0,10
+S004,DSA,8,assignment,1,0,9.0,10
+S004,DSA,8,internal,1,0,20.6,30
+S004,DSA,9,quiz,1,0,12.0,20
+S004,DSA,9,lab,1,0,10.0,10
+S004,DSA,10,assignment,1,0,7.5,10
+S004,DBMS,2,assignment,1,0,8.5,10
+S004,DBMS,3,quiz,1,0,13.5,20
+S004,DBMS,3,lab,1,0,10.0,10
+S004,DBMS,4,assignment,1,0,6.4,10
+S004,DBMS,6,assignment,1,0,9.3,10
+S004,DBMS,6,quiz,1,0,15.1,20
+S004,DBMS,6,lab,1,0,10.0,10
+S004,DBMS,8,assignment,1,0,7.3,10
+S004,DBMS,8,internal,1,0,22.0,30
+S004,DBMS,9,quiz,1,0,13.8,20
+S004,DBMS,9,lab,1,0,10.0,10
+S004,DBMS,10,assignment,1,0,6.1,10
+S004,OS,2,assignment,1,0,8.0,10
+S004,OS,3,quiz,1,0,13.6,20
+S004,OS,3,lab,1,0,10.0,10
+S004,OS,4,assignment,1,0,6.7,10
+S004,OS,6,assignment,1,0,8.8,10
+S004,OS,6,quiz,1,0,11.7,20
+S004,OS,6,lab,1,0,10.0,10
+S004,OS,8,assignment,1,0,7.5,10
+S004,OS,8,internal,1,0,18.2,30
+S004,OS,9,quiz,1,0,12.6,20
+S004,OS,9,lab,1,0,10.0,10
+S004,OS,10,assignment,1,0,9.7,10
+S004,CN,2,assignment,1,0,9.5,10
+S004,CN,3,quiz,1,0,13.7,20
+S004,CN,3,lab,1,0,10.0,10
+S004,CN,4,assignment,1,0,9.3,10
+S004,CN,6,assignment,1,0,8.2,10
+S004,CN,6,quiz,1,0,11.7,20
+S004,CN,6,lab,1,0,10.0,10
+S004,CN,8,assignment,1,0,8.1,10
+S004,CN,8,internal,1,0,18.9,30
+S004,CN,9,quiz,1,0,12.7,20
+S004,CN,9,lab,1,0,10.0,10
+S004,CN,10,assignment,1,0,9.6,10
+S005,Thermodynamics,2,assignment,1,1,7.4,10
+S005,Thermodynamics,3,quiz,1,0,14.7,20
+S005,Thermodynamics,3,lab,1,0,10.0,10
+S005,Thermodynamics,4,assignment,1,1,9.5,10
+S005,Thermodynamics,6,assignment,1,1,9.1,10
+S005,Thermodynamics,6,quiz,1,0,14.5,20
+S005,Thermodynamics,6,lab,1,0,10.0,10
+S005,Thermodynamics,8,assignment,0,0,0.0,10
+S005,Thermodynamics,8,internal,1,0,20.2,30
+S005,Thermodynamics,9,quiz,1,0,14.4,20
+S005,Thermodynamics,9,lab,1,0,10.0,10
+S005,Thermodynamics,10,assignment,0,0,0.0,10
+S005,Fluid Mechanics,2,assignment,1,0,6.6,10
+S005,Fluid Mechanics,3,quiz,1,0,14.4,20
+S005,Fluid Mechanics,3,lab,1,0,10.0,10
+S005,Fluid Mechanics,4,assignment,0,0,0.0,10
+S005,Fluid Mechanics,6,assignment,1,0,6.0,10
+S005,Fluid Mechanics,6,quiz,1,0,15.0,20
+S005,Fluid Mechanics,6,lab,1,0,10.0,10
+S005,Fluid Mechanics,8,assignment,0,0,0.0,10
+S005,Fluid Mechanics,8,internal,1,0,21.7,30
+S005,Fluid Mechanics,9,quiz,1,0,13.5,20
+S005,Fluid Mechanics,9,lab,1,0,10.0,10
+S005,Fluid Mechanics,10,assignment,0,0,0.0,10
+S005,Machine Design,2,assignment,1,1,6.0,10
+S005,Machine Design,3,quiz,1,0,14.3,20
+S005,Machine Design,3,lab,1,0,10.0,10
+S005,Machine Design,4,assignment,1,0,8.8,10
+S005,Machine Design,6,assignment,1,1,8.6,10
+S005,Machine Design,6,quiz,1,0,13.0,20
+S005,Machine Design,6,lab,1,0,10.0,10
+S005,Machine Design,8,assignment,0,0,0.0,10
+S005,Machine Design,8,internal,1,0,22.4,30
+S005,Machine Design,9,quiz,1,0,13.2,20
+S005,Machine Design,9,lab,1,0,10.0,10
+S005,Machine Design,10,assignment,0,0,0.0,10
+S005,Manufacturing,2,assignment,1,0,6.9,10
+S005,Manufacturing,3,quiz,1,0,15.3,20
+S005,Manufacturing,3,lab,1,0,10.0,10
+S005,Manufacturing,4,assignment,1,1,8.6,10
+S005,Manufacturing,6,assignment,1,0,9.4,10
+S005,Manufacturing,6,quiz,1,0,13.3,20
+S005,Manufacturing,6,lab,1,0,10.0,10
+S005,Manufacturing,8,assignment,0,0,0.0,10
+S005,Manufacturing,8,internal,1,0,22.5,30
+S005,Manufacturing,9,quiz,1,0,16.1,20
+S005,Manufacturing,9,lab,1,0,10.0,10
+S005,Manufacturing,10,assignment,0,0,0.0,10
+S006,DSA,2,assignment,1,0,7.0,10
+S006,DSA,3,quiz,1,0,13.6,20
+S006,DSA,3,lab,1,0,10.0,10
+S006,DSA,4,assignment,1,0,9.6,10
+S006,DSA,6,assignment,1,0,8.5,10
+S006,DSA,6,quiz,1,0,14.0,20
+S006,DSA,6,lab,1,0,10.0,10
+S006,DSA,8,assignment,1,0,9.2,10
+S006,DSA,8,internal,1,0,24.6,30
+S006,DSA,9,quiz,1,0,13.8,20
+S006,DSA,9,lab,1,0,10.0,10
+S006,DSA,10,assignment,1,0,8.0,10
+S006,DBMS,2,assignment,1,0,6.8,10
+S006,DBMS,3,quiz,1,0,12.7,20
+S006,DBMS,3,lab,1,0,10.0,10
+S006,DBMS,4,assignment,1,0,6.1,10
+S006,DBMS,6,assignment,1,0,8.6,10
+S006,DBMS,6,quiz,1,0,14.7,20
+S006,DBMS,6,lab,1,0,10.0,10
+S006,DBMS,8,assignment,1,0,6.7,10
+S006,DBMS,8,internal,1,0,20.2,30
+S006,DBMS,9,quiz,1,0,14.4,20
+S006,DBMS,9,lab,1,0,10.0,10
+S006,DBMS,10,assignment,1,0,6.1,10
+S006,OS,2,assignment,1,0,9.7,10
+S006,OS,3,quiz,1,0,14.2,20
+S006,OS,3,lab,1,0,10.0,10
+S006,OS,4,assignment,1,0,9.9,10
+S006,OS,6,assignment,1,0,9.4,10
+S006,OS,6,quiz,1,0,13.6,20
+S006,OS,6,lab,1,0,10.0,10
+S006,OS,8,assignment,1,0,7.2,10
+S006,OS,8,internal,1,0,22.1,30
+S006,OS,9,quiz,1,0,13.4,20
+S006,OS,9,lab,1,0,10.0,10
+S006,OS,10,assignment,1,0,7.3,10
+S006,CN,2,assignment,1,0,6.7,10
+S006,CN,3,quiz,1,0,14.4,20
+S006,CN,3,lab,1,0,10.0,10
+S006,CN,4,assignment,1,0,8.8,10
+S006,CN,6,assignment,1,0,8.3,10
+S006,CN,6,quiz,1,0,13.8,20
+S006,CN,6,lab,1,0,10.0,10
+S006,CN,8,assignment,1,0,6.4,10
+S006,CN,8,internal,1,0,20.6,30
+S006,CN,9,quiz,1,0,12.6,20
+S006,CN,9,lab,1,0,10.0,10
+S006,CN,10,assignment,1,0,9.5,10
+S007,DSA,2,assignment,1,0,7.4,10
+S007,DSA,3,quiz,1,0,17.4,20
+S007,DSA,3,lab,1,0,10.0,10
+S007,DSA,4,assignment,1,0,9.2,10
+S007,DSA,6,assignment,1,0,9.5,10
+S007,DSA,6,quiz,1,0,15.9,20
+S007,DSA,6,lab,1,0,10.0,10
+S007,DSA,8,assignment,1,0,9.7,10
+S007,DSA,8,internal,1,0,25.5,30
+S007,DSA,9,quiz,1,0,20.0,20
+S007,DSA,9,lab,1,0,10.0,10
+S007,DSA,10,assignment,1,0,9.2,10
+S007,DBMS,2,assignment,1,0,8.6,10
+S007,DBMS,3,quiz,1,0,17.4,20
+S007,DBMS,3,lab,1,0,10.0,10
+S007,DBMS,4,assignment,1,0,9.6,10
+S007,DBMS,6,assignment,1,0,7.4,10
+S007,DBMS,6,quiz,1,0,17.1,20
+S007,DBMS,6,lab,1,0,10.0,10
+S007,DBMS,8,assignment,1,0,7.5,10
+S007,DBMS,8,internal,1,0,25.0,30
+S007,DBMS,9,quiz,1,0,15.6,20
+S007,DBMS,9,lab,1,0,10.0,10
+S007,DBMS,10,assignment,1,0,6.1,10
+S007,OS,2,assignment,1,0,7.9,10
+S007,OS,3,quiz,1,0,14.7,20
+S007,OS,3,lab,1,0,10.0,10
+S007,OS,4,assignment,1,0,8.4,10
+S007,OS,6,assignment,1,0,6.1,10
+S007,OS,6,quiz,1,0,16.9,20
+S007,OS,6,lab,1,0,10.0,10
+S007,OS,8,assignment,1,0,6.1,10
+S007,OS,8,internal,1,0,24.0,30
+S007,OS,9,quiz,1,0,17.6,20
+S007,OS,9,lab,1,0,10.0,10
+S007,OS,10,assignment,1,0,6.5,10
+S007,CN,2,assignment,1,0,8.1,10
+S007,CN,3,quiz,1,0,15.8,20
+S007,CN,3,lab,1,0,10.0,10
+S007,CN,4,assignment,1,0,8.5,10
+S007,CN,6,assignment,1,0,6.3,10
+S007,CN,6,quiz,1,0,17.2,20
+S007,CN,6,lab,1,0,10.0,10
+S007,CN,8,assignment,1,0,6.2,10
+S007,CN,8,internal,1,0,28.3,30
+S007,CN,9,quiz,1,0,18.3,20
+S007,CN,9,lab,1,0,10.0,10
+S007,CN,10,assignment,1,0,8.5,10
+S008,DSA,2,assignment,1,0,7.3,10
+S008,DSA,3,quiz,1,0,19.6,20
+S008,DSA,3,lab,1,0,10.0,10
+S008,DSA,4,assignment,1,0,7.8,10
+S008,DSA,6,assignment,1,0,6.3,10
+S008,DSA,6,quiz,1,0,20.0,20
+S008,DSA,6,lab,1,0,10.0,10
+S008,DSA,8,assignment,1,0,6.1,10
+S008,DSA,8,internal,1,0,14.3,30
+S008,DSA,9,quiz,1,0,15.4,20
+S008,DSA,9,lab,1,0,10.0,10
+S008,DSA,10,assignment,1,0,6.6,10
+S008,DBMS,2,assignment,1,0,7.0,10
+S008,DBMS,3,quiz,1,0,17.1,20
+S008,DBMS,3,lab,1,0,10.0,10
+S008,DBMS,4,assignment,1,0,8.6,10
+S008,DBMS,6,assignment,1,0,7.1,10
+S008,DBMS,6,quiz,1,0,15.7,20
+S008,DBMS,6,lab,1,0,10.0,10
+S008,DBMS,8,assignment,1,0,9.8,10
+S008,DBMS,8,internal,1,0,16.0,30
+S008,DBMS,9,quiz,1,0,9.1,20
+S008,DBMS,9,lab,1,0,10.0,10
+S008,DBMS,10,assignment,1,0,7.7,10
+S008,OS,2,assignment,1,0,7.0,10
+S008,OS,3,quiz,1,0,20.0,20
+S008,OS,3,lab,1,0,10.0,10
+S008,OS,4,assignment,1,0,6.1,10
+S008,OS,6,assignment,1,0,6.5,10
+S008,OS,6,quiz,1,0,19.6,20
+S008,OS,6,lab,1,0,10.0,10
+S008,OS,8,assignment,1,0,6.2,10
+S008,OS,8,internal,1,0,15.1,30
+S008,OS,9,quiz,1,0,15.9,20
+S008,OS,9,lab,1,0,10.0,10
+S008,OS,10,assignment,1,0,8.0,10
+S008,CN,2,assignment,1,0,7.9,10
+S008,CN,3,quiz,1,0,20.0,20
+S008,CN,3,lab,1,0,10.0,10
+S008,CN,4,assignment,1,0,7.6,10
+S008,CN,6,assignment,1,0,8.5,10
+S008,CN,6,quiz,1,0,19.1,20
+S008,CN,6,lab,1,0,10.0,10
+S008,CN,8,assignment,1,0,8.5,10
+S008,CN,8,internal,1,0,15.3,30
+S008,CN,9,quiz,1,0,12.0,20
+S008,CN,9,lab,1,0,10.0,10
+S008,CN,10,assignment,1,0,8.0,10
+S009,Thermodynamics,2,assignment,1,0,6.3,10
+S009,Thermodynamics,3,quiz,1,0,12.8,20
+S009,Thermodynamics,3,lab,1,0,10.0,10
+S009,Thermodynamics,4,assignment,1,0,8.3,10
+S009,Thermodynamics,6,assignment,1,0,9.8,10
+S009,Thermodynamics,6,quiz,1,0,13.1,20
+S009,Thermodynamics,6,lab,1,0,10.0,10
+S009,Thermodynamics,8,assignment,1,0,8.3,10
+S009,Thermodynamics,8,internal,1,0,21.9,30
+S009,Thermodynamics,9,quiz,1,0,11.8,20
+S009,Thermodynamics,9,lab,1,0,10.0,10
+S009,Thermodynamics,10,assignment,1,1,7.8,10
+S009,Fluid Mechanics,2,assignment,1,0,8.2,10
+S009,Fluid Mechanics,3,quiz,1,0,12.9,20
+S009,Fluid Mechanics,3,lab,1,0,10.0,10
+S009,Fluid Mechanics,4,assignment,1,0,9.8,10
+S009,Fluid Mechanics,6,assignment,1,0,9.6,10
+S009,Fluid Mechanics,6,quiz,1,0,13.6,20
+S009,Fluid Mechanics,6,lab,1,0,10.0,10
+S009,Fluid Mechanics,8,assignment,1,0,6.8,10
+S009,Fluid Mechanics,8,internal,1,0,18.8,30
+S009,Fluid Mechanics,9,quiz,1,0,13.3,20
+S009,Fluid Mechanics,9,lab,0,0,0.0,10
+S009,Fluid Mechanics,10,assignment,1,0,7.3,10
+S009,Machine Design,2,assignment,0,0,0.0,10
+S009,Machine Design,3,quiz,1,0,12.5,20
+S009,Machine Design,3,lab,1,0,10.0,10
+S009,Machine Design,4,assignment,1,0,6.5,10
+S009,Machine Design,6,assignment,1,0,8.8,10
+S009,Machine Design,6,quiz,1,0,13.9,20
+S009,Machine Design,6,lab,1,0,10.0,10
+S009,Machine Design,8,assignment,1,0,8.5,10
+S009,Machine Design,8,internal,1,0,20.1,30
+S009,Machine Design,9,quiz,1,0,13.6,20
+S009,Machine Design,9,lab,1,0,10.0,10
+S009,Machine Design,10,assignment,1,0,9.2,10
+S009,Manufacturing,2,assignment,1,1,7.1,10
+S009,Manufacturing,3,quiz,1,0,13.6,20
+S009,Manufacturing,3,lab,0,0,0.0,10
+S009,Manufacturing,4,assignment,1,0,9.2,10
+S009,Manufacturing,6,assignment,1,0,10.0,10
+S009,Manufacturing,6,quiz,1,0,12.3,20
+S009,Manufacturing,6,lab,1,0,10.0,10
+S009,Manufacturing,8,assignment,1,0,7.7,10
+S009,Manufacturing,8,internal,1,0,21.5,30
+S009,Manufacturing,9,quiz,1,0,12.5,20
+S009,Manufacturing,9,lab,1,0,10.0,10
+S009,Manufacturing,10,assignment,0,0,0.0,10
+S010,Thermodynamics,2,assignment,1,0,7.7,10
+S010,Thermodynamics,3,quiz,1,0,18.3,20
+S010,Thermodynamics,3,lab,0,0,0.0,10
+S010,Thermodynamics,4,assignment,1,0,6.4,10
+S010,Thermodynamics,6,assignment,1,0,9.6,10
+S010,Thermodynamics,6,quiz,1,0,18.3,20
+S010,Thermodynamics,6,lab,1,0,10.0,10
+S010,Thermodynamics,8,assignment,1,1,8.0,10
+S010,Thermodynamics,8,internal,1,0,25.5,30
+S010,Thermodynamics,9,quiz,1,0,18.4,20
+S010,Thermodynamics,9,lab,1,0,10.0,10
+S010,Thermodynamics,10,assignment,1,0,9.6,10
+S010,Fluid Mechanics,2,assignment,1,0,7.6,10
+S010,Fluid Mechanics,3,quiz,1,0,17.2,20
+S010,Fluid Mechanics,3,lab,1,0,10.0,10
+S010,Fluid Mechanics,4,assignment,1,0,9.8,10
+S010,Fluid Mechanics,6,assignment,1,0,9.8,10
+S010,Fluid Mechanics,6,quiz,1,0,16.9,20
+S010,Fluid Mechanics,6,lab,0,0,0.0,10
+S010,Fluid Mechanics,8,assignment,1,0,8.3,10
+S010,Fluid Mechanics,8,internal,1,0,25.0,30
+S010,Fluid Mechanics,9,quiz,1,0,19.6,20
+S010,Fluid Mechanics,9,lab,0,0,0.0,10
+S010,Fluid Mechanics,10,assignment,1,0,7.2,10
+S010,Machine Design,2,assignment,1,0,7.3,10
+S010,Machine Design,3,quiz,1,0,18.7,20
+S010,Machine Design,3,lab,1,0,10.0,10
+S010,Machine Design,4,assignment,1,0,9.2,10
+S010,Machine Design,6,assignment,1,0,9.2,10
+S010,Machine Design,6,quiz,1,0,18.3,20
+S010,Machine Design,6,lab,0,0,0.0,10
+S010,Machine Design,8,assignment,1,0,6.4,10
+S010,Machine Design,8,internal,1,0,25.2,30
+S010,Machine Design,9,quiz,1,0,17.5,20
+S010,Machine Design,9,lab,0,0,0.0,10
+S010,Machine Design,10,assignment,0,0,0.0,10
+S010,Manufacturing,2,assignment,1,0,8.2,10
+S010,Manufacturing,3,quiz,1,0,18.5,20
+S010,Manufacturing,3,lab,0,0,0.0,10
+S010,Manufacturing,4,assignment,1,0,7.4,10
+S010,Manufacturing,6,assignment,1,0,6.5,10
+S010,Manufacturing,6,quiz,1,0,17.3,20
+S010,Manufacturing,6,lab,0,0,0.0,10
+S010,Manufacturing,8,assignment,1,0,6.6,10
+S010,Manufacturing,8,internal,1,0,27.2,30
+S010,Manufacturing,9,quiz,1,0,18.9,20
+S010,Manufacturing,9,lab,1,0,10.0,10
+S010,Manufacturing,10,assignment,1,0,6.4,10
+S011,Thermodynamics,2,assignment,1,0,9.3,10
+S011,Thermodynamics,3,quiz,1,0,17.0,20
+S011,Thermodynamics,3,lab,1,0,10.0,10
+S011,Thermodynamics,4,assignment,1,0,6.3,10
+S011,Thermodynamics,6,assignment,1,0,9.9,10
+S011,Thermodynamics,6,quiz,1,0,17.7,20
+S011,Thermodynamics,6,lab,0,0,0.0,10
+S011,Thermodynamics,8,assignment,1,0,7.5,10
+S011,Thermodynamics,8,internal,1,0,12.9,30
+S011,Thermodynamics,9,quiz,1,0,8.1,20
+S011,Thermodynamics,9,lab,1,0,10.0,10
+S011,Thermodynamics,10,assignment,1,0,9.9,10
+S011,Fluid Mechanics,2,assignment,1,0,9.0,10
+S011,Fluid Mechanics,3,quiz,1,0,11.7,20
+S011,Fluid Mechanics,3,lab,1,0,10.0,10
+S011,Fluid Mechanics,4,assignment,1,0,9.1,10
+S011,Fluid Mechanics,6,assignment,1,1,8.2,10
+S011,Fluid Mechanics,6,quiz,1,0,12.3,20
+S011,Fluid Mechanics,6,lab,1,0,10.0,10
+S011,Fluid Mechanics,8,assignment,1,1,7.7,10
+S011,Fluid Mechanics,8,internal,1,0,10.7,30
+S011,Fluid Mechanics,9,quiz,1,0,5.1,20
+S011,Fluid Mechanics,9,lab,1,0,10.0,10
+S011,Fluid Mechanics,10,assignment,1,0,6.2,10
+S011,Machine Design,2,assignment,1,0,6.5,10
+S011,Machine Design,3,quiz,1,0,17.8,20
+S011,Machine Design,3,lab,1,0,10.0,10
+S011,Machine Design,4,assignment,1,0,9.0,10
+S011,Machine Design,6,assignment,1,0,8.3,10
+S011,Machine Design,6,quiz,1,0,16.6,20
+S011,Machine Design,6,lab,1,0,10.0,10
+S011,Machine Design,8,assignment,1,0,9.8,10
+S011,Machine Design,8,internal,1,0,9.0,30
+S011,Machine Design,9,quiz,1,0,8.0,20
+S011,Machine Design,9,lab,1,0,10.0,10
+S011,Machine Design,10,assignment,1,0,6.9,10
+S011,Manufacturing,2,assignment,1,0,9.9,10
+S011,Manufacturing,3,quiz,1,0,17.7,20
+S011,Manufacturing,3,lab,1,0,10.0,10
+S011,Manufacturing,4,assignment,1,0,6.3,10
+S011,Manufacturing,6,assignment,1,0,8.2,10
+S011,Manufacturing,6,quiz,1,0,17.5,20
+S011,Manufacturing,6,lab,1,0,10.0,10
+S011,Manufacturing,8,assignment,1,0,9.9,10
+S011,Manufacturing,8,internal,1,0,14.6,30
+S011,Manufacturing,9,quiz,1,0,9.8,20
+S011,Manufacturing,9,lab,1,0,10.0,10
+S011,Manufacturing,10,assignment,1,0,7.8,10
+S012,Thermodynamics,2,assignment,1,0,6.2,10
+S012,Thermodynamics,3,quiz,1,0,17.7,20
+S012,Thermodynamics,3,lab,1,0,10.0,10
+S012,Thermodynamics,4,assignment,1,0,8.5,10
+S012,Thermodynamics,6,assignment,1,0,7.1,10
+S012,Thermodynamics,6,quiz,1,0,18.7,20
+S012,Thermodynamics,6,lab,1,0,10.0,10
+S012,Thermodynamics,8,assignment,1,0,6.8,10
+S012,Thermodynamics,8,internal,1,0,23.5,30
+S012,Thermodynamics,9,quiz,1,0,17.2,20
+S012,Thermodynamics,9,lab,1,0,10.0,10
+S012,Thermodynamics,10,assignment,1,0,8.3,10
+S012,Fluid Mechanics,2,assignment,1,0,6.3,10
+S012,Fluid Mechanics,3,quiz,1,0,18.1,20
+S012,Fluid Mechanics,3,lab,1,0,10.0,10
+S012,Fluid Mechanics,4,assignment,1,0,7.2,10
+S012,Fluid Mechanics,6,assignment,1,0,9.3,10
+S012,Fluid Mechanics,6,quiz,1,0,19.6,20
+S012,Fluid Mechanics,6,lab,1,0,10.0,10
+S012,Fluid Mechanics,8,assignment,1,0,8.7,10
+S012,Fluid Mechanics,8,internal,1,0,27.8,30
+S012,Fluid Mechanics,9,quiz,1,0,19.2,20
+S012,Fluid Mechanics,9,lab,1,0,10.0,10
+S012,Fluid Mechanics,10,assignment,1,0,7.7,10
+S012,Machine Design,2,assignment,1,0,9.7,10
+S012,Machine Design,3,quiz,1,0,17.7,20
+S012,Machine Design,3,lab,1,0,10.0,10
+S012,Machine Design,4,assignment,1,0,9.2,10
+S012,Machine Design,6,assignment,1,0,9.9,10
+S012,Machine Design,6,quiz,1,0,17.5,20
+S012,Machine Design,6,lab,1,0,10.0,10
+S012,Machine Design,8,assignment,1,0,6.6,10
+S012,Machine Design,8,internal,1,0,24.1,30
+S012,Machine Design,9,quiz,1,0,19.1,20
+S012,Machine Design,9,lab,1,0,10.0,10
+S012,Machine Design,10,assignment,1,1,9.9,10
+S012,Manufacturing,2,assignment,0,0,0.0,10
+S012,Manufacturing,3,quiz,1,0,18.0,20
+S012,Manufacturing,3,lab,1,0,10.0,10
+S012,Manufacturing,4,assignment,1,0,7.9,10
+S012,Manufacturing,6,assignment,1,0,7.7,10
+S012,Manufacturing,6,quiz,1,0,18.0,20
+S012,Manufacturing,6,lab,1,0,10.0,10
+S012,Manufacturing,8,assignment,1,1,7.1,10
+S012,Manufacturing,8,internal,1,0,26.7,30
+S012,Manufacturing,9,quiz,1,0,17.8,20
+S012,Manufacturing,9,lab,1,0,10.0,10
+S012,Manufacturing,10,assignment,1,0,9.1,10
+S013,Thermodynamics,2,assignment,1,0,7.8,10
+S013,Thermodynamics,3,quiz,1,0,12.2,20
+S013,Thermodynamics,3,lab,1,0,10.0,10
+S013,Thermodynamics,4,assignment,1,0,8.7,10
+S013,Thermodynamics,6,assignment,1,0,8.5,10
+S013,Thermodynamics,6,quiz,1,0,14.1,20
+S013,Thermodynamics,6,lab,1,0,10.0,10
+S013,Thermodynamics,8,assignment,1,0,8.7,10
+S013,Thermodynamics,8,internal,1,0,22.7,30
+S013,Thermodynamics,9,quiz,1,0,13.7,20
+S013,Thermodynamics,9,lab,1,0,10.0,10
+S013,Thermodynamics,10,assignment,1,0,8.2,10
+S013,Fluid Mechanics,2,assignment,1,0,8.2,10
+S013,Fluid Mechanics,3,quiz,1,0,13.3,20
+S013,Fluid Mechanics,3,lab,1,0,10.0,10
+S013,Fluid Mechanics,4,assignment,1,0,6.5,10
+S013,Fluid Mechanics,6,assignment,1,0,6.1,10
+S013,Fluid Mechanics,6,quiz,1,0,14.6,20
+S013,Fluid Mechanics,6,lab,1,0,10.0,10
+S013,Fluid Mechanics,8,assignment,1,0,8.8,10
+S013,Fluid Mechanics,8,internal,1,0,19.7,30
+S013,Fluid Mechanics,9,quiz,1,0,13.2,20
+S013,Fluid Mechanics,9,lab,0,0,0.0,10
+S013,Fluid Mechanics,10,assignment,1,0,8.4,10
+S013,Machine Design,2,assignment,1,0,7.6,10
+S013,Machine Design,3,quiz,1,0,14.5,20
+S013,Machine Design,3,lab,1,0,10.0,10
+S013,Machine Design,4,assignment,1,1,7.4,10
+S013,Machine Design,6,assignment,1,0,8.1,10
+S013,Machine Design,6,quiz,1,0,13.4,20
+S013,Machine Design,6,lab,1,0,10.0,10
+S013,Machine Design,8,assignment,1,0,8.5,10
+S013,Machine Design,8,internal,1,0,17.8,30
+S013,Machine Design,9,quiz,1,0,13.5,20
+S013,Machine Design,9,lab,1,0,10.0,10
+S013,Machine Design,10,assignment,1,0,8.0,10
+S013,Manufacturing,2,assignment,1,0,7.3,10
+S013,Manufacturing,3,quiz,1,0,12.3,20
+S013,Manufacturing,3,lab,1,0,10.0,10
+S013,Manufacturing,4,assignment,1,0,6.3,10
+S013,Manufacturing,6,assignment,1,0,6.5,10
+S013,Manufacturing,6,quiz,1,0,14.3,20
+S013,Manufacturing,6,lab,1,0,10.0,10
+S013,Manufacturing,8,assignment,1,0,6.6,10
+S013,Manufacturing,8,internal,1,0,18.7,30
+S013,Manufacturing,9,quiz,1,0,14.1,20
+S013,Manufacturing,9,lab,1,0,10.0,10
+S013,Manufacturing,10,assignment,1,0,7.9,10
+S014,Thermodynamics,2,assignment,1,0,6.2,10
+S014,Thermodynamics,3,quiz,1,0,12.7,20
+S014,Thermodynamics,3,lab,1,0,10.0,10
+S014,Thermodynamics,4,assignment,1,0,6.7,10
+S014,Thermodynamics,6,assignment,1,0,6.4,10
+S014,Thermodynamics,6,quiz,1,0,12.4,20
+S014,Thermodynamics,6,lab,1,0,10.0,10
+S014,Thermodynamics,8,assignment,1,0,6.8,10
+S014,Thermodynamics,8,internal,1,0,19.9,30
+S014,Thermodynamics,9,quiz,1,0,10.9,20
+S014,Thermodynamics,9,lab,1,0,10.0,10
+S014,Thermodynamics,10,assignment,1,0,9.2,10
+S014,Fluid Mechanics,2,assignment,0,0,0.0,10
+S014,Fluid Mechanics,3,quiz,1,0,12.5,20
+S014,Fluid Mechanics,3,lab,0,0,0.0,10
+S014,Fluid Mechanics,4,assignment,1,0,9.5,10
+S014,Fluid Mechanics,6,assignment,1,0,9.7,10
+S014,Fluid Mechanics,6,quiz,1,0,13.4,20
+S014,Fluid Mechanics,6,lab,1,0,10.0,10
+S014,Fluid Mechanics,8,assignment,1,0,9.2,10
+S014,Fluid Mechanics,8,internal,1,0,18.7,30
+S014,Fluid Mechanics,9,quiz,1,0,13.8,20
+S014,Fluid Mechanics,9,lab,1,0,10.0,10
+S014,Fluid Mechanics,10,assignment,1,0,7.9,10
+S014,Machine Design,2,assignment,1,0,8.5,10
+S014,Machine Design,3,quiz,1,0,12.6,20
+S014,Machine Design,3,lab,1,0,10.0,10
+S014,Machine Design,4,assignment,1,0,9.0,10
+S014,Machine Design,6,assignment,1,0,6.1,10
+S014,Machine Design,6,quiz,1,0,11.0,20
+S014,Machine Design,6,lab,0,0,0.0,10
+S014,Machine Design,8,assignment,1,0,9.6,10
+S014,Machine Design,8,internal,1,0,24.5,30
+S014,Machine Design,9,quiz,1,0,14.4,20
+S014,Machine Design,9,lab,1,0,10.0,10
+S014,Machine Design,10,assignment,1,0,8.1,10
+S014,Manufacturing,2,assignment,1,0,7.0,10
+S014,Manufacturing,3,quiz,1,0,12.5,20
+S014,Manufacturing,3,lab,1,0,10.0,10
+S014,Manufacturing,4,assignment,1,0,6.1,10
+S014,Manufacturing,6,assignment,1,0,7.3,10
+S014,Manufacturing,6,quiz,1,0,11.8,20
+S014,Manufacturing,6,lab,1,0,10.0,10
+S014,Manufacturing,8,assignment,1,0,6.5,10
+S014,Manufacturing,8,internal,1,0,20.2,30
+S014,Manufacturing,9,quiz,1,0,14.1,20
+S014,Manufacturing,9,lab,1,0,10.0,10
+S014,Manufacturing,10,assignment,1,0,8.0,10
+S015,Signals,2,assignment,1,0,9.0,10
+S015,Signals,3,quiz,1,0,19.7,20
+S015,Signals,3,lab,1,0,10.0,10
+S015,Signals,4,assignment,1,1,7.1,10
+S015,Signals,6,assignment,1,0,7.5,10
+S015,Signals,6,quiz,1,0,20.0,20
+S015,Signals,6,lab,1,0,10.0,10
+S015,Signals,8,assignment,0,0,0.0,10
+S015,Signals,8,internal,1,0,17.5,30
+S015,Signals,9,quiz,1,0,15.6,20
+S015,Signals,9,lab,1,0,10.0,10
+S015,Signals,10,assignment,1,0,9.9,10
+S015,VLSI,2,assignment,1,0,8.4,10
+S015,VLSI,3,quiz,1,0,15.4,20
+S015,VLSI,3,lab,1,0,10.0,10
+S015,VLSI,4,assignment,1,0,6.6,10
+S015,VLSI,6,assignment,1,0,7.0,10
+S015,VLSI,6,quiz,1,0,15.5,20
+S015,VLSI,6,lab,1,0,10.0,10
+S015,VLSI,8,assignment,1,0,6.6,10
+S015,VLSI,8,internal,1,0,15.2,30
+S015,VLSI,9,quiz,1,0,8.4,20
+S015,VLSI,9,lab,1,0,10.0,10
+S015,VLSI,10,assignment,1,0,9.6,10
+S015,Microprocessors,2,assignment,0,0,0.0,10
+S015,Microprocessors,3,quiz,1,0,20.0,20
+S015,Microprocessors,3,lab,1,0,10.0,10
+S015,Microprocessors,4,assignment,1,0,7.6,10
+S015,Microprocessors,6,assignment,1,0,9.9,10
+S015,Microprocessors,6,quiz,1,0,19.9,20
+S015,Microprocessors,6,lab,1,0,10.0,10
+S015,Microprocessors,8,assignment,1,0,6.4,10
+S015,Microprocessors,8,internal,1,0,16.7,30
+S015,Microprocessors,9,quiz,1,0,12.1,20
+S015,Microprocessors,9,lab,1,0,10.0,10
+S015,Microprocessors,10,assignment,1,0,9.3,10
+S015,CN,2,assignment,1,0,7.0,10
+S015,CN,3,quiz,1,0,20.0,20
+S015,CN,3,lab,1,0,10.0,10
+S015,CN,4,assignment,1,0,9.7,10
+S015,CN,6,assignment,1,0,8.2,10
+S015,CN,6,quiz,1,0,19.8,20
+S015,CN,6,lab,1,0,10.0,10
+S015,CN,8,assignment,1,0,8.3,10
+S015,CN,8,internal,1,0,17.5,30
+S015,CN,9,quiz,1,0,13.4,20
+S015,CN,9,lab,1,0,10.0,10
+S015,CN,10,assignment,1,0,7.3,10
+S016,Signals,2,assignment,1,0,6.5,10
+S016,Signals,3,quiz,1,0,12.0,20
+S016,Signals,3,lab,1,0,10.0,10
+S016,Signals,4,assignment,1,0,8.3,10
+S016,Signals,6,assignment,1,0,6.6,10
+S016,Signals,6,quiz,1,0,14.3,20
+S016,Signals,6,lab,1,0,10.0,10
+S016,Signals,8,assignment,1,0,7.9,10
+S016,Signals,8,internal,1,0,19.3,30
+S016,Signals,9,quiz,1,0,13.6,20
+S016,Signals,9,lab,1,0,10.0,10
+S016,Signals,10,assignment,1,0,7.3,10
+S016,VLSI,2,assignment,1,1,6.5,10
+S016,VLSI,3,quiz,1,0,14.6,20
+S016,VLSI,3,lab,1,0,10.0,10
+S016,VLSI,4,assignment,1,0,7.0,10
+S016,VLSI,6,assignment,1,0,8.7,10
+S016,VLSI,6,quiz,1,0,13.0,20
+S016,VLSI,6,lab,1,0,10.0,10
+S016,VLSI,8,assignment,1,0,9.0,10
+S016,VLSI,8,internal,1,0,19.2,30
+S016,VLSI,9,quiz,1,0,16.0,20
+S016,VLSI,9,lab,1,0,10.0,10
+S016,VLSI,10,assignment,1,0,7.6,10
+S016,Microprocessors,2,assignment,1,0,7.4,10
+S016,Microprocessors,3,quiz,1,0,13.7,20
+S016,Microprocessors,3,lab,0,0,0.0,10
+S016,Microprocessors,4,assignment,1,0,6.7,10
+S016,Microprocessors,6,assignment,1,0,6.3,10
+S016,Microprocessors,6,quiz,1,0,13.6,20
+S016,Microprocessors,6,lab,1,0,10.0,10
+S016,Microprocessors,8,assignment,1,0,9.0,10
+S016,Microprocessors,8,internal,1,0,22.1,30
+S016,Microprocessors,9,quiz,1,0,13.8,20
+S016,Microprocessors,9,lab,1,0,10.0,10
+S016,Microprocessors,10,assignment,1,0,6.6,10
+S016,CN,2,assignment,1,0,9.2,10
+S016,CN,3,quiz,1,0,13.1,20
+S016,CN,3,lab,1,0,10.0,10
+S016,CN,4,assignment,1,0,6.7,10
+S016,CN,6,assignment,1,0,9.3,10
+S016,CN,6,quiz,1,0,13.1,20
+S016,CN,6,lab,1,0,10.0,10
+S016,CN,8,assignment,1,0,8.7,10
+S016,CN,8,internal,1,0,17.0,30
+S016,CN,9,quiz,1,0,13.9,20
+S016,CN,9,lab,1,0,10.0,10
+S016,CN,10,assignment,1,0,9.5,10
+S017,DSA,2,assignment,1,0,7.5,10
+S017,DSA,3,quiz,1,0,12.9,20
+S017,DSA,3,lab,1,0,10.0,10
+S017,DSA,4,assignment,1,1,9.0,10
+S017,DSA,6,assignment,1,0,8.0,10
+S017,DSA,6,quiz,1,0,14.5,20
+S017,DSA,6,lab,1,0,10.0,10
+S017,DSA,8,assignment,1,0,6.9,10
+S017,DSA,8,internal,1,0,21.9,30
+S017,DSA,9,quiz,1,0,15.6,20
+S017,DSA,9,lab,1,0,10.0,10
+S017,DSA,10,assignment,1,0,8.2,10
+S017,DBMS,2,assignment,1,0,9.6,10
+S017,DBMS,3,quiz,1,0,13.9,20
+S017,DBMS,3,lab,1,0,10.0,10
+S017,DBMS,4,assignment,1,0,9.8,10
+S017,DBMS,6,assignment,1,0,8.5,10
+S017,DBMS,6,quiz,1,0,15.1,20
+S017,DBMS,6,lab,1,0,10.0,10
+S017,DBMS,8,assignment,1,0,7.3,10
+S017,DBMS,8,internal,1,0,22.7,30
+S017,DBMS,9,quiz,1,0,14.4,20
+S017,DBMS,9,lab,1,0,10.0,10
+S017,DBMS,10,assignment,1,0,8.5,10
+S017,OS,2,assignment,1,0,8.1,10
+S017,OS,3,quiz,1,0,15.0,20
+S017,OS,3,lab,1,0,10.0,10
+S017,OS,4,assignment,1,0,6.6,10
+S017,OS,6,assignment,1,0,7.2,10
+S017,OS,6,quiz,1,0,15.1,20
+S017,OS,6,lab,1,0,10.0,10
+S017,OS,8,assignment,1,0,7.0,10
+S017,OS,8,internal,1,0,24.5,30
+S017,OS,9,quiz,1,0,15.2,20
+S017,OS,9,lab,1,0,10.0,10
+S017,OS,10,assignment,1,0,9.5,10
+S017,CN,2,assignment,1,0,7.4,10
+S017,CN,3,quiz,1,0,16.1,20
+S017,CN,3,lab,1,0,10.0,10
+S017,CN,4,assignment,1,0,6.6,10
+S017,CN,6,assignment,1,0,6.9,10
+S017,CN,6,quiz,1,0,14.4,20
+S017,CN,6,lab,1,0,10.0,10
+S017,CN,8,assignment,1,0,8.9,10
+S017,CN,8,internal,1,0,23.5,30
+S017,CN,9,quiz,1,0,16.2,20
+S017,CN,9,lab,1,0,10.0,10
+S017,CN,10,assignment,1,0,8.8,10
+S018,Signals,8,assignment,1,0,6.7,10
+S018,Signals,8,internal,1,0,21.6,30
+S018,Signals,9,quiz,1,0,15.0,20
+S018,Signals,9,lab,1,0,10.0,10
+S018,Signals,10,assignment,1,0,7.6,10
+S018,VLSI,8,assignment,1,0,7.8,10
+S018,VLSI,8,internal,1,0,21.6,30
+S018,VLSI,9,quiz,1,0,16.9,20
+S018,VLSI,9,lab,1,0,10.0,10
+S018,VLSI,10,assignment,1,0,8.4,10
+S018,Microprocessors,8,assignment,0,0,0.0,10
+S018,Microprocessors,8,internal,1,0,21.5,30
+S018,Microprocessors,9,quiz,1,0,14.9,20
+S018,Microprocessors,9,lab,1,0,10.0,10
+S018,Microprocessors,10,assignment,1,0,8.8,10
+S018,CN,8,assignment,1,0,9.7,10
+S018,CN,8,internal,1,0,20.1,30
+S018,CN,9,quiz,1,0,14.7,20
+S018,CN,9,lab,1,0,10.0,10
+S018,CN,10,assignment,1,0,8.3,10
+S019,Signals,2,assignment,1,1,9.7,10
+S019,Signals,3,quiz,1,0,16.6,20
+S019,Signals,3,lab,0,0,0.0,10
+S019,Signals,4,assignment,1,0,6.5,10
+S019,Signals,6,assignment,1,0,9.9,10
+S019,Signals,6,quiz,1,0,17.5,20
+S019,Signals,6,lab,0,0,0.0,10
+S019,Signals,8,assignment,1,0,9.4,10
+S019,Signals,8,internal,1,0,25.2,30
+S019,Signals,9,quiz,1,0,17.8,20
+S019,Signals,9,lab,0,0,0.0,10
+S019,Signals,10,assignment,1,0,8.4,10
+S019,VLSI,2,assignment,1,0,7.6,10
+S019,VLSI,3,quiz,1,0,16.6,20
+S019,VLSI,3,lab,0,0,0.0,10
+S019,VLSI,4,assignment,1,0,9.2,10
+S019,VLSI,6,assignment,1,0,6.0,10
+S019,VLSI,6,quiz,1,0,16.3,20
+S019,VLSI,6,lab,0,0,0.0,10
+S019,VLSI,8,assignment,1,0,7.3,10
+S019,VLSI,8,internal,1,0,26.3,30
+S019,VLSI,9,quiz,1,0,14.4,20
+S019,VLSI,9,lab,0,0,0.0,10
+S019,VLSI,10,assignment,1,0,9.7,10
+S019,Microprocessors,2,assignment,1,0,7.4,10
+S019,Microprocessors,3,quiz,1,0,18.0,20
+S019,Microprocessors,3,lab,0,0,0.0,10
+S019,Microprocessors,4,assignment,1,0,7.8,10
+S019,Microprocessors,6,assignment,1,0,6.9,10
+S019,Microprocessors,6,quiz,1,0,15.9,20
+S019,Microprocessors,6,lab,0,0,0.0,10
+S019,Microprocessors,8,assignment,1,0,7.8,10
+S019,Microprocessors,8,internal,1,0,24.7,30
+S019,Microprocessors,9,quiz,1,0,16.4,20
+S019,Microprocessors,9,lab,0,0,0.0,10
+S019,Microprocessors,10,assignment,1,0,8.0,10
+S019,CN,2,assignment,1,0,7.7,10
+S019,CN,3,quiz,1,0,16.5,20
+S019,CN,3,lab,1,0,10.0,10
+S019,CN,4,assignment,1,0,8.3,10
+S019,CN,6,assignment,1,0,8.5,10
+S019,CN,6,quiz,1,0,17.4,20
+S019,CN,6,lab,0,0,0.0,10
+S019,CN,8,assignment,1,0,6.1,10
+S019,CN,8,internal,1,0,23.5,30
+S019,CN,9,quiz,1,0,17.2,20
+S019,CN,9,lab,0,0,0.0,10
+S019,CN,10,assignment,1,0,9.8,10
+S020,Signals,2,assignment,1,0,10.0,10
+S020,Signals,3,quiz,1,0,15.1,20
+S020,Signals,3,lab,1,0,10.0,10
+S020,Signals,4,assignment,1,0,6.3,10
+S020,Signals,6,assignment,1,0,9.0,10
+S020,Signals,6,quiz,1,0,12.6,20
+S020,Signals,6,lab,1,0,10.0,10
+S020,Signals,8,assignment,1,0,6.8,10
+S020,Signals,8,internal,1,0,18.6,30
+S020,Signals,9,quiz,1,0,12.7,20
+S020,Signals,9,lab,1,0,10.0,10
+S020,Signals,10,assignment,1,0,6.8,10
+S020,VLSI,2,assignment,1,0,6.1,10
+S020,VLSI,3,quiz,1,0,15.1,20
+S020,VLSI,3,lab,1,0,10.0,10
+S020,VLSI,4,assignment,1,0,6.3,10
+S020,VLSI,6,assignment,1,0,9.1,10
+S020,VLSI,6,quiz,1,0,11.4,20
+S020,VLSI,6,lab,1,0,10.0,10
+S020,VLSI,8,assignment,1,0,7.8,10
+S020,VLSI,8,internal,1,0,14.8,30
+S020,VLSI,9,quiz,1,0,13.6,20
+S020,VLSI,9,lab,1,0,10.0,10
+S020,VLSI,10,assignment,1,0,7.6,10
+S020,Microprocessors,2,assignment,1,0,8.2,10
+S020,Microprocessors,3,quiz,1,0,12.2,20
+S020,Microprocessors,3,lab,1,0,10.0,10
+S020,Microprocessors,4,assignment,1,0,9.4,10
+S020,Microprocessors,6,assignment,1,0,9.8,10
+S020,Microprocessors,6,quiz,1,0,12.2,20
+S020,Microprocessors,6,lab,1,0,10.0,10
+S020,Microprocessors,8,assignment,1,0,7.5,10
+S020,Microprocessors,8,internal,1,0,20.1,30
+S020,Microprocessors,9,quiz,1,0,11.2,20
+S020,Microprocessors,9,lab,1,0,10.0,10
+S020,Microprocessors,10,assignment,0,0,0.0,10
+S020,CN,2,assignment,1,0,7.6,10
+S020,CN,3,quiz,1,0,13.5,20
+S020,CN,3,lab,1,0,10.0,10
+S020,CN,4,assignment,1,0,6.1,10
+S020,CN,6,assignment,1,0,6.9,10
+S020,CN,6,quiz,1,0,13.8,20
+S020,CN,6,lab,1,0,10.0,10
+S020,CN,8,assignment,1,0,6.9,10
+S020,CN,8,internal,1,0,19.0,30
+S020,CN,9,quiz,1,0,12.4,20
+S020,CN,9,lab,1,0,10.0,10
+S020,CN,10,assignment,1,0,6.7,10
+S021,DSA,2,assignment,1,0,7.0,10
+S021,DSA,3,quiz,1,0,13.3,20
+S021,DSA,3,lab,1,0,10.0,10
+S021,DSA,4,assignment,1,0,9.3,10
+S021,DSA,6,assignment,1,0,7.6,10
+S021,DSA,6,quiz,1,0,13.1,20
+S021,DSA,6,lab,1,0,10.0,10
+S021,DSA,8,assignment,1,0,8.7,10
+S021,DSA,8,internal,1,0,18.0,30
+S021,DSA,9,quiz,1,0,11.7,20
+S021,DSA,9,lab,1,0,10.0,10
+S021,DSA,10,assignment,1,0,9.6,10
+S021,DBMS,2,assignment,1,0,6.1,10
+S021,DBMS,3,quiz,1,0,11.0,20
+S021,DBMS,3,lab,1,0,10.0,10
+S021,DBMS,4,assignment,1,0,9.6,10
+S021,DBMS,6,assignment,1,0,9.3,10
+S021,DBMS,6,quiz,1,0,14.4,20
+S021,DBMS,6,lab,1,0,10.0,10
+S021,DBMS,8,assignment,1,0,7.4,10
+S021,DBMS,8,internal,1,0,17.9,30
+S021,DBMS,9,quiz,1,0,11.2,20
+S021,DBMS,9,lab,1,0,10.0,10
+S021,DBMS,10,assignment,1,0,8.4,10
+S021,OS,2,assignment,1,0,7.1,10
+S021,OS,3,quiz,1,0,11.4,20
+S021,OS,3,lab,1,0,10.0,10
+S021,OS,4,assignment,1,1,8.2,10
+S021,OS,6,assignment,1,0,7.7,10
+S021,OS,6,quiz,1,0,14.4,20
+S021,OS,6,lab,1,0,10.0,10
+S021,OS,8,assignment,1,0,7.2,10
+S021,OS,8,internal,1,0,20.4,30
+S021,OS,9,quiz,1,0,12.6,20
+S021,OS,9,lab,0,0,0.0,10
+S021,OS,10,assignment,1,0,9.2,10
+S021,CN,2,assignment,1,0,7.7,10
+S021,CN,3,quiz,1,0,14.8,20
+S021,CN,3,lab,1,0,10.0,10
+S021,CN,4,assignment,1,0,7.0,10
+S021,CN,6,assignment,1,0,6.6,10
+S021,CN,6,quiz,1,0,13.3,20
+S021,CN,6,lab,1,0,10.0,10
+S021,CN,8,assignment,1,0,9.3,10
+S021,CN,8,internal,1,0,19.0,30
+S021,CN,9,quiz,1,0,13.0,20
+S021,CN,9,lab,1,0,10.0,10
+S021,CN,10,assignment,1,0,6.7,10
+S022,Signals,2,assignment,1,0,6.5,10
+S022,Signals,3,quiz,1,0,16.2,20
+S022,Signals,3,lab,1,0,10.0,10
+S022,Signals,4,assignment,1,0,8.2,10
+S022,Signals,6,assignment,1,0,8.6,10
+S022,Signals,6,quiz,1,0,18.4,20
+S022,Signals,6,lab,1,0,10.0,10
+S022,Signals,8,assignment,1,0,9.3,10
+S022,Signals,8,internal,1,0,27.2,30
+S022,Signals,9,quiz,1,0,18.8,20
+S022,Signals,9,lab,0,0,0.0,10
+S022,Signals,10,assignment,1,0,8.4,10
+S022,VLSI,2,assignment,1,0,8.7,10
+S022,VLSI,3,quiz,1,0,16.0,20
+S022,VLSI,3,lab,0,0,0.0,10
+S022,VLSI,4,assignment,1,0,8.1,10
+S022,VLSI,6,assignment,1,0,6.2,10
+S022,VLSI,6,quiz,1,0,16.6,20
+S022,VLSI,6,lab,1,0,10.0,10
+S022,VLSI,8,assignment,1,0,6.7,10
+S022,VLSI,8,internal,1,0,26.3,30
+S022,VLSI,9,quiz,1,0,18.1,20
+S022,VLSI,9,lab,1,0,10.0,10
+S022,VLSI,10,assignment,1,0,8.4,10
+S022,Microprocessors,2,assignment,1,0,7.0,10
+S022,Microprocessors,3,quiz,1,0,16.3,20
+S022,Microprocessors,3,lab,1,0,10.0,10
+S022,Microprocessors,4,assignment,1,0,7.4,10
+S022,Microprocessors,6,assignment,1,0,8.9,10
+S022,Microprocessors,6,quiz,1,0,17.1,20
+S022,Microprocessors,6,lab,1,0,10.0,10
+S022,Microprocessors,8,assignment,1,0,7.2,10
+S022,Microprocessors,8,internal,1,0,25.4,30
+S022,Microprocessors,9,quiz,1,0,20.0,20
+S022,Microprocessors,9,lab,1,0,10.0,10
+S022,Microprocessors,10,assignment,1,1,8.7,10
+S022,CN,2,assignment,1,0,9.7,10
+S022,CN,3,quiz,1,0,17.0,20
+S022,CN,3,lab,1,0,10.0,10
+S022,CN,4,assignment,1,0,6.1,10
+S022,CN,6,assignment,1,0,7.0,10
+S022,CN,6,quiz,1,0,18.6,20
+S022,CN,6,lab,1,0,10.0,10
+S022,CN,8,assignment,1,0,8.4,10
+S022,CN,8,internal,1,0,26.8,30
+S022,CN,9,quiz,1,0,17.2,20
+S022,CN,9,lab,1,0,10.0,10
+S022,CN,10,assignment,1,0,8.4,10
+S023,Signals,2,assignment,1,0,6.3,10
+S023,Signals,3,quiz,1,0,12.6,20
+S023,Signals,3,lab,1,0,10.0,10
+S023,Signals,4,assignment,1,0,8.8,10
+S023,Signals,6,assignment,1,0,7.7,10
+S023,Signals,6,quiz,1,0,14.5,20
+S023,Signals,6,lab,1,0,10.0,10
+S023,Signals,8,assignment,1,0,7.0,10
+S023,Signals,8,internal,1,0,19.8,30
+S023,Signals,9,quiz,1,0,13.2,20
+S023,Signals,9,lab,1,0,10.0,10
+S023,Signals,10,assignment,1,0,8.8,10
+S023,VLSI,2,assignment,1,0,7.1,10
+S023,VLSI,3,quiz,1,0,10.9,20
+S023,VLSI,3,lab,1,0,10.0,10
+S023,VLSI,4,assignment,1,0,6.4,10
+S023,VLSI,6,assignment,1,0,9.7,10
+S023,VLSI,6,quiz,1,0,13.8,20
+S023,VLSI,6,lab,1,0,10.0,10
+S023,VLSI,8,assignment,1,0,6.5,10
+S023,VLSI,8,internal,1,0,18.9,30
+S023,VLSI,9,quiz,1,0,13.3,20
+S023,VLSI,9,lab,1,0,10.0,10
+S023,VLSI,10,assignment,1,0,6.7,10
+S023,Microprocessors,2,assignment,1,0,8.2,10
+S023,Microprocessors,3,quiz,1,0,13.1,20
+S023,Microprocessors,3,lab,1,0,10.0,10
+S023,Microprocessors,4,assignment,1,1,9.2,10
+S023,Microprocessors,6,assignment,1,0,8.6,10
+S023,Microprocessors,6,quiz,1,0,13.3,20
+S023,Microprocessors,6,lab,0,0,0.0,10
+S023,Microprocessors,8,assignment,1,0,8.8,10
+S023,Microprocessors,8,internal,1,0,18.3,30
+S023,Microprocessors,9,quiz,1,0,13.3,20
+S023,Microprocessors,9,lab,1,0,10.0,10
+S023,Microprocessors,10,assignment,1,0,8.0,10
+S023,CN,2,assignment,1,0,6.9,10
+S023,CN,3,quiz,1,0,13.5,20
+S023,CN,3,lab,1,0,10.0,10
+S023,CN,4,assignment,1,0,6.1,10
+S023,CN,6,assignment,1,0,8.8,10
+S023,CN,6,quiz,1,0,12.8,20
+S023,CN,6,lab,1,0,10.0,10
+S023,CN,8,assignment,1,1,7.2,10
+S023,CN,8,internal,1,0,19.0,30
+S023,CN,9,quiz,1,0,13.4,20
+S023,CN,9,lab,1,0,10.0,10
+S023,CN,10,assignment,1,0,9.4,10
+S024,Thermodynamics,8,assignment,1,0,6.1,10
+S024,Thermodynamics,8,internal,1,0,23.8,30
+S024,Thermodynamics,9,quiz,1,0,17.8,20
+S024,Thermodynamics,9,lab,1,0,10.0,10
+S024,Thermodynamics,10,assignment,1,0,6.5,10
+S024,Fluid Mechanics,8,assignment,1,0,6.3,10
+S024,Fluid Mechanics,8,internal,1,0,24.4,30
+S024,Fluid Mechanics,9,quiz,1,0,18.6,20
+S024,Fluid Mechanics,9,lab,1,0,10.0,10
+S024,Fluid Mechanics,10,assignment,1,0,8.9,10
+S024,Machine Design,8,assignment,1,0,6.3,10
+S024,Machine Design,8,internal,1,0,26.6,30
+S024,Machine Design,9,quiz,1,0,15.4,20
+S024,Machine Design,9,lab,1,0,10.0,10
+S024,Machine Design,10,assignment,1,0,9.2,10
+S024,Manufacturing,8,assignment,1,0,7.3,10
+S024,Manufacturing,8,internal,1,0,27.3,30
+S024,Manufacturing,9,quiz,1,0,17.6,20
+S024,Manufacturing,9,lab,1,0,10.0,10
+S024,Manufacturing,10,assignment,1,0,8.5,10
+S025,DSA,2,assignment,1,0,6.1,10
+S025,DSA,3,quiz,1,0,17.7,20
+S025,DSA,3,lab,0,0,0.0,10
+S025,DSA,4,assignment,1,0,9.8,10
+S025,DSA,6,assignment,1,1,9.2,10
+S025,DSA,6,quiz,1,0,18.6,20
+S025,DSA,6,lab,0,0,0.0,10
+S025,DSA,8,assignment,0,0,0.0,10
+S025,DSA,8,internal,1,0,18.1,30
+S025,DSA,9,quiz,1,0,11.1,20
+S025,DSA,9,lab,0,0,0.0,10
+S025,DSA,10,assignment,0,0,0.0,10
+S025,DBMS,2,assignment,1,1,9.9,10
+S025,DBMS,3,quiz,1,0,17.1,20
+S025,DBMS,3,lab,1,0,10.0,10
+S025,DBMS,4,assignment,1,1,7.7,10
+S025,DBMS,6,assignment,1,1,9.0,10
+S025,DBMS,6,quiz,1,0,19.0,20
+S025,DBMS,6,lab,0,0,0.0,10
+S025,DBMS,8,assignment,0,0,0.0,10
+S025,DBMS,8,internal,1,0,16.8,30
+S025,DBMS,9,quiz,1,0,9.9,20
+S025,DBMS,9,lab,0,0,0.0,10
+S025,DBMS,10,assignment,0,0,0.0,10
+S025,OS,2,assignment,1,0,6.1,10
+S025,OS,3,quiz,1,0,17.5,20
+S025,OS,3,lab,0,0,0.0,10
+S025,OS,4,assignment,1,1,7.5,10
+S025,OS,6,assignment,1,1,8.7,10
+S025,OS,6,quiz,1,0,17.8,20
+S025,OS,6,lab,0,0,0.0,10
+S025,OS,8,assignment,0,0,0.0,10
+S025,OS,8,internal,1,0,20.3,30
+S025,OS,9,quiz,1,0,10.0,20
+S025,OS,9,lab,0,0,0.0,10
+S025,OS,10,assignment,0,0,0.0,10
+S025,CN,2,assignment,1,1,6.7,10
+S025,CN,3,quiz,1,0,17.7,20
+S025,CN,3,lab,0,0,0.0,10
+S025,CN,4,assignment,1,0,8.4,10
+S025,CN,6,assignment,1,1,8.1,10
+S025,CN,6,quiz,1,0,18.1,20
+S025,CN,6,lab,0,0,0.0,10
+S025,CN,8,assignment,1,0,6.9,10
+S025,CN,8,internal,1,0,19.7,30
+S025,CN,9,quiz,1,0,10.8,20
+S025,CN,9,lab,0,0,0.0,10
+S025,CN,10,assignment,0,0,0.0,10
+S026,DSA,2,assignment,1,0,6.7,10
+S026,DSA,3,quiz,1,0,19.8,20
+S026,DSA,3,lab,0,0,0.0,10
+S026,DSA,4,assignment,1,1,8.8,10
+S026,DSA,6,assignment,1,0,6.6,10
+S026,DSA,6,quiz,1,0,17.8,20
+S026,DSA,6,lab,1,0,10.0,10
+S026,DSA,8,assignment,1,0,9.3,10
+S026,DSA,8,internal,1,0,26.5,30
+S026,DSA,9,quiz,1,0,17.7,20
+S026,DSA,9,lab,1,0,10.0,10
+S026,DSA,10,assignment,1,0,8.1,10
+S026,DBMS,2,assignment,1,0,8.4,10
+S026,DBMS,3,quiz,1,0,17.5,20
+S026,DBMS,3,lab,1,0,10.0,10
+S026,DBMS,4,assignment,1,1,9.5,10
+S026,DBMS,6,assignment,1,0,7.1,10
+S026,DBMS,6,quiz,1,0,18.5,20
+S026,DBMS,6,lab,1,0,10.0,10
+S026,DBMS,8,assignment,1,0,6.5,10
+S026,DBMS,8,internal,1,0,28.0,30
+S026,DBMS,9,quiz,1,0,18.7,20
+S026,DBMS,9,lab,1,0,10.0,10
+S026,DBMS,10,assignment,1,0,8.6,10
+S026,OS,2,assignment,1,0,8.2,10
+S026,OS,3,quiz,1,0,18.2,20
+S026,OS,3,lab,1,0,10.0,10
+S026,OS,4,assignment,1,0,7.5,10
+S026,OS,6,assignment,1,0,7.0,10
+S026,OS,6,quiz,1,0,17.6,20
+S026,OS,6,lab,1,0,10.0,10
+S026,OS,8,assignment,1,0,8.9,10
+S026,OS,8,internal,1,0,26.3,30
+S026,OS,9,quiz,1,0,18.4,20
+S026,OS,9,lab,1,0,10.0,10
+S026,OS,10,assignment,1,0,6.9,10
+S026,CN,2,assignment,1,0,8.7,10
+S026,CN,3,quiz,1,0,14.9,20
+S026,CN,3,lab,1,0,10.0,10
+S026,CN,4,assignment,0,0,0.0,10
+S026,CN,6,assignment,1,0,8.4,10
+S026,CN,6,quiz,1,0,17.5,20
+S026,CN,6,lab,1,0,10.0,10
+S026,CN,8,assignment,1,0,9.3,10
+S026,CN,8,internal,1,0,29.5,30
+S026,CN,9,quiz,1,0,17.2,20
+S026,CN,9,lab,1,0,10.0,10
+S026,CN,10,assignment,1,0,8.3,10
+S027,DSA,2,assignment,1,1,8.6,10
+S027,DSA,3,quiz,1,0,17.9,20
+S027,DSA,3,lab,0,0,0.0,10
+S027,DSA,4,assignment,1,0,8.8,10
+S027,DSA,6,assignment,1,1,8.7,10
+S027,DSA,6,quiz,1,0,17.6,20
+S027,DSA,6,lab,0,0,0.0,10
+S027,DSA,8,assignment,0,0,0.0,10
+S027,DSA,8,internal,1,0,17.9,30
+S027,DSA,9,quiz,1,0,9.0,20
+S027,DSA,9,lab,0,0,0.0,10
+S027,DSA,10,assignment,0,0,0.0,10
+S027,DBMS,2,assignment,1,0,9.3,10
+S027,DBMS,3,quiz,1,0,17.1,20
+S027,DBMS,3,lab,0,0,0.0,10
+S027,DBMS,4,assignment,1,1,6.0,10
+S027,DBMS,6,assignment,1,1,7.1,10
+S027,DBMS,6,quiz,1,0,18.4,20
+S027,DBMS,6,lab,0,0,0.0,10
+S027,DBMS,8,assignment,0,0,0.0,10
+S027,DBMS,8,internal,1,0,16.1,30
+S027,DBMS,9,quiz,1,0,10.2,20
+S027,DBMS,9,lab,1,0,10.0,10
+S027,DBMS,10,assignment,0,0,0.0,10
+S027,OS,2,assignment,1,1,6.4,10
+S027,OS,3,quiz,1,0,17.4,20
+S027,OS,3,lab,0,0,0.0,10
+S027,OS,4,assignment,1,1,9.9,10
+S027,OS,6,assignment,1,0,7.4,10
+S027,OS,6,quiz,1,0,18.7,20
+S027,OS,6,lab,0,0,0.0,10
+S027,OS,8,assignment,0,0,0.0,10
+S027,OS,8,internal,1,0,17.5,30
+S027,OS,9,quiz,1,0,9.2,20
+S027,OS,9,lab,0,0,0.0,10
+S027,OS,10,assignment,0,0,0.0,10
+S027,CN,2,assignment,1,1,8.3,10
+S027,CN,3,quiz,1,0,18.3,20
+S027,CN,3,lab,0,0,0.0,10
+S027,CN,4,assignment,1,1,6.2,10
+S027,CN,6,assignment,1,0,9.5,10
+S027,CN,6,quiz,1,0,15.6,20
+S027,CN,6,lab,0,0,0.0,10
+S027,CN,8,assignment,0,0,0.0,10
+S027,CN,8,internal,1,0,17.3,30
+S027,CN,9,quiz,1,0,11.4,20
+S027,CN,9,lab,0,0,0.0,10
+S027,CN,10,assignment,0,0,0.0,10
+S028,DSA,2,assignment,1,0,8.7,10
+S028,DSA,3,quiz,1,0,15.2,20
+S028,DSA,3,lab,1,0,10.0,10
+S028,DSA,4,assignment,1,0,10.0,10
+S028,DSA,6,assignment,1,0,7.7,10
+S028,DSA,6,quiz,1,0,16.5,20
+S028,DSA,6,lab,1,0,10.0,10
+S028,DSA,8,assignment,1,0,7.8,10
+S028,DSA,8,internal,1,0,26.1,30
+S028,DSA,9,quiz,1,0,16.4,20
+S028,DSA,9,lab,1,0,10.0,10
+S028,DSA,10,assignment,1,0,8.8,10
+S028,DBMS,2,assignment,1,0,6.9,10
+S028,DBMS,3,quiz,1,0,17.2,20
+S028,DBMS,3,lab,0,0,0.0,10
+S028,DBMS,4,assignment,1,0,8.6,10
+S028,DBMS,6,assignment,1,0,7.1,10
+S028,DBMS,6,quiz,1,0,16.4,20
+S028,DBMS,6,lab,1,0,10.0,10
+S028,DBMS,8,assignment,1,0,9.8,10
+S028,DBMS,8,internal,1,0,25.1,30
+S028,DBMS,9,quiz,1,0,15.8,20
+S028,DBMS,9,lab,1,0,10.0,10
+S028,DBMS,10,assignment,1,0,9.8,10
+S028,OS,2,assignment,1,0,7.7,10
+S028,OS,3,quiz,1,0,15.7,20
+S028,OS,3,lab,1,0,10.0,10
+S028,OS,4,assignment,1,1,7.1,10
+S028,OS,6,assignment,1,0,9.9,10
+S028,OS,6,quiz,1,0,18.6,20
+S028,OS,6,lab,1,0,10.0,10
+S028,OS,8,assignment,1,0,7.6,10
+S028,OS,8,internal,1,0,25.0,30
+S028,OS,9,quiz,1,0,17.3,20
+S028,OS,9,lab,1,0,10.0,10
+S028,OS,10,assignment,1,0,6.9,10
+S028,CN,2,assignment,1,0,6.1,10
+S028,CN,3,quiz,1,0,15.7,20
+S028,CN,3,lab,1,0,10.0,10
+S028,CN,4,assignment,1,0,9.5,10
+S028,CN,6,assignment,1,1,7.9,10
+S028,CN,6,quiz,1,0,18.4,20
+S028,CN,6,lab,0,0,0.0,10
+S028,CN,8,assignment,1,0,9.9,10
+S028,CN,8,internal,1,0,25.8,30
+S028,CN,9,quiz,1,0,16.7,20
+S028,CN,9,lab,1,0,10.0,10
+S028,CN,10,assignment,1,0,9.1,10
+S029,Signals,2,assignment,1,0,8.5,10
+S029,Signals,3,quiz,1,0,17.1,20
+S029,Signals,3,lab,1,0,10.0,10
+S029,Signals,4,assignment,1,0,9.2,10
+S029,Signals,6,assignment,0,0,0.0,10
+S029,Signals,6,quiz,1,0,17.6,20
+S029,Signals,6,lab,1,0,10.0,10
+S029,Signals,8,assignment,1,0,6.5,10
+S029,Signals,8,internal,1,0,24.3,30
+S029,Signals,9,quiz,1,0,18.7,20
+S029,Signals,9,lab,1,0,10.0,10
+S029,Signals,10,assignment,1,0,6.3,10
+S029,VLSI,2,assignment,1,0,8.3,10
+S029,VLSI,3,quiz,1,0,17.7,20
+S029,VLSI,3,lab,0,0,0.0,10
+S029,VLSI,4,assignment,1,1,7.2,10
+S029,VLSI,6,assignment,1,0,7.8,10
+S029,VLSI,6,quiz,1,0,16.2,20
+S029,VLSI,6,lab,1,0,10.0,10
+S029,VLSI,8,assignment,1,0,7.6,10
+S029,VLSI,8,internal,1,0,29.0,30
+S029,VLSI,9,quiz,1,0,16.4,20
+S029,VLSI,9,lab,1,0,10.0,10
+S029,VLSI,10,assignment,1,0,9.4,10
+S029,Microprocessors,2,assignment,1,0,9.1,10
+S029,Microprocessors,3,quiz,1,0,16.8,20
+S029,Microprocessors,3,lab,1,0,10.0,10
+S029,Microprocessors,4,assignment,1,0,6.4,10
+S029,Microprocessors,6,assignment,1,0,7.0,10
+S029,Microprocessors,6,quiz,1,0,16.3,20
+S029,Microprocessors,6,lab,1,0,10.0,10
+S029,Microprocessors,8,assignment,1,0,8.0,10
+S029,Microprocessors,8,internal,1,0,27.6,30
+S029,Microprocessors,9,quiz,1,0,17.7,20
+S029,Microprocessors,9,lab,1,0,10.0,10
+S029,Microprocessors,10,assignment,1,0,7.3,10
+S029,CN,2,assignment,1,0,8.1,10
+S029,CN,3,quiz,1,0,16.6,20
+S029,CN,3,lab,1,0,10.0,10
+S029,CN,4,assignment,1,0,6.1,10
+S029,CN,6,assignment,1,1,6.3,10
+S029,CN,6,quiz,1,0,16.2,20
+S029,CN,6,lab,1,0,10.0,10
+S029,CN,8,assignment,1,0,8.3,10
+S029,CN,8,internal,1,0,26.8,30
+S029,CN,9,quiz,1,0,17.5,20
+S029,CN,9,lab,1,0,10.0,10
+S029,CN,10,assignment,1,0,6.4,10
+S030,DSA,2,assignment,1,0,9.7,10
+S030,DSA,3,quiz,1,0,12.3,20
+S030,DSA,3,lab,1,0,10.0,10
+S030,DSA,4,assignment,1,0,8.8,10
+S030,DSA,6,assignment,1,0,9.5,10
+S030,DSA,6,quiz,1,0,11.6,20
+S030,DSA,6,lab,1,0,10.0,10
+S030,DSA,8,assignment,1,0,8.9,10
+S030,DSA,8,internal,1,0,17.4,30
+S030,DSA,9,quiz,1,0,13.3,20
+S030,DSA,9,lab,1,0,10.0,10
+S030,DSA,10,assignment,1,1,9.3,10
+S030,DBMS,2,assignment,1,0,6.3,10
+S030,DBMS,3,quiz,1,0,12.3,20
+S030,DBMS,3,lab,1,0,10.0,10
+S030,DBMS,4,assignment,1,0,9.3,10
+S030,DBMS,6,assignment,1,0,7.8,10
+S030,DBMS,6,quiz,1,0,13.2,20
+S030,DBMS,6,lab,1,0,10.0,10
+S030,DBMS,8,assignment,1,0,8.6,10
+S030,DBMS,8,internal,1,0,20.9,30
+S030,DBMS,9,quiz,1,0,12.4,20
+S030,DBMS,9,lab,1,0,10.0,10
+S030,DBMS,10,assignment,1,0,6.3,10
+S030,OS,2,assignment,1,0,6.2,10
+S030,OS,3,quiz,1,0,11.6,20
+S030,OS,3,lab,1,0,10.0,10
+S030,OS,4,assignment,0,0,0.0,10
+S030,OS,6,assignment,0,0,0.0,10
+S030,OS,6,quiz,1,0,11.7,20
+S030,OS,6,lab,1,0,10.0,10
+S030,OS,8,assignment,1,1,9.5,10
+S030,OS,8,internal,1,0,16.8,30
+S030,OS,9,quiz,1,0,11.7,20
+S030,OS,9,lab,1,0,10.0,10
+S030,OS,10,assignment,1,0,9.2,10
+S030,CN,2,assignment,1,0,8.6,10
+S030,CN,3,quiz,1,0,15.2,20
+S030,CN,3,lab,1,0,10.0,10
+S030,CN,4,assignment,1,0,8.9,10
+S030,CN,6,assignment,1,0,6.9,10
+S030,CN,6,quiz,1,0,12.1,20
+S030,CN,6,lab,1,0,10.0,10
+S030,CN,8,assignment,1,0,10.0,10
+S030,CN,8,internal,1,0,18.4,30
+S030,CN,9,quiz,1,0,12.3,20
+S030,CN,9,lab,1,0,10.0,10
+S030,CN,10,assignment,1,0,6.8,10
+S031,Signals,2,assignment,1,1,7.0,10
+S031,Signals,3,quiz,1,0,13.3,20
+S031,Signals,3,lab,1,0,10.0,10
+S031,Signals,4,assignment,1,0,8.9,10
+S031,Signals,6,assignment,1,0,9.0,10
+S031,Signals,6,quiz,1,0,12.1,20
+S031,Signals,6,lab,1,0,10.0,10
+S031,Signals,8,assignment,1,0,7.7,10
+S031,Signals,8,internal,1,0,16.5,30
+S031,Signals,9,quiz,1,0,10.7,20
+S031,Signals,9,lab,0,0,0.0,10
+S031,Signals,10,assignment,1,0,10.0,10
+S031,VLSI,2,assignment,1,0,6.2,10
+S031,VLSI,3,quiz,1,0,12.4,20
+S031,VLSI,3,lab,1,0,10.0,10
+S031,VLSI,4,assignment,1,0,7.8,10
+S031,VLSI,6,assignment,1,0,8.9,10
+S031,VLSI,6,quiz,1,0,13.2,20
+S031,VLSI,6,lab,1,0,10.0,10
+S031,VLSI,8,assignment,1,0,7.9,10
+S031,VLSI,8,internal,1,0,15.8,30
+S031,VLSI,9,quiz,1,0,11.6,20
+S031,VLSI,9,lab,1,0,10.0,10
+S031,VLSI,10,assignment,1,0,8.4,10
+S031,Microprocessors,2,assignment,1,0,9.6,10
+S031,Microprocessors,3,quiz,1,0,12.7,20
+S031,Microprocessors,3,lab,1,0,10.0,10
+S031,Microprocessors,4,assignment,1,0,8.5,10
+S031,Microprocessors,6,assignment,1,0,8.9,10
+S031,Microprocessors,6,quiz,1,0,10.9,20
+S031,Microprocessors,6,lab,1,0,10.0,10
+S031,Microprocessors,8,assignment,0,0,0.0,10
+S031,Microprocessors,8,internal,1,0,18.9,30
+S031,Microprocessors,9,quiz,1,0,11.5,20
+S031,Microprocessors,9,lab,1,0,10.0,10
+S031,Microprocessors,10,assignment,1,0,9.6,10
+S031,CN,2,assignment,1,0,6.7,10
+S031,CN,3,quiz,1,0,12.5,20
+S031,CN,3,lab,1,0,10.0,10
+S031,CN,4,assignment,1,0,8.0,10
+S031,CN,6,assignment,1,1,7.0,10
+S031,CN,6,quiz,1,0,11.9,20
+S031,CN,6,lab,1,0,10.0,10
+S031,CN,8,assignment,1,0,9.5,10
+S031,CN,8,internal,1,0,19.5,30
+S031,CN,9,quiz,1,0,9.3,20
+S031,CN,9,lab,1,0,10.0,10
+S031,CN,10,assignment,1,0,7.4,10
+S032,DSA,2,assignment,1,0,9.9,10
+S032,DSA,3,quiz,1,0,15.3,20
+S032,DSA,3,lab,1,0,10.0,10
+S032,DSA,4,assignment,1,0,7.3,10
+S032,DSA,6,assignment,1,1,9.1,10
+S032,DSA,6,quiz,1,0,13.3,20
+S032,DSA,6,lab,1,0,10.0,10
+S032,DSA,8,assignment,1,0,6.5,10
+S032,DSA,8,internal,1,0,21.7,30
+S032,DSA,9,quiz,1,0,15.0,20
+S032,DSA,9,lab,1,0,10.0,10
+S032,DSA,10,assignment,1,0,6.9,10
+S032,DBMS,2,assignment,1,0,6.3,10
+S032,DBMS,3,quiz,1,0,14.6,20
+S032,DBMS,3,lab,1,0,10.0,10
+S032,DBMS,4,assignment,1,0,7.3,10
+S032,DBMS,6,assignment,1,0,9.3,10
+S032,DBMS,6,quiz,1,0,13.2,20
+S032,DBMS,6,lab,1,0,10.0,10
+S032,DBMS,8,assignment,1,0,7.7,10
+S032,DBMS,8,internal,1,0,22.7,30
+S032,DBMS,9,quiz,1,0,13.1,20
+S032,DBMS,9,lab,1,0,10.0,10
+S032,DBMS,10,assignment,1,0,8.8,10
+S032,OS,2,assignment,1,0,6.7,10
+S032,OS,3,quiz,1,0,15.4,20
+S032,OS,3,lab,0,0,0.0,10
+S032,OS,4,assignment,1,0,7.9,10
+S032,OS,6,assignment,1,1,9.4,10
+S032,OS,6,quiz,1,0,15.7,20
+S032,OS,6,lab,0,0,0.0,10
+S032,OS,8,assignment,1,0,9.2,10
+S032,OS,8,internal,1,0,23.3,30
+S032,OS,9,quiz,1,0,14.7,20
+S032,OS,9,lab,1,0,10.0,10
+S032,OS,10,assignment,1,0,6.8,10
+S032,CN,2,assignment,0,0,0.0,10
+S032,CN,3,quiz,1,0,14.2,20
+S032,CN,3,lab,1,0,10.0,10
+S032,CN,4,assignment,1,0,6.2,10
+S032,CN,6,assignment,1,0,8.1,10
+S032,CN,6,quiz,1,0,14.0,20
+S032,CN,6,lab,1,0,10.0,10
+S032,CN,8,assignment,1,0,9.7,10
+S032,CN,8,internal,1,0,22.9,30
+S032,CN,9,quiz,1,0,14.4,20
+S032,CN,9,lab,1,0,10.0,10
+S032,CN,10,assignment,1,0,7.3,10
+S033,Signals,2,assignment,1,0,9.9,10
+S033,Signals,3,quiz,1,0,13.1,20
+S033,Signals,3,lab,1,0,10.0,10
+S033,Signals,4,assignment,1,0,9.5,10
+S033,Signals,6,assignment,1,0,7.8,10
+S033,Signals,6,quiz,1,0,13.4,20
+S033,Signals,6,lab,1,0,10.0,10
+S033,Signals,8,assignment,1,0,8.7,10
+S033,Signals,8,internal,1,0,21.1,30
+S033,Signals,9,quiz,1,0,11.9,20
+S033,Signals,9,lab,1,0,10.0,10
+S033,Signals,10,assignment,1,0,9.9,10
+S033,VLSI,2,assignment,1,0,6.4,10
+S033,VLSI,3,quiz,1,0,12.3,20
+S033,VLSI,3,lab,1,0,10.0,10
+S033,VLSI,4,assignment,1,0,9.5,10
+S033,VLSI,6,assignment,1,0,6.7,10
+S033,VLSI,6,quiz,1,0,14.9,20
+S033,VLSI,6,lab,1,0,10.0,10
+S033,VLSI,8,assignment,1,0,9.8,10
+S033,VLSI,8,internal,1,0,19.4,30
+S033,VLSI,9,quiz,1,0,15.0,20
+S033,VLSI,9,lab,1,0,10.0,10
+S033,VLSI,10,assignment,1,0,8.3,10
+S033,Microprocessors,2,assignment,1,0,6.1,10
+S033,Microprocessors,3,quiz,1,0,13.1,20
+S033,Microprocessors,3,lab,1,0,10.0,10
+S033,Microprocessors,4,assignment,1,0,8.7,10
+S033,Microprocessors,6,assignment,1,1,6.9,10
+S033,Microprocessors,6,quiz,1,0,13.4,20
+S033,Microprocessors,6,lab,1,0,10.0,10
+S033,Microprocessors,8,assignment,1,0,8.6,10
+S033,Microprocessors,8,internal,1,0,19.9,30
+S033,Microprocessors,9,quiz,1,0,12.2,20
+S033,Microprocessors,9,lab,1,0,10.0,10
+S033,Microprocessors,10,assignment,1,0,9.9,10
+S033,CN,2,assignment,1,0,7.6,10
+S033,CN,3,quiz,1,0,13.3,20
+S033,CN,3,lab,1,0,10.0,10
+S033,CN,4,assignment,1,0,8.3,10
+S033,CN,6,assignment,1,0,9.0,10
+S033,CN,6,quiz,1,0,13.4,20
+S033,CN,6,lab,0,0,0.0,10
+S033,CN,8,assignment,1,0,7.3,10
+S033,CN,8,internal,1,0,21.0,30
+S033,CN,9,quiz,1,0,13.5,20
+S033,CN,9,lab,1,0,10.0,10
+S033,CN,10,assignment,1,1,7.7,10
+S034,Signals,2,assignment,1,1,6.0,10
+S034,Signals,3,quiz,1,0,14.4,20
+S034,Signals,3,lab,1,0,10.0,10
+S034,Signals,4,assignment,1,1,7.6,10
+S034,Signals,6,assignment,0,0,0.0,10
+S034,Signals,6,quiz,1,0,14.0,20
+S034,Signals,6,lab,1,0,10.0,10
+S034,Signals,8,assignment,0,0,0.0,10
+S034,Signals,8,internal,1,0,21.9,30
+S034,Signals,9,quiz,1,0,17.0,20
+S034,Signals,9,lab,1,0,10.0,10
+S034,Signals,10,assignment,1,1,7.8,10
+S034,VLSI,2,assignment,1,0,7.0,10
+S034,VLSI,3,quiz,1,0,14.2,20
+S034,VLSI,3,lab,1,0,10.0,10
+S034,VLSI,4,assignment,1,1,6.3,10
+S034,VLSI,6,assignment,1,1,8.4,10
+S034,VLSI,6,quiz,1,0,14.9,20
+S034,VLSI,6,lab,1,0,10.0,10
+S034,VLSI,8,assignment,0,0,0.0,10
+S034,VLSI,8,internal,1,0,24.9,30
+S034,VLSI,9,quiz,1,0,17.0,20
+S034,VLSI,9,lab,1,0,10.0,10
+S034,VLSI,10,assignment,0,0,0.0,10
+S034,Microprocessors,2,assignment,1,1,7.9,10
+S034,Microprocessors,3,quiz,1,0,16.5,20
+S034,Microprocessors,3,lab,0,0,0.0,10
+S034,Microprocessors,4,assignment,1,1,8.1,10
+S034,Microprocessors,6,assignment,1,0,7.9,10
+S034,Microprocessors,6,quiz,1,0,15.2,20
+S034,Microprocessors,6,lab,1,0,10.0,10
+S034,Microprocessors,8,assignment,0,0,0.0,10
+S034,Microprocessors,8,internal,1,0,21.1,30
+S034,Microprocessors,9,quiz,1,0,13.8,20
+S034,Microprocessors,9,lab,1,0,10.0,10
+S034,Microprocessors,10,assignment,0,0,0.0,10
+S034,CN,2,assignment,1,1,8.3,10
+S034,CN,3,quiz,1,0,17.8,20
+S034,CN,3,lab,1,0,10.0,10
+S034,CN,4,assignment,1,0,9.1,10
+S034,CN,6,assignment,1,0,9.3,10
+S034,CN,6,quiz,1,0,16.2,20
+S034,CN,6,lab,1,0,10.0,10
+S034,CN,8,assignment,0,0,0.0,10
+S034,CN,8,internal,1,0,22.8,30
+S034,CN,9,quiz,1,0,15.9,20
+S034,CN,9,lab,1,0,10.0,10
+S034,CN,10,assignment,0,0,0.0,10
+S035,Thermodynamics,2,assignment,1,0,7.4,10
+S035,Thermodynamics,3,quiz,1,0,17.9,20
+S035,Thermodynamics,3,lab,0,0,0.0,10
+S035,Thermodynamics,4,assignment,1,0,7.0,10
+S035,Thermodynamics,6,assignment,1,0,7.1,10
+S035,Thermodynamics,6,quiz,1,0,17.0,20
+S035,Thermodynamics,6,lab,0,0,0.0,10
+S035,Thermodynamics,8,assignment,1,0,7.2,10
+S035,Thermodynamics,8,internal,1,0,27.2,30
+S035,Thermodynamics,9,quiz,1,0,19.4,20
+S035,Thermodynamics,9,lab,0,0,0.0,10
+S035,Thermodynamics,10,assignment,1,0,7.2,10
+S035,Fluid Mechanics,2,assignment,1,0,8.4,10
+S035,Fluid Mechanics,3,quiz,1,0,17.0,20
+S035,Fluid Mechanics,3,lab,0,0,0.0,10
+S035,Fluid Mechanics,4,assignment,1,0,7.7,10
+S035,Fluid Mechanics,6,assignment,1,0,6.5,10
+S035,Fluid Mechanics,6,quiz,1,0,18.9,20
+S035,Fluid Mechanics,6,lab,0,0,0.0,10
+S035,Fluid Mechanics,8,assignment,1,0,6.7,10
+S035,Fluid Mechanics,8,internal,1,0,25.5,30
+S035,Fluid Mechanics,9,quiz,1,0,18.5,20
+S035,Fluid Mechanics,9,lab,1,0,10.0,10
+S035,Fluid Mechanics,10,assignment,1,0,8.1,10
+S035,Machine Design,2,assignment,1,0,8.8,10
+S035,Machine Design,3,quiz,1,0,18.1,20
+S035,Machine Design,3,lab,0,0,0.0,10
+S035,Machine Design,4,assignment,1,0,7.0,10
+S035,Machine Design,6,assignment,1,0,9.9,10
+S035,Machine Design,6,quiz,1,0,17.0,20
+S035,Machine Design,6,lab,0,0,0.0,10
+S035,Machine Design,8,assignment,1,0,7.9,10
+S035,Machine Design,8,internal,1,0,27.3,30
+S035,Machine Design,9,quiz,1,0,19.3,20
+S035,Machine Design,9,lab,0,0,0.0,10
+S035,Machine Design,10,assignment,1,0,6.2,10
+S035,Manufacturing,2,assignment,1,0,8.5,10
+S035,Manufacturing,3,quiz,1,0,18.1,20
+S035,Manufacturing,3,lab,0,0,0.0,10
+S035,Manufacturing,4,assignment,1,0,9.3,10
+S035,Manufacturing,6,assignment,1,0,9.5,10
+S035,Manufacturing,6,quiz,1,0,18.5,20
+S035,Manufacturing,6,lab,1,0,10.0,10
+S035,Manufacturing,8,assignment,1,0,6.9,10
+S035,Manufacturing,8,internal,1,0,27.7,30
+S035,Manufacturing,9,quiz,1,0,16.7,20
+S035,Manufacturing,9,lab,1,0,10.0,10
+S035,Manufacturing,10,assignment,0,0,0.0,10
+S036,Thermodynamics,2,assignment,1,1,7.4,10
+S036,Thermodynamics,3,quiz,1,0,18.5,20
+S036,Thermodynamics,3,lab,1,0,10.0,10
+S036,Thermodynamics,4,assignment,1,0,7.1,10
+S036,Thermodynamics,6,assignment,1,0,9.3,10
+S036,Thermodynamics,6,quiz,1,0,17.1,20
+S036,Thermodynamics,6,lab,1,0,10.0,10
+S036,Thermodynamics,8,assignment,1,0,7.7,10
+S036,Thermodynamics,8,internal,1,0,25.6,30
+S036,Thermodynamics,9,quiz,1,0,18.0,20
+S036,Thermodynamics,9,lab,1,0,10.0,10
+S036,Thermodynamics,10,assignment,1,0,8.5,10
+S036,Fluid Mechanics,2,assignment,1,1,7.8,10
+S036,Fluid Mechanics,3,quiz,1,0,16.6,20
+S036,Fluid Mechanics,3,lab,1,0,10.0,10
+S036,Fluid Mechanics,4,assignment,1,0,8.9,10
+S036,Fluid Mechanics,6,assignment,1,0,9.5,10
+S036,Fluid Mechanics,6,quiz,1,0,18.1,20
+S036,Fluid Mechanics,6,lab,1,0,10.0,10
+S036,Fluid Mechanics,8,assignment,1,0,6.9,10
+S036,Fluid Mechanics,8,internal,1,0,28.5,30
+S036,Fluid Mechanics,9,quiz,1,0,19.4,20
+S036,Fluid Mechanics,9,lab,1,0,10.0,10
+S036,Fluid Mechanics,10,assignment,1,0,8.2,10
+S036,Machine Design,2,assignment,0,0,0.0,10
+S036,Machine Design,3,quiz,1,0,17.2,20
+S036,Machine Design,3,lab,1,0,10.0,10
+S036,Machine Design,4,assignment,1,0,8.4,10
+S036,Machine Design,6,assignment,1,0,8.0,10
+S036,Machine Design,6,quiz,1,0,16.4,20
+S036,Machine Design,6,lab,1,0,10.0,10
+S036,Machine Design,8,assignment,1,0,10.0,10
+S036,Machine Design,8,internal,1,0,27.3,30
+S036,Machine Design,9,quiz,1,0,17.0,20
+S036,Machine Design,9,lab,1,0,10.0,10
+S036,Machine Design,10,assignment,1,0,7.6,10
+S036,Manufacturing,2,assignment,1,0,7.7,10
+S036,Manufacturing,3,quiz,1,0,18.7,20
+S036,Manufacturing,3,lab,1,0,10.0,10
+S036,Manufacturing,4,assignment,1,0,10.0,10
+S036,Manufacturing,6,assignment,1,0,6.5,10
+S036,Manufacturing,6,quiz,1,0,18.9,20
+S036,Manufacturing,6,lab,1,0,10.0,10
+S036,Manufacturing,8,assignment,1,0,6.4,10
+S036,Manufacturing,8,internal,1,0,27.5,30
+S036,Manufacturing,9,quiz,1,0,19.4,20
+S036,Manufacturing,9,lab,1,0,10.0,10
+S036,Manufacturing,10,assignment,1,1,7.1,10
+S037,DSA,8,assignment,1,0,6.8,10
+S037,DSA,8,internal,1,0,24.9,30
+S037,DSA,9,quiz,1,0,17.0,20
+S037,DSA,9,lab,1,0,10.0,10
+S037,DSA,10,assignment,1,0,7.4,10
+S037,DBMS,8,assignment,1,0,6.3,10
+S037,DBMS,8,internal,1,0,25.4,30
+S037,DBMS,9,quiz,1,0,17.8,20
+S037,DBMS,9,lab,1,0,10.0,10
+S037,DBMS,10,assignment,1,0,9.2,10
+S037,OS,8,assignment,1,0,6.9,10
+S037,OS,8,internal,1,0,28.1,30
+S037,OS,9,quiz,1,0,17.8,20
+S037,OS,9,lab,1,0,10.0,10
+S037,OS,10,assignment,1,0,8.6,10
+S037,CN,8,assignment,1,0,8.1,10
+S037,CN,8,internal,1,0,24.8,30
+S037,CN,9,quiz,1,0,16.5,20
+S037,CN,9,lab,1,0,10.0,10
+S037,CN,10,assignment,1,1,8.7,10
+S038,DSA,2,assignment,1,0,8.9,10
+S038,DSA,3,quiz,1,0,14.9,20
+S038,DSA,3,lab,1,0,10.0,10
+S038,DSA,4,assignment,1,0,8.2,10
+S038,DSA,6,assignment,1,0,9.8,10
+S038,DSA,6,quiz,1,0,15.5,20
+S038,DSA,6,lab,0,0,0.0,10
+S038,DSA,8,assignment,1,0,6.8,10
+S038,DSA,8,internal,1,0,22.0,30
+S038,DSA,9,quiz,1,0,15.7,20
+S038,DSA,9,lab,1,0,10.0,10
+S038,DSA,10,assignment,1,0,7.4,10
+S038,DBMS,2,assignment,1,0,8.7,10
+S038,DBMS,3,quiz,1,0,15.0,20
+S038,DBMS,3,lab,1,0,10.0,10
+S038,DBMS,4,assignment,1,0,6.6,10
+S038,DBMS,6,assignment,1,0,10.0,10
+S038,DBMS,6,quiz,1,0,14.2,20
+S038,DBMS,6,lab,1,0,10.0,10
+S038,DBMS,8,assignment,1,0,9.4,10
+S038,DBMS,8,internal,1,0,26.8,30
+S038,DBMS,9,quiz,1,0,16.0,20
+S038,DBMS,9,lab,1,0,10.0,10
+S038,DBMS,10,assignment,1,0,6.5,10
+S038,OS,2,assignment,1,0,9.3,10
+S038,OS,3,quiz,1,0,16.3,20
+S038,OS,3,lab,1,0,10.0,10
+S038,OS,4,assignment,1,0,6.1,10
+S038,OS,6,assignment,1,0,7.2,10
+S038,OS,6,quiz,1,0,16.5,20
+S038,OS,6,lab,1,0,10.0,10
+S038,OS,8,assignment,1,0,6.4,10
+S038,OS,8,internal,1,0,23.5,30
+S038,OS,9,quiz,1,0,16.3,20
+S038,OS,9,lab,1,0,10.0,10
+S038,OS,10,assignment,1,0,7.8,10
+S038,CN,2,assignment,1,0,8.4,10
+S038,CN,3,quiz,1,0,16.4,20
+S038,CN,3,lab,1,0,10.0,10
+S038,CN,4,assignment,1,0,8.0,10
+S038,CN,6,assignment,1,0,10.0,10
+S038,CN,6,quiz,1,0,15.6,20
+S038,CN,6,lab,0,0,0.0,10
+S038,CN,8,assignment,1,0,9.7,10
+S038,CN,8,internal,1,0,23.5,30
+S038,CN,9,quiz,1,0,15.5,20
+S038,CN,9,lab,1,0,10.0,10
+S038,CN,10,assignment,1,0,9.5,10
+S039,DSA,2,assignment,1,1,6.3,10
+S039,DSA,3,quiz,1,0,12.8,20
+S039,DSA,3,lab,0,0,0.0,10
+S039,DSA,4,assignment,1,0,8.8,10
+S039,DSA,6,assignment,1,1,7.4,10
+S039,DSA,6,quiz,1,0,13.6,20
+S039,DSA,6,lab,0,0,0.0,10
+S039,DSA,8,assignment,0,0,0.0,10
+S039,DSA,8,internal,1,0,13.1,30
+S039,DSA,9,quiz,1,0,5.4,20
+S039,DSA,9,lab,1,0,10.0,10
+S039,DSA,10,assignment,0,0,0.0,10
+S039,DBMS,2,assignment,1,1,8.4,10
+S039,DBMS,3,quiz,1,0,13.3,20
+S039,DBMS,3,lab,0,0,0.0,10
+S039,DBMS,4,assignment,1,1,8.0,10
+S039,DBMS,6,assignment,1,0,7.6,10
+S039,DBMS,6,quiz,1,0,14.5,20
+S039,DBMS,6,lab,1,0,10.0,10
+S039,DBMS,8,assignment,0,0,0.0,10
+S039,DBMS,8,internal,1,0,14.2,30
+S039,DBMS,9,quiz,1,0,7.1,20
+S039,DBMS,9,lab,1,0,10.0,10
+S039,DBMS,10,assignment,0,0,0.0,10
+S039,OS,2,assignment,1,1,7.8,10
+S039,OS,3,quiz,1,0,14.2,20
+S039,OS,3,lab,0,0,0.0,10
+S039,OS,4,assignment,1,0,6.9,10
+S039,OS,6,assignment,1,1,8.5,10
+S039,OS,6,quiz,1,0,13.2,20
+S039,OS,6,lab,0,0,0.0,10
+S039,OS,8,assignment,0,0,0.0,10
+S039,OS,8,internal,1,0,12.4,30
+S039,OS,9,quiz,1,0,7.7,20
+S039,OS,9,lab,1,0,10.0,10
+S039,OS,10,assignment,0,0,0.0,10
+S039,CN,2,assignment,1,1,9.9,10
+S039,CN,3,quiz,1,0,13.4,20
+S039,CN,3,lab,1,0,10.0,10
+S039,CN,4,assignment,1,1,6.5,10
+S039,CN,6,assignment,1,1,7.2,10
+S039,CN,6,quiz,1,0,13.5,20
+S039,CN,6,lab,0,0,0.0,10
+S039,CN,8,assignment,0,0,0.0,10
+S039,CN,8,internal,1,0,13.4,30
+S039,CN,9,quiz,1,0,4.8,20
+S039,CN,9,lab,0,0,0.0,10
+S039,CN,10,assignment,0,0,0.0,10
+S040,Signals,2,assignment,1,0,7.7,10
+S040,Signals,3,quiz,1,0,14.0,20
+S040,Signals,3,lab,1,0,10.0,10
+S040,Signals,4,assignment,1,0,7.5,10
+S040,Signals,6,assignment,1,0,7.7,10
+S040,Signals,6,quiz,1,0,15.1,20
+S040,Signals,6,lab,1,0,10.0,10
+S040,Signals,8,assignment,1,0,9.3,10
+S040,Signals,8,internal,1,0,24.4,30
+S040,Signals,9,quiz,1,0,16.1,20
+S040,Signals,9,lab,1,0,10.0,10
+S040,Signals,10,assignment,0,0,0.0,10
+S040,VLSI,2,assignment,1,0,6.0,10
+S040,VLSI,3,quiz,1,0,14.8,20
+S040,VLSI,3,lab,1,0,10.0,10
+S040,VLSI,4,assignment,1,0,6.1,10
+S040,VLSI,6,assignment,1,0,7.0,10
+S040,VLSI,6,quiz,1,0,12.8,20
+S040,VLSI,6,lab,1,0,10.0,10
+S040,VLSI,8,assignment,1,0,9.0,10
+S040,VLSI,8,internal,1,0,23.2,30
+S040,VLSI,9,quiz,1,0,14.3,20
+S040,VLSI,9,lab,1,0,10.0,10
+S040,VLSI,10,assignment,1,0,6.9,10
+S040,Microprocessors,2,assignment,1,0,6.0,10
+S040,Microprocessors,3,quiz,1,0,14.4,20
+S040,Microprocessors,3,lab,0,0,0.0,10
+S040,Microprocessors,4,assignment,1,0,8.2,10
+S040,Microprocessors,6,assignment,1,0,7.8,10
+S040,Microprocessors,6,quiz,1,0,15.3,20
+S040,Microprocessors,6,lab,1,0,10.0,10
+S040,Microprocessors,8,assignment,1,0,9.4,10
+S040,Microprocessors,8,internal,1,0,23.0,30
+S040,Microprocessors,9,quiz,1,0,14.4,20
+S040,Microprocessors,9,lab,1,0,10.0,10
+S040,Microprocessors,10,assignment,1,0,6.6,10
+S040,CN,2,assignment,1,0,7.3,10
+S040,CN,3,quiz,1,0,15.2,20
+S040,CN,3,lab,1,0,10.0,10
+S040,CN,4,assignment,1,0,7.5,10
+S040,CN,6,assignment,1,0,7.6,10
+S040,CN,6,quiz,1,0,17.1,20
+S040,CN,6,lab,1,0,10.0,10
+S040,CN,8,assignment,1,0,7.8,10
+S040,CN,8,internal,1,0,23.5,30
+S040,CN,9,quiz,1,0,15.6,20
+S040,CN,9,lab,1,0,10.0,10
+S040,CN,10,assignment,1,0,9.8,10
+S041,DSA,2,assignment,1,0,7.8,10
+S041,DSA,3,quiz,1,0,17.1,20
+S041,DSA,3,lab,1,0,10.0,10
+S041,DSA,4,assignment,1,0,6.2,10
+S041,DSA,6,assignment,1,1,9.6,10
+S041,DSA,6,quiz,1,0,15.9,20
+S041,DSA,6,lab,1,0,10.0,10
+S041,DSA,8,assignment,1,0,7.8,10
+S041,DSA,8,internal,1,0,26.7,30
+S041,DSA,9,quiz,1,0,17.6,20
+S041,DSA,9,lab,1,0,10.0,10
+S041,DSA,10,assignment,1,0,9.6,10
+S041,DBMS,2,assignment,1,0,8.5,10
+S041,DBMS,3,quiz,1,0,15.8,20
+S041,DBMS,3,lab,1,0,10.0,10
+S041,DBMS,4,assignment,1,0,8.1,10
+S041,DBMS,6,assignment,1,0,6.6,10
+S041,DBMS,6,quiz,1,0,16.6,20
+S041,DBMS,6,lab,1,0,10.0,10
+S041,DBMS,8,assignment,1,0,8.9,10
+S041,DBMS,8,internal,1,0,27.6,30
+S041,DBMS,9,quiz,1,0,16.5,20
+S041,DBMS,9,lab,1,0,10.0,10
+S041,DBMS,10,assignment,1,0,6.2,10
+S041,OS,2,assignment,1,0,6.3,10
+S041,OS,3,quiz,1,0,16.0,20
+S041,OS,3,lab,1,0,10.0,10
+S041,OS,4,assignment,1,0,6.3,10
+S041,OS,6,assignment,1,0,6.0,10
+S041,OS,6,quiz,1,0,16.6,20
+S041,OS,6,lab,1,0,10.0,10
+S041,OS,8,assignment,1,0,9.8,10
+S041,OS,8,internal,1,0,23.4,30
+S041,OS,9,quiz,1,0,17.7,20
+S041,OS,9,lab,1,0,10.0,10
+S041,OS,10,assignment,1,0,7.2,10
+S041,CN,2,assignment,1,0,7.4,10
+S041,CN,3,quiz,1,0,17.1,20
+S041,CN,3,lab,1,0,10.0,10
+S041,CN,4,assignment,1,0,6.7,10
+S041,CN,6,assignment,1,0,6.7,10
+S041,CN,6,quiz,1,0,17.6,20
+S041,CN,6,lab,1,0,10.0,10
+S041,CN,8,assignment,1,0,6.4,10
+S041,CN,8,internal,1,0,26.4,30
+S041,CN,9,quiz,1,0,17.1,20
+S041,CN,9,lab,1,0,10.0,10
+S041,CN,10,assignment,1,0,7.1,10
+S042,Signals,2,assignment,1,0,7.2,10
+S042,Signals,3,quiz,1,0,18.8,20
+S042,Signals,3,lab,1,0,10.0,10
+S042,Signals,4,assignment,1,0,7.5,10
+S042,Signals,6,assignment,1,0,6.8,10
+S042,Signals,6,quiz,1,0,19.5,20
+S042,Signals,6,lab,1,0,10.0,10
+S042,Signals,8,assignment,1,0,6.5,10
+S042,Signals,8,internal,1,0,29.3,30
+S042,Signals,9,quiz,1,0,18.8,20
+S042,Signals,9,lab,1,0,10.0,10
+S042,Signals,10,assignment,1,0,8.6,10
+S042,VLSI,2,assignment,1,0,8.1,10
+S042,VLSI,3,quiz,1,0,17.6,20
+S042,VLSI,3,lab,1,0,10.0,10
+S042,VLSI,4,assignment,1,0,9.9,10
+S042,VLSI,6,assignment,1,0,8.4,10
+S042,VLSI,6,quiz,1,0,19.1,20
+S042,VLSI,6,lab,1,0,10.0,10
+S042,VLSI,8,assignment,1,0,8.3,10
+S042,VLSI,8,internal,1,0,28.4,30
+S042,VLSI,9,quiz,1,0,18.8,20
+S042,VLSI,9,lab,1,0,10.0,10
+S042,VLSI,10,assignment,1,0,8.6,10
+S042,Microprocessors,2,assignment,0,0,0.0,10
+S042,Microprocessors,3,quiz,1,0,17.8,20
+S042,Microprocessors,3,lab,1,0,10.0,10
+S042,Microprocessors,4,assignment,1,0,9.7,10
+S042,Microprocessors,6,assignment,1,0,6.9,10
+S042,Microprocessors,6,quiz,1,0,17.4,20
+S042,Microprocessors,6,lab,1,0,10.0,10
+S042,Microprocessors,8,assignment,1,0,7.5,10
+S042,Microprocessors,8,internal,1,0,24.7,30
+S042,Microprocessors,9,quiz,1,0,16.2,20
+S042,Microprocessors,9,lab,1,0,10.0,10
+S042,Microprocessors,10,assignment,1,1,8.5,10
+S042,CN,2,assignment,1,0,9.8,10
+S042,CN,3,quiz,1,0,17.7,20
+S042,CN,3,lab,1,0,10.0,10
+S042,CN,4,assignment,1,0,6.8,10
+S042,CN,6,assignment,1,0,9.5,10
+S042,CN,6,quiz,1,0,17.9,20
+S042,CN,6,lab,1,0,10.0,10
+S042,CN,8,assignment,1,0,8.6,10
+S042,CN,8,internal,1,0,28.6,30
+S042,CN,9,quiz,1,0,17.6,20
+S042,CN,9,lab,1,0,10.0,10
+S042,CN,10,assignment,1,0,9.4,10
+S043,DSA,2,assignment,1,0,9.0,10
+S043,DSA,3,quiz,1,0,14.8,20
+S043,DSA,3,lab,1,0,10.0,10
+S043,DSA,4,assignment,1,0,8.9,10
+S043,DSA,6,assignment,1,0,9.1,10
+S043,DSA,6,quiz,1,0,13.5,20
+S043,DSA,6,lab,1,0,10.0,10
+S043,DSA,8,assignment,1,0,8.6,10
+S043,DSA,8,internal,1,0,20.7,30
+S043,DSA,9,quiz,1,0,12.3,20
+S043,DSA,9,lab,1,0,10.0,10
+S043,DSA,10,assignment,1,0,9.9,10
+S043,DBMS,2,assignment,1,0,9.7,10
+S043,DBMS,3,quiz,1,0,14.0,20
+S043,DBMS,3,lab,0,0,0.0,10
+S043,DBMS,4,assignment,1,0,9.3,10
+S043,DBMS,6,assignment,1,0,6.9,10
+S043,DBMS,6,quiz,1,0,13.0,20
+S043,DBMS,6,lab,1,0,10.0,10
+S043,DBMS,8,assignment,1,0,8.0,10
+S043,DBMS,8,internal,1,0,21.2,30
+S043,DBMS,9,quiz,1,0,14.3,20
+S043,DBMS,9,lab,0,0,0.0,10
+S043,DBMS,10,assignment,1,0,8.2,10
+S043,OS,2,assignment,1,0,8.4,10
+S043,OS,3,quiz,1,0,11.7,20
+S043,OS,3,lab,1,0,10.0,10
+S043,OS,4,assignment,1,0,8.3,10
+S043,OS,6,assignment,1,0,8.8,10
+S043,OS,6,quiz,1,0,13.7,20
+S043,OS,6,lab,1,0,10.0,10
+S043,OS,8,assignment,1,0,9.5,10
+S043,OS,8,internal,1,0,22.4,30
+S043,OS,9,quiz,1,0,14.3,20
+S043,OS,9,lab,1,0,10.0,10
+S043,OS,10,assignment,1,0,6.6,10
+S043,CN,2,assignment,1,0,7.8,10
+S043,CN,3,quiz,1,0,13.4,20
+S043,CN,3,lab,1,0,10.0,10
+S043,CN,4,assignment,1,0,9.2,10
+S043,CN,6,assignment,1,0,6.8,10
+S043,CN,6,quiz,1,0,12.8,20
+S043,CN,6,lab,1,0,10.0,10
+S043,CN,8,assignment,1,0,8.2,10
+S043,CN,8,internal,1,0,21.5,30
+S043,CN,9,quiz,1,0,15.1,20
+S043,CN,9,lab,1,0,10.0,10
+S043,CN,10,assignment,1,0,6.8,10
+S044,Thermodynamics,2,assignment,1,0,6.0,10
+S044,Thermodynamics,3,quiz,1,0,14.8,20
+S044,Thermodynamics,3,lab,1,0,10.0,10
+S044,Thermodynamics,4,assignment,0,0,0.0,10
+S044,Thermodynamics,6,assignment,1,0,9.8,10
+S044,Thermodynamics,6,quiz,1,0,16.2,20
+S044,Thermodynamics,6,lab,1,0,10.0,10
+S044,Thermodynamics,8,assignment,1,0,7.5,10
+S044,Thermodynamics,8,internal,1,0,22.0,30
+S044,Thermodynamics,9,quiz,1,0,15.1,20
+S044,Thermodynamics,9,lab,1,0,10.0,10
+S044,Thermodynamics,10,assignment,1,0,7.2,10
+S044,Fluid Mechanics,2,assignment,1,0,9.5,10
+S044,Fluid Mechanics,3,quiz,1,0,17.3,20
+S044,Fluid Mechanics,3,lab,1,0,10.0,10
+S044,Fluid Mechanics,4,assignment,1,0,9.5,10
+S044,Fluid Mechanics,6,assignment,1,0,8.4,10
+S044,Fluid Mechanics,6,quiz,1,0,15.1,20
+S044,Fluid Mechanics,6,lab,1,0,10.0,10
+S044,Fluid Mechanics,8,assignment,1,0,7.6,10
+S044,Fluid Mechanics,8,internal,1,0,25.8,30
+S044,Fluid Mechanics,9,quiz,1,0,14.8,20
+S044,Fluid Mechanics,9,lab,1,0,10.0,10
+S044,Fluid Mechanics,10,assignment,1,0,6.0,10
+S044,Machine Design,2,assignment,1,0,8.5,10
+S044,Machine Design,3,quiz,1,0,16.7,20
+S044,Machine Design,3,lab,1,0,10.0,10
+S044,Machine Design,4,assignment,1,0,6.4,10
+S044,Machine Design,6,assignment,1,0,8.4,10
+S044,Machine Design,6,quiz,1,0,15.0,20
+S044,Machine Design,6,lab,1,0,10.0,10
+S044,Machine Design,8,assignment,1,0,7.9,10
+S044,Machine Design,8,internal,1,0,22.5,30
+S044,Machine Design,9,quiz,1,0,15.7,20
+S044,Machine Design,9,lab,1,0,10.0,10
+S044,Machine Design,10,assignment,1,0,8.3,10
+S044,Manufacturing,2,assignment,1,0,8.2,10
+S044,Manufacturing,3,quiz,1,0,17.6,20
+S044,Manufacturing,3,lab,1,0,10.0,10
+S044,Manufacturing,4,assignment,1,0,8.7,10
+S044,Manufacturing,6,assignment,1,0,9.2,10
+S044,Manufacturing,6,quiz,1,0,16.8,20
+S044,Manufacturing,6,lab,1,0,10.0,10
+S044,Manufacturing,8,assignment,1,0,7.1,10
+S044,Manufacturing,8,internal,1,0,23.3,30
+S044,Manufacturing,9,quiz,1,0,16.9,20
+S044,Manufacturing,9,lab,1,0,10.0,10
+S044,Manufacturing,10,assignment,1,0,6.3,10
+S045,DSA,2,assignment,1,0,8.8,10
+S045,DSA,3,quiz,1,0,17.1,20
+S045,DSA,3,lab,1,0,10.0,10
+S045,DSA,4,assignment,1,0,7.8,10
+S045,DSA,6,assignment,1,0,6.6,10
+S045,DSA,6,quiz,1,0,18.5,20
+S045,DSA,6,lab,1,0,10.0,10
+S045,DSA,8,assignment,1,0,7.3,10
+S045,DSA,8,internal,1,0,24.3,30
+S045,DSA,9,quiz,1,0,16.9,20
+S045,DSA,9,lab,1,0,10.0,10
+S045,DSA,10,assignment,1,0,6.9,10
+S045,DBMS,2,assignment,1,0,8.4,10
+S045,DBMS,3,quiz,1,0,17.2,20
+S045,DBMS,3,lab,1,0,10.0,10
+S045,DBMS,4,assignment,1,0,7.7,10
+S045,DBMS,6,assignment,1,0,8.5,10
+S045,DBMS,6,quiz,1,0,17.6,20
+S045,DBMS,6,lab,1,0,10.0,10
+S045,DBMS,8,assignment,1,0,9.1,10
+S045,DBMS,8,internal,1,0,25.2,30
+S045,DBMS,9,quiz,1,0,16.1,20
+S045,DBMS,9,lab,1,0,10.0,10
+S045,DBMS,10,assignment,1,0,9.4,10
+S045,OS,2,assignment,1,0,7.5,10
+S045,OS,3,quiz,1,0,18.9,20
+S045,OS,3,lab,1,0,10.0,10
+S045,OS,4,assignment,1,0,6.7,10
+S045,OS,6,assignment,1,0,7.4,10
+S045,OS,6,quiz,1,0,18.6,20
+S045,OS,6,lab,1,0,10.0,10
+S045,OS,8,assignment,1,0,7.3,10
+S045,OS,8,internal,1,0,24.7,30
+S045,OS,9,quiz,1,0,17.8,20
+S045,OS,9,lab,1,0,10.0,10
+S045,OS,10,assignment,1,0,8.1,10
+S045,CN,2,assignment,1,0,7.2,10
+S045,CN,3,quiz,1,0,18.1,20
+S045,CN,3,lab,1,0,10.0,10
+S045,CN,4,assignment,1,0,9.4,10
+S045,CN,6,assignment,1,0,6.7,10
+S045,CN,6,quiz,1,0,16.8,20
+S045,CN,6,lab,1,0,10.0,10
+S045,CN,8,assignment,1,0,9.2,10
+S045,CN,8,internal,1,0,23.8,30
+S045,CN,9,quiz,1,0,14.2,20
+S045,CN,9,lab,1,0,10.0,10
+S045,CN,10,assignment,1,0,6.5,10
+S046,DSA,2,assignment,1,1,7.7,10
+S046,DSA,3,quiz,1,0,16.1,20
+S046,DSA,3,lab,1,0,10.0,10
+S046,DSA,4,assignment,1,1,6.6,10
+S046,DSA,6,assignment,1,1,8.4,10
+S046,DSA,6,quiz,1,0,16.0,20
+S046,DSA,6,lab,1,0,10.0,10
+S046,DSA,8,assignment,0,0,0.0,10
+S046,DSA,8,internal,1,0,23.4,30
+S046,DSA,9,quiz,1,0,14.6,20
+S046,DSA,9,lab,1,0,10.0,10
+S046,DSA,10,assignment,0,0,0.0,10
+S046,DBMS,2,assignment,1,1,8.6,10
+S046,DBMS,3,quiz,1,0,15.1,20
+S046,DBMS,3,lab,1,0,10.0,10
+S046,DBMS,4,assignment,1,1,7.0,10
+S046,DBMS,6,assignment,1,1,7.0,10
+S046,DBMS,6,quiz,1,0,15.0,20
+S046,DBMS,6,lab,0,0,0.0,10
+S046,DBMS,8,assignment,0,0,0.0,10
+S046,DBMS,8,internal,1,0,22.4,30
+S046,DBMS,9,quiz,1,0,15.5,20
+S046,DBMS,9,lab,1,0,10.0,10
+S046,DBMS,10,assignment,0,0,0.0,10
+S046,OS,2,assignment,1,0,7.1,10
+S046,OS,3,quiz,1,0,14.9,20
+S046,OS,3,lab,0,0,0.0,10
+S046,OS,4,assignment,1,1,9.1,10
+S046,OS,6,assignment,1,0,6.3,10
+S046,OS,6,quiz,1,0,16.7,20
+S046,OS,6,lab,1,0,10.0,10
+S046,OS,8,assignment,0,0,0.0,10
+S046,OS,8,internal,1,0,22.0,30
+S046,OS,9,quiz,1,0,15.2,20
+S046,OS,9,lab,1,0,10.0,10
+S046,OS,10,assignment,0,0,0.0,10
+S046,CN,2,assignment,1,1,6.3,10
+S046,CN,3,quiz,1,0,12.8,20
+S046,CN,3,lab,0,0,0.0,10
+S046,CN,4,assignment,0,0,0.0,10
+S046,CN,6,assignment,1,0,7.4,10
+S046,CN,6,quiz,1,0,16.1,20
+S046,CN,6,lab,1,0,10.0,10
+S046,CN,8,assignment,0,0,0.0,10
+S046,CN,8,internal,1,0,23.1,30
+S046,CN,9,quiz,1,0,15.3,20
+S046,CN,9,lab,1,0,10.0,10
+S046,CN,10,assignment,1,0,8.2,10
+S047,DSA,2,assignment,1,1,7.0,10
+S047,DSA,3,quiz,1,0,15.5,20
+S047,DSA,3,lab,1,0,10.0,10
+S047,DSA,4,assignment,1,1,6.8,10
+S047,DSA,6,assignment,1,0,8.3,10
+S047,DSA,6,quiz,1,0,13.4,20
+S047,DSA,6,lab,1,0,10.0,10
+S047,DSA,8,assignment,0,0,0.0,10
+S047,DSA,8,internal,1,0,22.7,30
+S047,DSA,9,quiz,1,0,14.6,20
+S047,DSA,9,lab,1,0,10.0,10
+S047,DSA,10,assignment,0,0,0.0,10
+S047,DBMS,2,assignment,1,0,8.4,10
+S047,DBMS,3,quiz,1,0,13.9,20
+S047,DBMS,3,lab,1,0,10.0,10
+S047,DBMS,4,assignment,1,0,6.6,10
+S047,DBMS,6,assignment,1,1,6.9,10
+S047,DBMS,6,quiz,1,0,14.4,20
+S047,DBMS,6,lab,1,0,10.0,10
+S047,DBMS,8,assignment,0,0,0.0,10
+S047,DBMS,8,internal,1,0,23.0,30
+S047,DBMS,9,quiz,1,0,14.2,20
+S047,DBMS,9,lab,1,0,10.0,10
+S047,DBMS,10,assignment,0,0,0.0,10
+S047,OS,2,assignment,1,1,8.2,10
+S047,OS,3,quiz,1,0,13.7,20
+S047,OS,3,lab,1,0,10.0,10
+S047,OS,4,assignment,1,1,9.4,10
+S047,OS,6,assignment,1,1,8.9,10
+S047,OS,6,quiz,1,0,14.7,20
+S047,OS,6,lab,1,0,10.0,10
+S047,OS,8,assignment,0,0,0.0,10
+S047,OS,8,internal,1,0,22.3,30
+S047,OS,9,quiz,1,0,14.3,20
+S047,OS,9,lab,1,0,10.0,10
+S047,OS,10,assignment,0,0,0.0,10
+S047,CN,2,assignment,1,1,8.2,10
+S047,CN,3,quiz,1,0,14.6,20
+S047,CN,3,lab,1,0,10.0,10
+S047,CN,4,assignment,1,1,7.9,10
+S047,CN,6,assignment,1,0,6.7,10
+S047,CN,6,quiz,1,0,13.9,20
+S047,CN,6,lab,1,0,10.0,10
+S047,CN,8,assignment,0,0,0.0,10
+S047,CN,8,internal,1,0,21.3,30
+S047,CN,9,quiz,1,0,16.7,20
+S047,CN,9,lab,1,0,10.0,10
+S047,CN,10,assignment,0,0,0.0,10
+S048,Signals,2,assignment,1,1,6.2,10
+S048,Signals,3,quiz,1,0,16.9,20
+S048,Signals,3,lab,1,0,10.0,10
+S048,Signals,4,assignment,1,0,7.8,10
+S048,Signals,6,assignment,1,1,6.2,10
+S048,Signals,6,quiz,1,0,15.5,20
+S048,Signals,6,lab,0,0,0.0,10
+S048,Signals,8,assignment,0,0,0.0,10
+S048,Signals,8,internal,1,0,22.3,30
+S048,Signals,9,quiz,1,0,16.1,20
+S048,Signals,9,lab,1,0,10.0,10
+S048,Signals,10,assignment,0,0,0.0,10
+S048,VLSI,2,assignment,1,0,7.0,10
+S048,VLSI,3,quiz,1,0,15.0,20
+S048,VLSI,3,lab,1,0,10.0,10
+S048,VLSI,4,assignment,1,0,9.0,10
+S048,VLSI,6,assignment,1,0,8.1,10
+S048,VLSI,6,quiz,1,0,14.5,20
+S048,VLSI,6,lab,1,0,10.0,10
+S048,VLSI,8,assignment,0,0,0.0,10
+S048,VLSI,8,internal,1,0,23.7,30
+S048,VLSI,9,quiz,1,0,15.2,20
+S048,VLSI,9,lab,1,0,10.0,10
+S048,VLSI,10,assignment,0,0,0.0,10
+S048,Microprocessors,2,assignment,1,1,9.5,10
+S048,Microprocessors,3,quiz,1,0,15.1,20
+S048,Microprocessors,3,lab,1,0,10.0,10
+S048,Microprocessors,4,assignment,1,1,7.8,10
+S048,Microprocessors,6,assignment,1,1,9.9,10
+S048,Microprocessors,6,quiz,1,0,16.0,20
+S048,Microprocessors,6,lab,1,0,10.0,10
+S048,Microprocessors,8,assignment,1,1,9.1,10
+S048,Microprocessors,8,internal,1,0,24.6,30
+S048,Microprocessors,9,quiz,1,0,15.4,20
+S048,Microprocessors,9,lab,1,0,10.0,10
+S048,Microprocessors,10,assignment,0,0,0.0,10
+S048,CN,2,assignment,1,1,8.2,10
+S048,CN,3,quiz,1,0,14.5,20
+S048,CN,3,lab,1,0,10.0,10
+S048,CN,4,assignment,1,0,8.6,10
+S048,CN,6,assignment,1,0,9.3,10
+S048,CN,6,quiz,1,0,15.5,20
+S048,CN,6,lab,1,0,10.0,10
+S048,CN,8,assignment,0,0,0.0,10
+S048,CN,8,internal,1,0,25.2,30
+S048,CN,9,quiz,1,0,14.9,20
+S048,CN,9,lab,1,0,10.0,10
+S048,CN,10,assignment,0,0,0.0,10
+S049,Signals,2,assignment,1,0,7.1,10
+S049,Signals,3,quiz,1,0,15.7,20
+S049,Signals,3,lab,1,0,10.0,10
+S049,Signals,4,assignment,1,0,8.5,10
+S049,Signals,6,assignment,1,0,9.2,10
+S049,Signals,6,quiz,1,0,16.7,20
+S049,Signals,6,lab,1,0,10.0,10
+S049,Signals,8,assignment,1,0,7.6,10
+S049,Signals,8,internal,1,0,23.1,30
+S049,Signals,9,quiz,1,0,16.2,20
+S049,Signals,9,lab,1,0,10.0,10
+S049,Signals,10,assignment,1,0,6.6,10
+S049,VLSI,2,assignment,1,0,8.8,10
+S049,VLSI,3,quiz,1,0,14.7,20
+S049,VLSI,3,lab,1,0,10.0,10
+S049,VLSI,4,assignment,1,0,9.4,10
+S049,VLSI,6,assignment,1,0,9.6,10
+S049,VLSI,6,quiz,1,0,16.4,20
+S049,VLSI,6,lab,1,0,10.0,10
+S049,VLSI,8,assignment,1,1,7.1,10
+S049,VLSI,8,internal,1,0,22.2,30
+S049,VLSI,9,quiz,1,0,14.8,20
+S049,VLSI,9,lab,1,0,10.0,10
+S049,VLSI,10,assignment,1,0,9.6,10
+S049,Microprocessors,2,assignment,1,0,8.6,10
+S049,Microprocessors,3,quiz,1,0,15.1,20
+S049,Microprocessors,3,lab,0,0,0.0,10
+S049,Microprocessors,4,assignment,1,0,8.5,10
+S049,Microprocessors,6,assignment,0,0,0.0,10
+S049,Microprocessors,6,quiz,1,0,14.2,20
+S049,Microprocessors,6,lab,1,0,10.0,10
+S049,Microprocessors,8,assignment,1,0,6.3,10
+S049,Microprocessors,8,internal,1,0,23.3,30
+S049,Microprocessors,9,quiz,1,0,15.6,20
+S049,Microprocessors,9,lab,1,0,10.0,10
+S049,Microprocessors,10,assignment,1,0,8.0,10
+S049,CN,2,assignment,1,0,9.9,10
+S049,CN,3,quiz,1,0,15.6,20
+S049,CN,3,lab,1,0,10.0,10
+S049,CN,4,assignment,0,0,0.0,10
+S049,CN,6,assignment,1,0,8.7,10
+S049,CN,6,quiz,1,0,15.3,20
+S049,CN,6,lab,1,0,10.0,10
+S049,CN,8,assignment,1,0,8.5,10
+S049,CN,8,internal,1,0,21.2,30
+S049,CN,9,quiz,1,0,15.1,20
+S049,CN,9,lab,1,0,10.0,10
+S049,CN,10,assignment,1,0,6.1,10
+S050,DSA,2,assignment,1,0,9.6,10
+S050,DSA,3,quiz,1,0,16.8,20
+S050,DSA,3,lab,1,0,10.0,10
+S050,DSA,4,assignment,1,0,6.7,10
+S050,DSA,6,assignment,1,0,9.4,10
+S050,DSA,6,quiz,1,0,16.3,20
+S050,DSA,6,lab,1,0,10.0,10
+S050,DSA,8,assignment,0,0,0.0,10
+S050,DSA,8,internal,1,0,25.2,30
+S050,DSA,9,quiz,1,0,17.9,20
+S050,DSA,9,lab,1,0,10.0,10
+S050,DSA,10,assignment,1,0,8.8,10
+S050,DBMS,2,assignment,1,0,7.3,10
+S050,DBMS,3,quiz,1,0,17.9,20
+S050,DBMS,3,lab,1,0,10.0,10
+S050,DBMS,4,assignment,1,0,7.8,10
+S050,DBMS,6,assignment,1,0,7.4,10
+S050,DBMS,6,quiz,1,0,16.5,20
+S050,DBMS,6,lab,1,0,10.0,10
+S050,DBMS,8,assignment,1,0,8.0,10
+S050,DBMS,8,internal,1,0,24.2,30
+S050,DBMS,9,quiz,1,0,17.6,20
+S050,DBMS,9,lab,1,0,10.0,10
+S050,DBMS,10,assignment,1,0,6.7,10
+S050,OS,2,assignment,1,0,8.8,10
+S050,OS,3,quiz,1,0,16.0,20
+S050,OS,3,lab,1,0,10.0,10
+S050,OS,4,assignment,1,0,7.4,10
+S050,OS,6,assignment,1,0,7.8,10
+S050,OS,6,quiz,1,0,16.2,20
+S050,OS,6,lab,1,0,10.0,10
+S050,OS,8,assignment,0,0,0.0,10
+S050,OS,8,internal,1,0,26.1,30
+S050,OS,9,quiz,1,0,17.9,20
+S050,OS,9,lab,1,0,10.0,10
+S050,OS,10,assignment,0,0,0.0,10
+S050,CN,2,assignment,1,0,8.5,10
+S050,CN,3,quiz,1,0,17.6,20
+S050,CN,3,lab,1,0,10.0,10
+S050,CN,4,assignment,1,0,7.9,10
+S050,CN,6,assignment,1,0,9.9,10
+S050,CN,6,quiz,1,0,16.2,20
+S050,CN,6,lab,1,0,10.0,10
+S050,CN,8,assignment,1,0,8.5,10
+S050,CN,8,internal,1,0,25.5,30
+S050,CN,9,quiz,1,0,15.8,20
+S050,CN,9,lab,1,0,10.0,10
+S050,CN,10,assignment,1,0,7.3,10
+S051,Signals,8,assignment,1,1,9.4,10
+S051,Signals,8,internal,1,0,20.6,30
+S051,Signals,9,quiz,1,0,12.6,20
+S051,Signals,9,lab,1,0,10.0,10
+S051,Signals,10,assignment,1,0,7.1,10
+S051,VLSI,8,assignment,1,0,8.6,10
+S051,VLSI,8,internal,1,0,19.9,30
+S051,VLSI,9,quiz,1,0,15.1,20
+S051,VLSI,9,lab,1,0,10.0,10
+S051,VLSI,10,assignment,1,0,7.2,10
+S051,Microprocessors,8,assignment,1,0,6.9,10
+S051,Microprocessors,8,internal,1,0,20.4,30
+S051,Microprocessors,9,quiz,1,0,13.3,20
+S051,Microprocessors,9,lab,1,0,10.0,10
+S051,Microprocessors,10,assignment,1,0,9.5,10
+S051,CN,8,assignment,1,0,9.1,10
+S051,CN,8,internal,1,0,20.6,30
+S051,CN,9,quiz,1,0,14.2,20
+S051,CN,9,lab,1,0,10.0,10
+S051,CN,10,assignment,1,0,7.0,10
+S052,Thermodynamics,2,assignment,1,0,6.4,10
+S052,Thermodynamics,3,quiz,1,0,13.9,20
+S052,Thermodynamics,3,lab,1,0,10.0,10
+S052,Thermodynamics,4,assignment,1,0,9.5,10
+S052,Thermodynamics,6,assignment,1,0,8.2,10
+S052,Thermodynamics,6,quiz,1,0,13.3,20
+S052,Thermodynamics,6,lab,1,0,10.0,10
+S052,Thermodynamics,8,assignment,1,0,7.5,10
+S052,Thermodynamics,8,internal,1,0,22.6,30
+S052,Thermodynamics,9,quiz,1,0,15.5,20
+S052,Thermodynamics,9,lab,1,0,10.0,10
+S052,Thermodynamics,10,assignment,1,0,9.0,10
+S052,Fluid Mechanics,2,assignment,1,0,9.7,10
+S052,Fluid Mechanics,3,quiz,1,0,16.3,20
+S052,Fluid Mechanics,3,lab,1,0,10.0,10
+S052,Fluid Mechanics,4,assignment,1,0,7.2,10
+S052,Fluid Mechanics,6,assignment,1,0,9.6,10
+S052,Fluid Mechanics,6,quiz,1,0,15.2,20
+S052,Fluid Mechanics,6,lab,1,0,10.0,10
+S052,Fluid Mechanics,8,assignment,0,0,0.0,10
+S052,Fluid Mechanics,8,internal,1,0,24.5,30
+S052,Fluid Mechanics,9,quiz,1,0,16.2,20
+S052,Fluid Mechanics,9,lab,1,0,10.0,10
+S052,Fluid Mechanics,10,assignment,1,0,6.1,10
+S052,Machine Design,2,assignment,0,0,0.0,10
+S052,Machine Design,3,quiz,1,0,16.5,20
+S052,Machine Design,3,lab,1,0,10.0,10
+S052,Machine Design,4,assignment,1,0,7.1,10
+S052,Machine Design,6,assignment,1,0,9.5,10
+S052,Machine Design,6,quiz,1,0,15.1,20
+S052,Machine Design,6,lab,1,0,10.0,10
+S052,Machine Design,8,assignment,1,0,6.5,10
+S052,Machine Design,8,internal,1,0,23.9,30
+S052,Machine Design,9,quiz,1,0,17.4,20
+S052,Machine Design,9,lab,1,0,10.0,10
+S052,Machine Design,10,assignment,1,0,6.4,10
+S052,Manufacturing,2,assignment,1,1,7.0,10
+S052,Manufacturing,3,quiz,1,0,15.6,20
+S052,Manufacturing,3,lab,1,0,10.0,10
+S052,Manufacturing,4,assignment,1,0,7.2,10
+S052,Manufacturing,6,assignment,1,0,8.4,10
+S052,Manufacturing,6,quiz,1,0,15.3,20
+S052,Manufacturing,6,lab,1,0,10.0,10
+S052,Manufacturing,8,assignment,1,1,7.2,10
+S052,Manufacturing,8,internal,1,0,25.0,30
+S052,Manufacturing,9,quiz,1,0,14.7,20
+S052,Manufacturing,9,lab,1,0,10.0,10
+S052,Manufacturing,10,assignment,1,1,6.2,10
+S053,Thermodynamics,2,assignment,1,0,8.4,10
+S053,Thermodynamics,3,quiz,1,0,16.2,20
+S053,Thermodynamics,3,lab,1,0,10.0,10
+S053,Thermodynamics,4,assignment,1,0,9.2,10
+S053,Thermodynamics,6,assignment,1,0,6.1,10
+S053,Thermodynamics,6,quiz,1,0,16.1,20
+S053,Thermodynamics,6,lab,1,0,10.0,10
+S053,Thermodynamics,8,assignment,1,0,8.3,10
+S053,Thermodynamics,8,internal,1,0,23.3,30
+S053,Thermodynamics,9,quiz,1,0,16.3,20
+S053,Thermodynamics,9,lab,1,0,10.0,10
+S053,Thermodynamics,10,assignment,1,0,9.3,10
+S053,Fluid Mechanics,2,assignment,1,0,8.4,10
+S053,Fluid Mechanics,3,quiz,1,0,16.5,20
+S053,Fluid Mechanics,3,lab,1,0,10.0,10
+S053,Fluid Mechanics,4,assignment,1,0,9.3,10
+S053,Fluid Mechanics,6,assignment,1,0,9.5,10
+S053,Fluid Mechanics,6,quiz,1,0,16.9,20
+S053,Fluid Mechanics,6,lab,1,0,10.0,10
+S053,Fluid Mechanics,8,assignment,1,0,8.3,10
+S053,Fluid Mechanics,8,internal,1,0,20.4,30
+S053,Fluid Mechanics,9,quiz,1,0,17.0,20
+S053,Fluid Mechanics,9,lab,1,0,10.0,10
+S053,Fluid Mechanics,10,assignment,1,0,7.3,10
+S053,Machine Design,2,assignment,1,0,7.7,10
+S053,Machine Design,3,quiz,1,0,16.8,20
+S053,Machine Design,3,lab,1,0,10.0,10
+S053,Machine Design,4,assignment,1,0,9.6,10
+S053,Machine Design,6,assignment,1,0,7.8,10
+S053,Machine Design,6,quiz,1,0,17.6,20
+S053,Machine Design,6,lab,1,0,10.0,10
+S053,Machine Design,8,assignment,1,0,8.4,10
+S053,Machine Design,8,internal,1,0,26.2,30
+S053,Machine Design,9,quiz,1,0,18.0,20
+S053,Machine Design,9,lab,1,0,10.0,10
+S053,Machine Design,10,assignment,1,0,8.8,10
+S053,Manufacturing,2,assignment,1,0,6.9,10
+S053,Manufacturing,3,quiz,1,0,15.3,20
+S053,Manufacturing,3,lab,1,0,10.0,10
+S053,Manufacturing,4,assignment,1,0,7.5,10
+S053,Manufacturing,6,assignment,1,0,8.0,10
+S053,Manufacturing,6,quiz,1,0,16.3,20
+S053,Manufacturing,6,lab,1,0,10.0,10
+S053,Manufacturing,8,assignment,1,0,8.6,10
+S053,Manufacturing,8,internal,1,0,24.6,30
+S053,Manufacturing,9,quiz,1,0,16.8,20
+S053,Manufacturing,9,lab,1,0,10.0,10
+S053,Manufacturing,10,assignment,1,0,9.0,10
+S054,DSA,2,assignment,1,0,7.0,10
+S054,DSA,3,quiz,1,0,12.0,20
+S054,DSA,3,lab,1,0,10.0,10
+S054,DSA,4,assignment,1,0,6.2,10
+S054,DSA,6,assignment,1,0,6.6,10
+S054,DSA,6,quiz,1,0,10.2,20
+S054,DSA,6,lab,1,0,10.0,10
+S054,DSA,8,assignment,1,0,7.1,10
+S054,DSA,8,internal,1,0,16.6,30
+S054,DSA,9,quiz,1,0,12.4,20
+S054,DSA,9,lab,1,0,10.0,10
+S054,DSA,10,assignment,1,0,8.4,10
+S054,DBMS,2,assignment,1,0,7.1,10
+S054,DBMS,3,quiz,1,0,12.5,20
+S054,DBMS,3,lab,1,0,10.0,10
+S054,DBMS,4,assignment,1,0,6.0,10
+S054,DBMS,6,assignment,1,0,6.0,10
+S054,DBMS,6,quiz,1,0,11.0,20
+S054,DBMS,6,lab,1,0,10.0,10
+S054,DBMS,8,assignment,1,0,6.9,10
+S054,DBMS,8,internal,1,0,20.3,30
+S054,DBMS,9,quiz,1,0,11.9,20
+S054,DBMS,9,lab,1,0,10.0,10
+S054,DBMS,10,assignment,1,0,8.3,10
+S054,OS,2,assignment,1,0,8.1,10
+S054,OS,3,quiz,1,0,12.8,20
+S054,OS,3,lab,1,0,10.0,10
+S054,OS,4,assignment,1,0,7.6,10
+S054,OS,6,assignment,1,0,6.3,10
+S054,OS,6,quiz,1,0,12.3,20
+S054,OS,6,lab,1,0,10.0,10
+S054,OS,8,assignment,1,0,8.5,10
+S054,OS,8,internal,1,0,18.2,30
+S054,OS,9,quiz,1,0,11.7,20
+S054,OS,9,lab,1,0,10.0,10
+S054,OS,10,assignment,1,0,8.0,10
+S054,CN,2,assignment,1,0,9.5,10
+S054,CN,3,quiz,1,0,14.4,20
+S054,CN,3,lab,1,0,10.0,10
+S054,CN,4,assignment,1,0,10.0,10
+S054,CN,6,assignment,1,0,6.5,10
+S054,CN,6,quiz,1,0,12.4,20
+S054,CN,6,lab,1,0,10.0,10
+S054,CN,8,assignment,1,0,7.1,10
+S054,CN,8,internal,1,0,16.6,30
+S054,CN,9,quiz,1,0,10.6,20
+S054,CN,9,lab,1,0,10.0,10
+S054,CN,10,assignment,1,0,7.6,10
+S055,Thermodynamics,2,assignment,1,0,7.2,10
+S055,Thermodynamics,3,quiz,1,0,15.4,20
+S055,Thermodynamics,3,lab,1,0,10.0,10
+S055,Thermodynamics,4,assignment,1,0,7.0,10
+S055,Thermodynamics,6,assignment,1,0,6.2,10
+S055,Thermodynamics,6,quiz,1,0,16.0,20
+S055,Thermodynamics,6,lab,1,0,10.0,10
+S055,Thermodynamics,8,assignment,1,0,8.4,10
+S055,Thermodynamics,8,internal,1,0,22.8,30
+S055,Thermodynamics,9,quiz,1,0,16.2,20
+S055,Thermodynamics,9,lab,1,0,10.0,10
+S055,Thermodynamics,10,assignment,1,1,7.5,10
+S055,Fluid Mechanics,2,assignment,1,0,7.8,10
+S055,Fluid Mechanics,3,quiz,1,0,15.0,20
+S055,Fluid Mechanics,3,lab,1,0,10.0,10
+S055,Fluid Mechanics,4,assignment,0,0,0.0,10
+S055,Fluid Mechanics,6,assignment,1,0,7.7,10
+S055,Fluid Mechanics,6,quiz,1,0,15.6,20
+S055,Fluid Mechanics,6,lab,1,0,10.0,10
+S055,Fluid Mechanics,8,assignment,1,0,9.0,10
+S055,Fluid Mechanics,8,internal,1,0,24.6,30
+S055,Fluid Mechanics,9,quiz,1,0,15.7,20
+S055,Fluid Mechanics,9,lab,1,0,10.0,10
+S055,Fluid Mechanics,10,assignment,1,0,8.7,10
+S055,Machine Design,2,assignment,1,0,8.7,10
+S055,Machine Design,3,quiz,1,0,17.1,20
+S055,Machine Design,3,lab,1,0,10.0,10
+S055,Machine Design,4,assignment,1,0,6.0,10
+S055,Machine Design,6,assignment,1,0,8.5,10
+S055,Machine Design,6,quiz,1,0,14.2,20
+S055,Machine Design,6,lab,1,0,10.0,10
+S055,Machine Design,8,assignment,1,0,9.7,10
+S055,Machine Design,8,internal,1,0,25.3,30
+S055,Machine Design,9,quiz,1,0,16.2,20
+S055,Machine Design,9,lab,1,0,10.0,10
+S055,Machine Design,10,assignment,1,0,8.9,10
+S055,Manufacturing,2,assignment,1,0,6.5,10
+S055,Manufacturing,3,quiz,1,0,14.7,20
+S055,Manufacturing,3,lab,1,0,10.0,10
+S055,Manufacturing,4,assignment,1,0,6.0,10
+S055,Manufacturing,6,assignment,1,0,7.7,10
+S055,Manufacturing,6,quiz,1,0,16.0,20
+S055,Manufacturing,6,lab,1,0,10.0,10
+S055,Manufacturing,8,assignment,1,0,7.2,10
+S055,Manufacturing,8,internal,1,0,27.9,30
+S055,Manufacturing,9,quiz,1,0,15.4,20
+S055,Manufacturing,9,lab,1,0,10.0,10
+S055,Manufacturing,10,assignment,1,0,6.2,10
+S056,Signals,2,assignment,1,0,8.9,10
+S056,Signals,3,quiz,1,0,15.2,20
+S056,Signals,3,lab,1,0,10.0,10
+S056,Signals,4,assignment,1,0,8.8,10
+S056,Signals,6,assignment,1,1,7.7,10
+S056,Signals,6,quiz,1,0,14.6,20
+S056,Signals,6,lab,1,0,10.0,10
+S056,Signals,8,assignment,1,0,8.7,10
+S056,Signals,8,internal,1,0,19.9,30
+S056,Signals,9,quiz,1,0,13.1,20
+S056,Signals,9,lab,1,0,10.0,10
+S056,Signals,10,assignment,0,0,0.0,10
+S056,VLSI,2,assignment,1,0,9.2,10
+S056,VLSI,3,quiz,1,0,15.6,20
+S056,VLSI,3,lab,1,0,10.0,10
+S056,VLSI,4,assignment,1,0,9.3,10
+S056,VLSI,6,assignment,1,0,9.4,10
+S056,VLSI,6,quiz,1,0,13.9,20
+S056,VLSI,6,lab,1,0,10.0,10
+S056,VLSI,8,assignment,1,0,9.7,10
+S056,VLSI,8,internal,1,0,18.6,30
+S056,VLSI,9,quiz,1,0,13.5,20
+S056,VLSI,9,lab,1,0,10.0,10
+S056,VLSI,10,assignment,1,0,8.3,10
+S056,Microprocessors,2,assignment,1,0,7.5,10
+S056,Microprocessors,3,quiz,1,0,15.8,20
+S056,Microprocessors,3,lab,1,0,10.0,10
+S056,Microprocessors,4,assignment,1,0,8.8,10
+S056,Microprocessors,6,assignment,1,0,7.5,10
+S056,Microprocessors,6,quiz,1,0,15.0,20
+S056,Microprocessors,6,lab,1,0,10.0,10
+S056,Microprocessors,8,assignment,1,0,6.7,10
+S056,Microprocessors,8,internal,1,0,19.6,30
+S056,Microprocessors,9,quiz,1,0,14.0,20
+S056,Microprocessors,9,lab,1,0,10.0,10
+S056,Microprocessors,10,assignment,1,0,9.6,10
+S056,CN,2,assignment,1,1,7.4,10
+S056,CN,3,quiz,1,0,15.5,20
+S056,CN,3,lab,1,0,10.0,10
+S056,CN,4,assignment,1,0,7.4,10
+S056,CN,6,assignment,1,0,6.3,10
+S056,CN,6,quiz,1,0,15.6,20
+S056,CN,6,lab,1,0,10.0,10
+S056,CN,8,assignment,1,0,7.6,10
+S056,CN,8,internal,1,0,23.0,30
+S056,CN,9,quiz,1,0,13.0,20
+S056,CN,9,lab,1,0,10.0,10
+S056,CN,10,assignment,0,0,0.0,10
+S057,Thermodynamics,2,assignment,1,0,10.0,10
+S057,Thermodynamics,3,quiz,1,0,15.3,20
+S057,Thermodynamics,3,lab,1,0,10.0,10
+S057,Thermodynamics,4,assignment,1,0,6.6,10
+S057,Thermodynamics,6,assignment,1,0,7.9,10
+S057,Thermodynamics,6,quiz,1,0,12.9,20
+S057,Thermodynamics,6,lab,1,0,10.0,10
+S057,Thermodynamics,8,assignment,1,0,9.9,10
+S057,Thermodynamics,8,internal,1,0,19.4,30
+S057,Thermodynamics,9,quiz,1,0,13.3,20
+S057,Thermodynamics,9,lab,1,0,10.0,10
+S057,Thermodynamics,10,assignment,1,0,6.6,10
+S057,Fluid Mechanics,2,assignment,1,0,6.1,10
+S057,Fluid Mechanics,3,quiz,1,0,13.1,20
+S057,Fluid Mechanics,3,lab,1,0,10.0,10
+S057,Fluid Mechanics,4,assignment,1,0,7.2,10
+S057,Fluid Mechanics,6,assignment,1,0,9.6,10
+S057,Fluid Mechanics,6,quiz,1,0,15.0,20
+S057,Fluid Mechanics,6,lab,1,0,10.0,10
+S057,Fluid Mechanics,8,assignment,1,0,7.3,10
+S057,Fluid Mechanics,8,internal,1,0,20.5,30
+S057,Fluid Mechanics,9,quiz,1,0,14.3,20
+S057,Fluid Mechanics,9,lab,1,0,10.0,10
+S057,Fluid Mechanics,10,assignment,1,0,7.2,10
+S057,Machine Design,2,assignment,1,0,9.8,10
+S057,Machine Design,3,quiz,1,0,11.9,20
+S057,Machine Design,3,lab,1,0,10.0,10
+S057,Machine Design,4,assignment,1,0,7.4,10
+S057,Machine Design,6,assignment,1,0,8.2,10
+S057,Machine Design,6,quiz,1,0,11.9,20
+S057,Machine Design,6,lab,1,0,10.0,10
+S057,Machine Design,8,assignment,1,0,8.2,10
+S057,Machine Design,8,internal,1,0,21.0,30
+S057,Machine Design,9,quiz,1,0,13.9,20
+S057,Machine Design,9,lab,0,0,0.0,10
+S057,Machine Design,10,assignment,1,0,7.0,10
+S057,Manufacturing,2,assignment,1,0,6.8,10
+S057,Manufacturing,3,quiz,1,0,13.2,20
+S057,Manufacturing,3,lab,1,0,10.0,10
+S057,Manufacturing,4,assignment,1,0,7.1,10
+S057,Manufacturing,6,assignment,1,0,9.9,10
+S057,Manufacturing,6,quiz,1,0,12.9,20
+S057,Manufacturing,6,lab,1,0,10.0,10
+S057,Manufacturing,8,assignment,1,0,8.3,10
+S057,Manufacturing,8,internal,1,0,19.8,30
+S057,Manufacturing,9,quiz,1,0,12.3,20
+S057,Manufacturing,9,lab,1,0,10.0,10
+S057,Manufacturing,10,assignment,1,0,7.6,10
+S058,DSA,2,assignment,1,0,8.3,10
+S058,DSA,3,quiz,1,0,19.8,20
+S058,DSA,3,lab,1,0,10.0,10
+S058,DSA,4,assignment,1,0,7.6,10
+S058,DSA,6,assignment,1,0,6.2,10
+S058,DSA,6,quiz,1,0,20.0,20
+S058,DSA,6,lab,1,0,10.0,10
+S058,DSA,8,assignment,1,0,7.9,10
+S058,DSA,8,internal,1,0,14.2,30
+S058,DSA,9,quiz,1,0,12.3,20
+S058,DSA,9,lab,1,0,10.0,10
+S058,DSA,10,assignment,1,0,9.6,10
+S058,DBMS,2,assignment,1,0,8.9,10
+S058,DBMS,3,quiz,1,0,17.1,20
+S058,DBMS,3,lab,1,0,10.0,10
+S058,DBMS,4,assignment,1,0,6.5,10
+S058,DBMS,6,assignment,1,0,9.2,10
+S058,DBMS,6,quiz,1,0,16.1,20
+S058,DBMS,6,lab,1,0,10.0,10
+S058,DBMS,8,assignment,1,0,6.5,10
+S058,DBMS,8,internal,1,0,15.5,30
+S058,DBMS,9,quiz,1,0,8.2,20
+S058,DBMS,9,lab,1,0,10.0,10
+S058,DBMS,10,assignment,1,0,9.8,10
+S058,OS,2,assignment,1,0,6.6,10
+S058,OS,3,quiz,1,0,20.0,20
+S058,OS,3,lab,1,0,10.0,10
+S058,OS,4,assignment,0,0,0.0,10
+S058,OS,6,assignment,1,0,7.9,10
+S058,OS,6,quiz,1,0,20.0,20
+S058,OS,6,lab,1,0,10.0,10
+S058,OS,8,assignment,1,0,9.5,10
+S058,OS,8,internal,1,0,13.8,30
+S058,OS,9,quiz,1,0,15.4,20
+S058,OS,9,lab,1,0,10.0,10
+S058,OS,10,assignment,1,0,6.8,10
+S058,CN,2,assignment,1,0,9.0,10
+S058,CN,3,quiz,1,0,20.0,20
+S058,CN,3,lab,1,0,10.0,10
+S058,CN,4,assignment,1,0,8.0,10
+S058,CN,6,assignment,1,0,8.3,10
+S058,CN,6,quiz,1,0,18.6,20
+S058,CN,6,lab,1,0,10.0,10
+S058,CN,8,assignment,1,0,9.5,10
+S058,CN,8,internal,1,0,16.4,30
+S058,CN,9,quiz,1,0,12.8,20
+S058,CN,9,lab,1,0,10.0,10
+S058,CN,10,assignment,1,0,9.1,10
+S059,DSA,2,assignment,1,0,6.4,10
+S059,DSA,3,quiz,1,0,13.1,20
+S059,DSA,3,lab,1,0,10.0,10
+S059,DSA,4,assignment,1,0,9.4,10
+S059,DSA,6,assignment,1,1,9.6,10
+S059,DSA,6,quiz,1,0,14.4,20
+S059,DSA,6,lab,1,0,10.0,10
+S059,DSA,8,assignment,1,0,6.2,10
+S059,DSA,8,internal,1,0,19.7,30
+S059,DSA,9,quiz,1,0,14.3,20
+S059,DSA,9,lab,1,0,10.0,10
+S059,DSA,10,assignment,1,0,8.0,10
+S059,DBMS,2,assignment,1,0,8.5,10
+S059,DBMS,3,quiz,1,0,15.2,20
+S059,DBMS,3,lab,1,0,10.0,10
+S059,DBMS,4,assignment,1,0,8.9,10
+S059,DBMS,6,assignment,1,0,8.8,10
+S059,DBMS,6,quiz,1,0,13.0,20
+S059,DBMS,6,lab,1,0,10.0,10
+S059,DBMS,8,assignment,1,0,6.5,10
+S059,DBMS,8,internal,1,0,18.5,30
+S059,DBMS,9,quiz,1,0,11.9,20
+S059,DBMS,9,lab,1,0,10.0,10
+S059,DBMS,10,assignment,1,0,9.2,10
+S059,OS,2,assignment,1,0,7.1,10
+S059,OS,3,quiz,1,0,14.2,20
+S059,OS,3,lab,1,0,10.0,10
+S059,OS,4,assignment,1,0,7.2,10
+S059,OS,6,assignment,1,0,6.1,10
+S059,OS,6,quiz,1,0,13.8,20
+S059,OS,6,lab,1,0,10.0,10
+S059,OS,8,assignment,1,0,9.0,10
+S059,OS,8,internal,1,0,20.7,30
+S059,OS,9,quiz,1,0,14.0,20
+S059,OS,9,lab,1,0,10.0,10
+S059,OS,10,assignment,1,0,6.6,10
+S059,CN,2,assignment,1,0,9.0,10
+S059,CN,3,quiz,1,0,14.0,20
+S059,CN,3,lab,1,0,10.0,10
+S059,CN,4,assignment,1,0,9.1,10
+S059,CN,6,assignment,1,0,9.4,10
+S059,CN,6,quiz,1,0,14.5,20
+S059,CN,6,lab,1,0,10.0,10
+S059,CN,8,assignment,1,0,8.5,10
+S059,CN,8,internal,1,0,19.9,30
+S059,CN,9,quiz,1,0,12.4,20
+S059,CN,9,lab,1,0,10.0,10
+S059,CN,10,assignment,1,0,6.3,10
+S060,DSA,2,assignment,1,1,7.4,10
+S060,DSA,3,quiz,1,0,12.5,20
+S060,DSA,3,lab,1,0,10.0,10
+S060,DSA,4,assignment,1,1,9.8,10
+S060,DSA,6,assignment,1,1,6.3,10
+S060,DSA,6,quiz,1,0,12.3,20
+S060,DSA,6,lab,1,0,10.0,10
+S060,DSA,8,assignment,0,0,0.0,10
+S060,DSA,8,internal,1,0,18.7,30
+S060,DSA,9,quiz,1,0,13.0,20
+S060,DSA,9,lab,1,0,10.0,10
+S060,DSA,10,assignment,0,0,0.0,10
+S060,DBMS,2,assignment,1,1,7.2,10
+S060,DBMS,3,quiz,1,0,12.4,20
+S060,DBMS,3,lab,1,0,10.0,10
+S060,DBMS,4,assignment,1,1,9.2,10
+S060,DBMS,6,assignment,1,1,8.8,10
+S060,DBMS,6,quiz,1,0,11.6,20
+S060,DBMS,6,lab,1,0,10.0,10
+S060,DBMS,8,assignment,0,0,0.0,10
+S060,DBMS,8,internal,1,0,16.2,30
+S060,DBMS,9,quiz,1,0,11.7,20
+S060,DBMS,9,lab,1,0,10.0,10
+S060,DBMS,10,assignment,0,0,0.0,10
+S060,OS,2,assignment,1,0,6.9,10
+S060,OS,3,quiz,1,0,13.3,20
+S060,OS,3,lab,1,0,10.0,10
+S060,OS,4,assignment,1,1,9.7,10
+S060,OS,6,assignment,0,0,0.0,10
+S060,OS,6,quiz,1,0,11.8,20
+S060,OS,6,lab,0,0,0.0,10
+S060,OS,8,assignment,0,0,0.0,10
+S060,OS,8,internal,1,0,19.9,30
+S060,OS,9,quiz,1,0,12.2,20
+S060,OS,9,lab,1,0,10.0,10
+S060,OS,10,assignment,0,0,0.0,10
+S060,CN,2,assignment,1,1,7.3,10
+S060,CN,3,quiz,1,0,10.9,20
+S060,CN,3,lab,1,0,10.0,10
+S060,CN,4,assignment,1,1,8.6,10
+S060,CN,6,assignment,1,0,9.9,10
+S060,CN,6,quiz,1,0,12.3,20
+S060,CN,6,lab,1,0,10.0,10
+S060,CN,8,assignment,0,0,0.0,10
+S060,CN,8,internal,1,0,16.2,30
+S060,CN,9,quiz,1,0,13.6,20
+S060,CN,9,lab,1,0,10.0,10
+S060,CN,10,assignment,0,0,0.0,10
+S061,Signals,2,assignment,1,0,8.0,10
+S061,Signals,3,quiz,1,0,19.9,20
+S061,Signals,3,lab,1,0,10.0,10
+S061,Signals,4,assignment,1,0,8.5,10
+S061,Signals,6,assignment,1,0,6.3,10
+S061,Signals,6,quiz,1,0,16.4,20
+S061,Signals,6,lab,1,0,10.0,10
+S061,Signals,8,assignment,1,0,8.7,10
+S061,Signals,8,internal,1,0,27.7,30
+S061,Signals,9,quiz,1,0,16.7,20
+S061,Signals,9,lab,1,0,10.0,10
+S061,Signals,10,assignment,1,0,9.3,10
+S061,VLSI,2,assignment,1,0,9.2,10
+S061,VLSI,3,quiz,1,0,18.7,20
+S061,VLSI,3,lab,1,0,10.0,10
+S061,VLSI,4,assignment,1,0,6.6,10
+S061,VLSI,6,assignment,1,0,9.1,10
+S061,VLSI,6,quiz,1,0,20.0,20
+S061,VLSI,6,lab,1,0,10.0,10
+S061,VLSI,8,assignment,1,0,7.1,10
+S061,VLSI,8,internal,1,0,23.8,30
+S061,VLSI,9,quiz,1,0,17.7,20
+S061,VLSI,9,lab,1,0,10.0,10
+S061,VLSI,10,assignment,1,0,6.5,10
+S061,Microprocessors,2,assignment,1,0,8.5,10
+S061,Microprocessors,3,quiz,1,0,17.1,20
+S061,Microprocessors,3,lab,1,0,10.0,10
+S061,Microprocessors,4,assignment,1,0,7.1,10
+S061,Microprocessors,6,assignment,1,0,8.8,10
+S061,Microprocessors,6,quiz,1,0,17.7,20
+S061,Microprocessors,6,lab,1,0,10.0,10
+S061,Microprocessors,8,assignment,1,0,6.3,10
+S061,Microprocessors,8,internal,1,0,27.8,30
+S061,Microprocessors,9,quiz,1,0,16.8,20
+S061,Microprocessors,9,lab,1,0,10.0,10
+S061,Microprocessors,10,assignment,1,1,7.3,10
+S061,CN,2,assignment,1,0,6.4,10
+S061,CN,3,quiz,1,0,16.3,20
+S061,CN,3,lab,1,0,10.0,10
+S061,CN,4,assignment,1,0,9.4,10
+S061,CN,6,assignment,0,0,0.0,10
+S061,CN,6,quiz,1,0,16.9,20
+S061,CN,6,lab,1,0,10.0,10
+S061,CN,8,assignment,0,0,0.0,10
+S061,CN,8,internal,1,0,28.1,30
+S061,CN,9,quiz,1,0,17.0,20
+S061,CN,9,lab,1,0,10.0,10
+S061,CN,10,assignment,0,0,0.0,10
+S062,Signals,2,assignment,1,0,7.5,10
+S062,Signals,3,quiz,1,0,17.8,20
+S062,Signals,3,lab,1,0,10.0,10
+S062,Signals,4,assignment,1,0,7.6,10
+S062,Signals,6,assignment,0,0,0.0,10
+S062,Signals,6,quiz,1,0,19.8,20
+S062,Signals,6,lab,0,0,0.0,10
+S062,Signals,8,assignment,1,0,8.5,10
+S062,Signals,8,internal,1,0,27.5,30
+S062,Signals,9,quiz,1,0,17.0,20
+S062,Signals,9,lab,1,0,10.0,10
+S062,Signals,10,assignment,1,0,8.7,10
+S062,VLSI,2,assignment,1,0,9.9,10
+S062,VLSI,3,quiz,1,0,16.8,20
+S062,VLSI,3,lab,1,0,10.0,10
+S062,VLSI,4,assignment,1,1,6.4,10
+S062,VLSI,6,assignment,1,0,9.1,10
+S062,VLSI,6,quiz,1,0,18.9,20
+S062,VLSI,6,lab,1,0,10.0,10
+S062,VLSI,8,assignment,1,0,8.6,10
+S062,VLSI,8,internal,1,0,26.5,30
+S062,VLSI,9,quiz,1,0,17.4,20
+S062,VLSI,9,lab,1,0,10.0,10
+S062,VLSI,10,assignment,1,0,9.8,10
+S062,Microprocessors,2,assignment,1,0,8.0,10
+S062,Microprocessors,3,quiz,1,0,16.4,20
+S062,Microprocessors,3,lab,1,0,10.0,10
+S062,Microprocessors,4,assignment,0,0,0.0,10
+S062,Microprocessors,6,assignment,0,0,0.0,10
+S062,Microprocessors,6,quiz,1,0,15.5,20
+S062,Microprocessors,6,lab,1,0,10.0,10
+S062,Microprocessors,8,assignment,1,0,6.8,10
+S062,Microprocessors,8,internal,1,0,24.6,30
+S062,Microprocessors,9,quiz,1,0,16.4,20
+S062,Microprocessors,9,lab,1,0,10.0,10
+S062,Microprocessors,10,assignment,1,1,6.2,10
+S062,CN,2,assignment,1,0,9.1,10
+S062,CN,3,quiz,1,0,19.1,20
+S062,CN,3,lab,1,0,10.0,10
+S062,CN,4,assignment,1,1,9.4,10
+S062,CN,6,assignment,1,0,6.8,10
+S062,CN,6,quiz,1,0,17.5,20
+S062,CN,6,lab,1,0,10.0,10
+S062,CN,8,assignment,1,0,8.6,10
+S062,CN,8,internal,1,0,28.3,30
+S062,CN,9,quiz,1,0,17.7,20
+S062,CN,9,lab,1,0,10.0,10
+S062,CN,10,assignment,1,0,6.9,10
+S063,Thermodynamics,2,assignment,1,0,6.5,10
+S063,Thermodynamics,3,quiz,1,0,15.2,20
+S063,Thermodynamics,3,lab,1,0,10.0,10
+S063,Thermodynamics,4,assignment,1,1,7.3,10
+S063,Thermodynamics,6,assignment,1,0,8.6,10
+S063,Thermodynamics,6,quiz,1,0,14.7,20
+S063,Thermodynamics,6,lab,1,0,10.0,10
+S063,Thermodynamics,8,assignment,1,0,7.6,10
+S063,Thermodynamics,8,internal,1,0,19.5,30
+S063,Thermodynamics,9,quiz,1,0,14.5,20
+S063,Thermodynamics,9,lab,1,0,10.0,10
+S063,Thermodynamics,10,assignment,1,0,9.6,10
+S063,Fluid Mechanics,2,assignment,1,0,7.1,10
+S063,Fluid Mechanics,3,quiz,1,0,13.3,20
+S063,Fluid Mechanics,3,lab,1,0,10.0,10
+S063,Fluid Mechanics,4,assignment,1,0,6.4,10
+S063,Fluid Mechanics,6,assignment,1,0,8.1,10
+S063,Fluid Mechanics,6,quiz,1,0,13.7,20
+S063,Fluid Mechanics,6,lab,1,0,10.0,10
+S063,Fluid Mechanics,8,assignment,1,0,7.1,10
+S063,Fluid Mechanics,8,internal,1,0,18.5,30
+S063,Fluid Mechanics,9,quiz,1,0,12.8,20
+S063,Fluid Mechanics,9,lab,1,0,10.0,10
+S063,Fluid Mechanics,10,assignment,1,0,6.1,10
+S063,Machine Design,2,assignment,1,0,6.5,10
+S063,Machine Design,3,quiz,1,0,13.7,20
+S063,Machine Design,3,lab,0,0,0.0,10
+S063,Machine Design,4,assignment,1,0,7.6,10
+S063,Machine Design,6,assignment,1,0,8.1,10
+S063,Machine Design,6,quiz,1,0,11.3,20
+S063,Machine Design,6,lab,1,0,10.0,10
+S063,Machine Design,8,assignment,1,0,8.4,10
+S063,Machine Design,8,internal,1,0,20.8,30
+S063,Machine Design,9,quiz,1,0,13.6,20
+S063,Machine Design,9,lab,1,0,10.0,10
+S063,Machine Design,10,assignment,1,0,9.9,10
+S063,Manufacturing,2,assignment,1,1,8.1,10
+S063,Manufacturing,3,quiz,1,0,12.7,20
+S063,Manufacturing,3,lab,1,0,10.0,10
+S063,Manufacturing,4,assignment,1,1,9.1,10
+S063,Manufacturing,6,assignment,1,0,9.1,10
+S063,Manufacturing,6,quiz,1,0,15.0,20
+S063,Manufacturing,6,lab,1,0,10.0,10
+S063,Manufacturing,8,assignment,1,0,8.1,10
+S063,Manufacturing,8,internal,1,0,20.5,30
+S063,Manufacturing,9,quiz,1,0,14.1,20
+S063,Manufacturing,9,lab,1,0,10.0,10
+S063,Manufacturing,10,assignment,1,1,7.1,10
+S064,Thermodynamics,2,assignment,1,0,8.1,10
+S064,Thermodynamics,3,quiz,1,0,20.0,20
+S064,Thermodynamics,3,lab,1,0,10.0,10
+S064,Thermodynamics,4,assignment,1,0,6.0,10
+S064,Thermodynamics,6,assignment,1,1,7.2,10
+S064,Thermodynamics,6,quiz,1,0,20.0,20
+S064,Thermodynamics,6,lab,1,0,10.0,10
+S064,Thermodynamics,8,assignment,1,0,8.6,10
+S064,Thermodynamics,8,internal,1,0,18.9,30
+S064,Thermodynamics,9,quiz,1,0,15.3,20
+S064,Thermodynamics,9,lab,1,0,10.0,10
+S064,Thermodynamics,10,assignment,1,0,7.6,10
+S064,Fluid Mechanics,2,assignment,1,0,7.2,10
+S064,Fluid Mechanics,3,quiz,1,0,16.8,20
+S064,Fluid Mechanics,3,lab,1,0,10.0,10
+S064,Fluid Mechanics,4,assignment,1,0,9.0,10
+S064,Fluid Mechanics,6,assignment,1,0,7.9,10
+S064,Fluid Mechanics,6,quiz,1,0,15.3,20
+S064,Fluid Mechanics,6,lab,1,0,10.0,10
+S064,Fluid Mechanics,8,assignment,1,0,6.2,10
+S064,Fluid Mechanics,8,internal,1,0,18.7,30
+S064,Fluid Mechanics,9,quiz,1,0,10.8,20
+S064,Fluid Mechanics,9,lab,1,0,10.0,10
+S064,Fluid Mechanics,10,assignment,0,0,0.0,10
+S064,Machine Design,2,assignment,0,0,0.0,10
+S064,Machine Design,3,quiz,1,0,20.0,20
+S064,Machine Design,3,lab,1,0,10.0,10
+S064,Machine Design,4,assignment,1,0,6.8,10
+S064,Machine Design,6,assignment,0,0,0.0,10
+S064,Machine Design,6,quiz,1,0,20.0,20
+S064,Machine Design,6,lab,1,0,10.0,10
+S064,Machine Design,8,assignment,1,0,6.6,10
+S064,Machine Design,8,internal,1,0,19.8,30
+S064,Machine Design,9,quiz,1,0,14.8,20
+S064,Machine Design,9,lab,1,0,10.0,10
+S064,Machine Design,10,assignment,1,0,6.6,10
+S064,Manufacturing,2,assignment,1,0,9.2,10
+S064,Manufacturing,3,quiz,1,0,20.0,20
+S064,Manufacturing,3,lab,1,0,10.0,10
+S064,Manufacturing,4,assignment,1,0,8.7,10
+S064,Manufacturing,6,assignment,1,0,7.0,10
+S064,Manufacturing,6,quiz,1,0,20.0,20
+S064,Manufacturing,6,lab,1,0,10.0,10
+S064,Manufacturing,8,assignment,1,0,7.4,10
+S064,Manufacturing,8,internal,1,0,17.6,30
+S064,Manufacturing,9,quiz,1,0,15.0,20
+S064,Manufacturing,9,lab,1,0,10.0,10
+S064,Manufacturing,10,assignment,1,0,9.6,10
+S065,Thermodynamics,2,assignment,1,1,6.0,10
+S065,Thermodynamics,3,quiz,1,0,12.1,20
+S065,Thermodynamics,3,lab,0,0,0.0,10
+S065,Thermodynamics,4,assignment,1,1,6.5,10
+S065,Thermodynamics,6,assignment,1,0,9.8,10
+S065,Thermodynamics,6,quiz,1,0,15.0,20
+S065,Thermodynamics,6,lab,1,0,10.0,10
+S065,Thermodynamics,8,assignment,1,1,8.0,10
+S065,Thermodynamics,8,internal,1,0,11.1,30
+S065,Thermodynamics,9,quiz,1,0,4.7,20
+S065,Thermodynamics,9,lab,1,0,10.0,10
+S065,Thermodynamics,10,assignment,0,0,0.0,10
+S065,Fluid Mechanics,2,assignment,1,1,8.2,10
+S065,Fluid Mechanics,3,quiz,1,0,12.4,20
+S065,Fluid Mechanics,3,lab,0,0,0.0,10
+S065,Fluid Mechanics,4,assignment,1,1,6.7,10
+S065,Fluid Mechanics,6,assignment,1,1,7.8,10
+S065,Fluid Mechanics,6,quiz,1,0,12.9,20
+S065,Fluid Mechanics,6,lab,0,0,0.0,10
+S065,Fluid Mechanics,8,assignment,0,0,0.0,10
+S065,Fluid Mechanics,8,internal,1,0,12.6,30
+S065,Fluid Mechanics,9,quiz,1,0,4.4,20
+S065,Fluid Mechanics,9,lab,1,0,10.0,10
+S065,Fluid Mechanics,10,assignment,0,0,0.0,10
+S065,Machine Design,2,assignment,1,0,9.8,10
+S065,Machine Design,3,quiz,1,0,13.0,20
+S065,Machine Design,3,lab,1,0,10.0,10
+S065,Machine Design,4,assignment,1,0,7.0,10
+S065,Machine Design,6,assignment,1,0,7.7,10
+S065,Machine Design,6,quiz,1,0,13.3,20
+S065,Machine Design,6,lab,0,0,0.0,10
+S065,Machine Design,8,assignment,0,0,0.0,10
+S065,Machine Design,8,internal,1,0,12.2,30
+S065,Machine Design,9,quiz,1,0,4.6,20
+S065,Machine Design,9,lab,1,0,10.0,10
+S065,Machine Design,10,assignment,0,0,0.0,10
+S065,Manufacturing,2,assignment,1,1,9.8,10
+S065,Manufacturing,3,quiz,1,0,13.0,20
+S065,Manufacturing,3,lab,0,0,0.0,10
+S065,Manufacturing,4,assignment,1,0,9.9,10
+S065,Manufacturing,6,assignment,1,1,9.0,10
+S065,Manufacturing,6,quiz,1,0,13.5,20
+S065,Manufacturing,6,lab,0,0,0.0,10
+S065,Manufacturing,8,assignment,0,0,0.0,10
+S065,Manufacturing,8,internal,1,0,10.5,30
+S065,Manufacturing,9,quiz,1,0,5.8,20
+S065,Manufacturing,9,lab,0,0,0.0,10
+S065,Manufacturing,10,assignment,0,0,0.0,10
+S066,Signals,2,assignment,1,0,6.0,10
+S066,Signals,3,quiz,1,0,13.9,20
+S066,Signals,3,lab,1,0,10.0,10
+S066,Signals,4,assignment,1,0,7.3,10
+S066,Signals,6,assignment,1,0,9.4,10
+S066,Signals,6,quiz,1,0,15.8,20
+S066,Signals,6,lab,1,0,10.0,10
+S066,Signals,8,assignment,1,0,8.9,10
+S066,Signals,8,internal,1,0,22.6,30
+S066,Signals,9,quiz,1,0,14.3,20
+S066,Signals,9,lab,1,0,10.0,10
+S066,Signals,10,assignment,1,0,6.1,10
+S066,VLSI,2,assignment,1,0,7.9,10
+S066,VLSI,3,quiz,1,0,14.4,20
+S066,VLSI,3,lab,1,0,10.0,10
+S066,VLSI,4,assignment,1,0,7.2,10
+S066,VLSI,6,assignment,1,0,7.6,10
+S066,VLSI,6,quiz,1,0,15.5,20
+S066,VLSI,6,lab,0,0,0.0,10
+S066,VLSI,8,assignment,1,0,9.7,10
+S066,VLSI,8,internal,1,0,21.8,30
+S066,VLSI,9,quiz,1,0,16.5,20
+S066,VLSI,9,lab,1,0,10.0,10
+S066,VLSI,10,assignment,1,0,7.6,10
+S066,Microprocessors,2,assignment,1,0,9.0,10
+S066,Microprocessors,3,quiz,1,0,13.3,20
+S066,Microprocessors,3,lab,1,0,10.0,10
+S066,Microprocessors,4,assignment,1,0,9.2,10
+S066,Microprocessors,6,assignment,1,1,7.0,10
+S066,Microprocessors,6,quiz,1,0,16.2,20
+S066,Microprocessors,6,lab,1,0,10.0,10
+S066,Microprocessors,8,assignment,1,0,8.3,10
+S066,Microprocessors,8,internal,1,0,24.9,30
+S066,Microprocessors,9,quiz,1,0,13.9,20
+S066,Microprocessors,9,lab,1,0,10.0,10
+S066,Microprocessors,10,assignment,1,0,7.0,10
+S066,CN,2,assignment,1,0,6.8,10
+S066,CN,3,quiz,1,0,13.7,20
+S066,CN,3,lab,1,0,10.0,10
+S066,CN,4,assignment,1,0,6.2,10
+S066,CN,6,assignment,1,0,6.1,10
+S066,CN,6,quiz,1,0,15.2,20
+S066,CN,6,lab,1,0,10.0,10
+S066,CN,8,assignment,1,0,6.7,10
+S066,CN,8,internal,1,0,22.2,30
+S066,CN,9,quiz,1,0,15.9,20
+S066,CN,9,lab,1,0,10.0,10
+S066,CN,10,assignment,1,0,9.8,10
+S067,Signals,2,assignment,1,1,8.1,10
+S067,Signals,3,quiz,1,0,14.9,20
+S067,Signals,3,lab,1,0,10.0,10
+S067,Signals,4,assignment,1,1,7.4,10
+S067,Signals,6,assignment,1,1,9.6,10
+S067,Signals,6,quiz,1,0,16.7,20
+S067,Signals,6,lab,0,0,0.0,10
+S067,Signals,8,assignment,0,0,0.0,10
+S067,Signals,8,internal,1,0,18.2,30
+S067,Signals,9,quiz,1,0,7.8,20
+S067,Signals,9,lab,0,0,0.0,10
+S067,Signals,10,assignment,0,0,0.0,10
+S067,VLSI,2,assignment,1,0,8.4,10
+S067,VLSI,3,quiz,1,0,15.2,20
+S067,VLSI,3,lab,0,0,0.0,10
+S067,VLSI,4,assignment,1,0,9.4,10
+S067,VLSI,6,assignment,1,1,6.8,10
+S067,VLSI,6,quiz,1,0,14.7,20
+S067,VLSI,6,lab,0,0,0.0,10
+S067,VLSI,8,assignment,0,0,0.0,10
+S067,VLSI,8,internal,1,0,16.1,30
+S067,VLSI,9,quiz,1,0,8.0,20
+S067,VLSI,9,lab,1,0,10.0,10
+S067,VLSI,10,assignment,1,0,7.3,10
+S067,Microprocessors,2,assignment,0,0,0.0,10
+S067,Microprocessors,3,quiz,1,0,16.7,20
+S067,Microprocessors,3,lab,0,0,0.0,10
+S067,Microprocessors,4,assignment,1,0,8.6,10
+S067,Microprocessors,6,assignment,1,0,6.6,10
+S067,Microprocessors,6,quiz,1,0,16.5,20
+S067,Microprocessors,6,lab,0,0,0.0,10
+S067,Microprocessors,8,assignment,0,0,0.0,10
+S067,Microprocessors,8,internal,1,0,15.2,30
+S067,Microprocessors,9,quiz,1,0,7.7,20
+S067,Microprocessors,9,lab,1,0,10.0,10
+S067,Microprocessors,10,assignment,0,0,0.0,10
+S067,CN,2,assignment,1,1,6.0,10
+S067,CN,3,quiz,1,0,16.4,20
+S067,CN,3,lab,0,0,0.0,10
+S067,CN,4,assignment,1,1,6.2,10
+S067,CN,6,assignment,1,1,9.9,10
+S067,CN,6,quiz,1,0,13.2,20
+S067,CN,6,lab,1,0,10.0,10
+S067,CN,8,assignment,1,1,7.2,10
+S067,CN,8,internal,1,0,17.1,30
+S067,CN,9,quiz,1,0,6.0,20
+S067,CN,9,lab,0,0,0.0,10
+S067,CN,10,assignment,0,0,0.0,10
+S068,Thermodynamics,2,assignment,1,0,9.3,10
+S068,Thermodynamics,3,quiz,1,0,16.1,20
+S068,Thermodynamics,3,lab,1,0,10.0,10
+S068,Thermodynamics,4,assignment,1,0,9.6,10
+S068,Thermodynamics,6,assignment,1,0,9.2,10
+S068,Thermodynamics,6,quiz,1,0,15.4,20
+S068,Thermodynamics,6,lab,1,0,10.0,10
+S068,Thermodynamics,8,assignment,1,0,9.9,10
+S068,Thermodynamics,8,internal,1,0,23.9,30
+S068,Thermodynamics,9,quiz,1,0,18.0,20
+S068,Thermodynamics,9,lab,1,0,10.0,10
+S068,Thermodynamics,10,assignment,1,0,8.4,10
+S068,Fluid Mechanics,2,assignment,1,0,8.6,10
+S068,Fluid Mechanics,3,quiz,1,0,16.6,20
+S068,Fluid Mechanics,3,lab,1,0,10.0,10
+S068,Fluid Mechanics,4,assignment,1,1,8.8,10
+S068,Fluid Mechanics,6,assignment,1,0,6.7,10
+S068,Fluid Mechanics,6,quiz,1,0,15.8,20
+S068,Fluid Mechanics,6,lab,1,0,10.0,10
+S068,Fluid Mechanics,8,assignment,1,0,9.1,10
+S068,Fluid Mechanics,8,internal,1,0,25.7,30
+S068,Fluid Mechanics,9,quiz,1,0,16.7,20
+S068,Fluid Mechanics,9,lab,1,0,10.0,10
+S068,Fluid Mechanics,10,assignment,1,0,6.2,10
+S068,Machine Design,2,assignment,1,0,7.1,10
+S068,Machine Design,3,quiz,1,0,15.0,20
+S068,Machine Design,3,lab,1,0,10.0,10
+S068,Machine Design,4,assignment,1,0,8.9,10
+S068,Machine Design,6,assignment,1,0,9.0,10
+S068,Machine Design,6,quiz,1,0,17.4,20
+S068,Machine Design,6,lab,1,0,10.0,10
+S068,Machine Design,8,assignment,1,0,6.4,10
+S068,Machine Design,8,internal,1,0,27.8,30
+S068,Machine Design,9,quiz,1,0,19.7,20
+S068,Machine Design,9,lab,1,0,10.0,10
+S068,Machine Design,10,assignment,1,0,7.5,10
+S068,Manufacturing,2,assignment,1,0,9.7,10
+S068,Manufacturing,3,quiz,1,0,17.1,20
+S068,Manufacturing,3,lab,1,0,10.0,10
+S068,Manufacturing,4,assignment,1,0,8.9,10
+S068,Manufacturing,6,assignment,1,0,7.8,10
+S068,Manufacturing,6,quiz,1,0,17.4,20
+S068,Manufacturing,6,lab,1,0,10.0,10
+S068,Manufacturing,8,assignment,1,0,9.7,10
+S068,Manufacturing,8,internal,1,0,26.5,30
+S068,Manufacturing,9,quiz,1,0,17.5,20
+S068,Manufacturing,9,lab,1,0,10.0,10
+S068,Manufacturing,10,assignment,1,0,9.4,10
+S069,Signals,2,assignment,1,0,7.4,10
+S069,Signals,3,quiz,1,0,13.7,20
+S069,Signals,3,lab,1,0,10.0,10
+S069,Signals,4,assignment,1,0,8.9,10
+S069,Signals,6,assignment,1,0,8.2,10
+S069,Signals,6,quiz,1,0,14.0,20
+S069,Signals,6,lab,1,0,10.0,10
+S069,Signals,8,assignment,1,0,7.5,10
+S069,Signals,8,internal,1,0,20.6,30
+S069,Signals,9,quiz,1,0,12.7,20
+S069,Signals,9,lab,1,0,10.0,10
+S069,Signals,10,assignment,1,0,6.1,10
+S069,VLSI,2,assignment,1,0,9.4,10
+S069,VLSI,3,quiz,1,0,13.2,20
+S069,VLSI,3,lab,1,0,10.0,10
+S069,VLSI,4,assignment,1,0,6.9,10
+S069,VLSI,6,assignment,1,0,8.8,10
+S069,VLSI,6,quiz,1,0,13.7,20
+S069,VLSI,6,lab,1,0,10.0,10
+S069,VLSI,8,assignment,1,0,9.9,10
+S069,VLSI,8,internal,1,0,19.9,30
+S069,VLSI,9,quiz,1,0,12.6,20
+S069,VLSI,9,lab,1,0,10.0,10
+S069,VLSI,10,assignment,1,0,6.7,10
+S069,Microprocessors,2,assignment,1,0,9.2,10
+S069,Microprocessors,3,quiz,1,0,11.1,20
+S069,Microprocessors,3,lab,1,0,10.0,10
+S069,Microprocessors,4,assignment,1,0,6.5,10
+S069,Microprocessors,6,assignment,1,0,9.5,10
+S069,Microprocessors,6,quiz,1,0,14.3,20
+S069,Microprocessors,6,lab,1,0,10.0,10
+S069,Microprocessors,8,assignment,1,0,7.2,10
+S069,Microprocessors,8,internal,1,0,20.4,30
+S069,Microprocessors,9,quiz,1,0,14.1,20
+S069,Microprocessors,9,lab,1,0,10.0,10
+S069,Microprocessors,10,assignment,1,0,8.5,10
+S069,CN,2,assignment,1,1,8.3,10
+S069,CN,3,quiz,1,0,13.3,20
+S069,CN,3,lab,1,0,10.0,10
+S069,CN,4,assignment,1,0,7.2,10
+S069,CN,6,assignment,1,0,7.2,10
+S069,CN,6,quiz,1,0,12.6,20
+S069,CN,6,lab,1,0,10.0,10
+S069,CN,8,assignment,1,0,7.3,10
+S069,CN,8,internal,1,0,18.9,30
+S069,CN,9,quiz,1,0,14.8,20
+S069,CN,9,lab,1,0,10.0,10
+S069,CN,10,assignment,1,0,7.1,10
+S070,Signals,2,assignment,0,0,0.0,10
+S070,Signals,3,quiz,1,0,14.0,20
+S070,Signals,3,lab,1,0,10.0,10
+S070,Signals,4,assignment,0,0,0.0,10
+S070,Signals,6,assignment,1,0,9.8,10
+S070,Signals,6,quiz,1,0,13.6,20
+S070,Signals,6,lab,1,0,10.0,10
+S070,Signals,8,assignment,1,0,8.6,10
+S070,Signals,8,internal,1,0,22.9,30
+S070,Signals,9,quiz,1,0,15.6,20
+S070,Signals,9,lab,1,0,10.0,10
+S070,Signals,10,assignment,1,0,6.8,10
+S070,VLSI,2,assignment,1,0,7.7,10
+S070,VLSI,3,quiz,1,0,13.7,20
+S070,VLSI,3,lab,1,0,10.0,10
+S070,VLSI,4,assignment,1,0,7.1,10
+S070,VLSI,6,assignment,1,0,7.1,10
+S070,VLSI,6,quiz,1,0,14.4,20
+S070,VLSI,6,lab,1,0,10.0,10
+S070,VLSI,8,assignment,1,0,7.7,10
+S070,VLSI,8,internal,1,0,19.2,30
+S070,VLSI,9,quiz,1,0,14.2,20
+S070,VLSI,9,lab,1,0,10.0,10
+S070,VLSI,10,assignment,1,0,9.9,10
+S070,Microprocessors,2,assignment,1,0,6.5,10
+S070,Microprocessors,3,quiz,1,0,15.6,20
+S070,Microprocessors,3,lab,1,0,10.0,10
+S070,Microprocessors,4,assignment,1,0,8.8,10
+S070,Microprocessors,6,assignment,1,0,7.7,10
+S070,Microprocessors,6,quiz,1,0,13.5,20
+S070,Microprocessors,6,lab,1,0,10.0,10
+S070,Microprocessors,8,assignment,1,0,7.4,10
+S070,Microprocessors,8,internal,1,0,18.9,30
+S070,Microprocessors,9,quiz,1,0,13.5,20
+S070,Microprocessors,9,lab,1,0,10.0,10
+S070,Microprocessors,10,assignment,1,0,6.8,10
+S070,CN,2,assignment,1,0,7.9,10
+S070,CN,3,quiz,1,0,13.2,20
+S070,CN,3,lab,1,0,10.0,10
+S070,CN,4,assignment,1,1,8.6,10
+S070,CN,6,assignment,1,0,9.9,10
+S070,CN,6,quiz,1,0,13.1,20
+S070,CN,6,lab,0,0,0.0,10
+S070,CN,8,assignment,1,0,8.4,10
+S070,CN,8,internal,1,0,21.1,30
+S070,CN,9,quiz,1,0,14.3,20
+S070,CN,9,lab,1,0,10.0,10
+S070,CN,10,assignment,1,0,6.4,10
+S071,Thermodynamics,2,assignment,1,0,7.1,10
+S071,Thermodynamics,3,quiz,1,0,17.0,20
+S071,Thermodynamics,3,lab,1,0,10.0,10
+S071,Thermodynamics,4,assignment,1,0,8.8,10
+S071,Thermodynamics,6,assignment,1,0,8.4,10
+S071,Thermodynamics,6,quiz,1,0,15.0,20
+S071,Thermodynamics,6,lab,1,0,10.0,10
+S071,Thermodynamics,8,assignment,1,1,7.3,10
+S071,Thermodynamics,8,internal,1,0,25.2,30
+S071,Thermodynamics,9,quiz,1,0,14.6,20
+S071,Thermodynamics,9,lab,1,0,10.0,10
+S071,Thermodynamics,10,assignment,1,0,9.5,10
+S071,Fluid Mechanics,2,assignment,1,1,9.8,10
+S071,Fluid Mechanics,3,quiz,1,0,15.9,20
+S071,Fluid Mechanics,3,lab,1,0,10.0,10
+S071,Fluid Mechanics,4,assignment,1,1,8.4,10
+S071,Fluid Mechanics,6,assignment,1,0,8.8,10
+S071,Fluid Mechanics,6,quiz,1,0,16.4,20
+S071,Fluid Mechanics,6,lab,1,0,10.0,10
+S071,Fluid Mechanics,8,assignment,1,0,8.7,10
+S071,Fluid Mechanics,8,internal,1,0,23.9,30
+S071,Fluid Mechanics,9,quiz,1,0,16.1,20
+S071,Fluid Mechanics,9,lab,1,0,10.0,10
+S071,Fluid Mechanics,10,assignment,1,0,8.3,10
+S071,Machine Design,2,assignment,1,0,7.0,10
+S071,Machine Design,3,quiz,1,0,16.7,20
+S071,Machine Design,3,lab,1,0,10.0,10
+S071,Machine Design,4,assignment,1,0,7.6,10
+S071,Machine Design,6,assignment,1,0,9.4,10
+S071,Machine Design,6,quiz,1,0,16.1,20
+S071,Machine Design,6,lab,1,0,10.0,10
+S071,Machine Design,8,assignment,1,0,6.8,10
+S071,Machine Design,8,internal,1,0,22.9,30
+S071,Machine Design,9,quiz,1,0,16.0,20
+S071,Machine Design,9,lab,1,0,10.0,10
+S071,Machine Design,10,assignment,1,0,9.0,10
+S071,Manufacturing,2,assignment,1,0,9.7,10
+S071,Manufacturing,3,quiz,1,0,14.5,20
+S071,Manufacturing,3,lab,1,0,10.0,10
+S071,Manufacturing,4,assignment,1,0,7.7,10
+S071,Manufacturing,6,assignment,1,0,8.9,10
+S071,Manufacturing,6,quiz,1,0,15.7,20
+S071,Manufacturing,6,lab,1,0,10.0,10
+S071,Manufacturing,8,assignment,0,0,0.0,10
+S071,Manufacturing,8,internal,1,0,24.2,30
+S071,Manufacturing,9,quiz,1,0,16.1,20
+S071,Manufacturing,9,lab,1,0,10.0,10
+S071,Manufacturing,10,assignment,1,0,8.5,10
+S072,Signals,8,assignment,1,0,6.4,10
+S072,Signals,8,internal,1,0,25.3,30
+S072,Signals,9,quiz,1,0,16.3,20
+S072,Signals,9,lab,1,0,10.0,10
+S072,Signals,10,assignment,1,1,9.0,10
+S072,VLSI,8,assignment,1,0,6.1,10
+S072,VLSI,8,internal,1,0,23.7,30
+S072,VLSI,9,quiz,1,0,15.9,20
+S072,VLSI,9,lab,1,0,10.0,10
+S072,VLSI,10,assignment,1,0,7.1,10
+S072,Microprocessors,8,assignment,1,0,7.0,10
+S072,Microprocessors,8,internal,1,0,24.8,30
+S072,Microprocessors,9,quiz,1,0,15.9,20
+S072,Microprocessors,9,lab,1,0,10.0,10
+S072,Microprocessors,10,assignment,1,0,8.9,10
+S072,CN,8,assignment,1,0,8.4,10
+S072,CN,8,internal,1,0,24.0,30
+S072,CN,9,quiz,1,0,16.8,20
+S072,CN,9,lab,1,0,10.0,10
+S072,CN,10,assignment,1,0,9.8,10
+S073,DSA,2,assignment,1,0,9.7,10
+S073,DSA,3,quiz,1,0,15.9,20
+S073,DSA,3,lab,1,0,10.0,10
+S073,DSA,4,assignment,1,0,8.5,10
+S073,DSA,6,assignment,0,0,0.0,10
+S073,DSA,6,quiz,1,0,17.5,20
+S073,DSA,6,lab,1,0,10.0,10
+S073,DSA,8,assignment,1,0,8.1,10
+S073,DSA,8,internal,1,0,25.6,30
+S073,DSA,9,quiz,1,0,16.6,20
+S073,DSA,9,lab,1,0,10.0,10
+S073,DSA,10,assignment,1,0,8.2,10
+S073,DBMS,2,assignment,1,0,7.1,10
+S073,DBMS,3,quiz,1,0,18.1,20
+S073,DBMS,3,lab,1,0,10.0,10
+S073,DBMS,4,assignment,1,0,8.7,10
+S073,DBMS,6,assignment,1,0,9.1,10
+S073,DBMS,6,quiz,1,0,17.0,20
+S073,DBMS,6,lab,1,0,10.0,10
+S073,DBMS,8,assignment,0,0,0.0,10
+S073,DBMS,8,internal,1,0,27.1,30
+S073,DBMS,9,quiz,1,0,16.2,20
+S073,DBMS,9,lab,1,0,10.0,10
+S073,DBMS,10,assignment,1,0,8.6,10
+S073,OS,2,assignment,0,0,0.0,10
+S073,OS,3,quiz,1,0,16.7,20
+S073,OS,3,lab,1,0,10.0,10
+S073,OS,4,assignment,1,0,7.8,10
+S073,OS,6,assignment,1,0,6.1,10
+S073,OS,6,quiz,1,0,18.1,20
+S073,OS,6,lab,1,0,10.0,10
+S073,OS,8,assignment,1,0,6.2,10
+S073,OS,8,internal,1,0,27.1,30
+S073,OS,9,quiz,1,0,17.3,20
+S073,OS,9,lab,1,0,10.0,10
+S073,OS,10,assignment,1,0,7.6,10
+S073,CN,2,assignment,1,0,8.6,10
+S073,CN,3,quiz,1,0,16.6,20
+S073,CN,3,lab,1,0,10.0,10
+S073,CN,4,assignment,1,1,6.6,10
+S073,CN,6,assignment,1,0,6.3,10
+S073,CN,6,quiz,1,0,16.8,20
+S073,CN,6,lab,1,0,10.0,10
+S073,CN,8,assignment,1,0,9.5,10
+S073,CN,8,internal,1,0,26.8,30
+S073,CN,9,quiz,1,0,18.2,20
+S073,CN,9,lab,1,0,10.0,10
+S073,CN,10,assignment,1,0,7.2,10
+S074,Thermodynamics,8,assignment,1,0,7.4,10
+S074,Thermodynamics,8,internal,1,0,24.7,30
+S074,Thermodynamics,9,quiz,1,0,15.0,20
+S074,Thermodynamics,9,lab,1,0,10.0,10
+S074,Thermodynamics,10,assignment,1,0,9.2,10
+S074,Fluid Mechanics,8,assignment,1,1,7.2,10
+S074,Fluid Mechanics,8,internal,1,0,21.4,30
+S074,Fluid Mechanics,9,quiz,1,0,14.1,20
+S074,Fluid Mechanics,9,lab,1,0,10.0,10
+S074,Fluid Mechanics,10,assignment,1,0,8.0,10
+S074,Machine Design,8,assignment,1,0,9.8,10
+S074,Machine Design,8,internal,1,0,24.7,30
+S074,Machine Design,9,quiz,1,0,13.3,20
+S074,Machine Design,9,lab,1,0,10.0,10
+S074,Machine Design,10,assignment,1,0,8.0,10
+S074,Manufacturing,8,assignment,1,0,6.8,10
+S074,Manufacturing,8,internal,1,0,23.8,30
+S074,Manufacturing,9,quiz,1,0,16.3,20
+S074,Manufacturing,9,lab,1,0,10.0,10
+S074,Manufacturing,10,assignment,1,0,9.4,10
+S075,Thermodynamics,2,assignment,1,0,8.4,10
+S075,Thermodynamics,3,quiz,1,0,15.3,20
+S075,Thermodynamics,3,lab,1,0,10.0,10
+S075,Thermodynamics,4,assignment,1,0,6.7,10
+S075,Thermodynamics,6,assignment,1,0,8.8,10
+S075,Thermodynamics,6,quiz,1,0,13.9,20
+S075,Thermodynamics,6,lab,1,0,10.0,10
+S075,Thermodynamics,8,assignment,1,1,6.7,10
+S075,Thermodynamics,8,internal,1,0,22.4,30
+S075,Thermodynamics,9,quiz,1,0,16.6,20
+S075,Thermodynamics,9,lab,1,0,10.0,10
+S075,Thermodynamics,10,assignment,1,0,6.1,10
+S075,Fluid Mechanics,2,assignment,1,0,6.7,10
+S075,Fluid Mechanics,3,quiz,1,0,14.5,20
+S075,Fluid Mechanics,3,lab,1,0,10.0,10
+S075,Fluid Mechanics,4,assignment,1,0,7.4,10
+S075,Fluid Mechanics,6,assignment,1,0,6.4,10
+S075,Fluid Mechanics,6,quiz,1,0,15.2,20
+S075,Fluid Mechanics,6,lab,1,0,10.0,10
+S075,Fluid Mechanics,8,assignment,1,0,8.4,10
+S075,Fluid Mechanics,8,internal,1,0,20.1,30
+S075,Fluid Mechanics,9,quiz,1,0,14.2,20
+S075,Fluid Mechanics,9,lab,1,0,10.0,10
+S075,Fluid Mechanics,10,assignment,1,0,8.5,10
+S075,Machine Design,2,assignment,0,0,0.0,10
+S075,Machine Design,3,quiz,1,0,12.7,20
+S075,Machine Design,3,lab,1,0,10.0,10
+S075,Machine Design,4,assignment,1,0,7.7,10
+S075,Machine Design,6,assignment,1,0,8.2,10
+S075,Machine Design,6,quiz,1,0,16.2,20
+S075,Machine Design,6,lab,1,0,10.0,10
+S075,Machine Design,8,assignment,1,1,6.7,10
+S075,Machine Design,8,internal,1,0,18.3,30
+S075,Machine Design,9,quiz,1,0,14.8,20
+S075,Machine Design,9,lab,1,0,10.0,10
+S075,Machine Design,10,assignment,1,0,8.1,10
+S075,Manufacturing,2,assignment,1,0,6.5,10
+S075,Manufacturing,3,quiz,1,0,13.9,20
+S075,Manufacturing,3,lab,1,0,10.0,10
+S075,Manufacturing,4,assignment,1,1,7.3,10
+S075,Manufacturing,6,assignment,1,0,6.6,10
+S075,Manufacturing,6,quiz,1,0,15.1,20
+S075,Manufacturing,6,lab,0,0,0.0,10
+S075,Manufacturing,8,assignment,1,0,7.6,10
+S075,Manufacturing,8,internal,1,0,22.0,30
+S075,Manufacturing,9,quiz,1,0,15.0,20
+S075,Manufacturing,9,lab,1,0,10.0,10
+S075,Manufacturing,10,assignment,1,0,6.1,10
+S076,Signals,2,assignment,1,0,8.2,10
+S076,Signals,3,quiz,1,0,16.5,20
+S076,Signals,3,lab,1,0,10.0,10
+S076,Signals,4,assignment,1,0,7.0,10
+S076,Signals,6,assignment,1,0,6.0,10
+S076,Signals,6,quiz,1,0,16.0,20
+S076,Signals,6,lab,1,0,10.0,10
+S076,Signals,8,assignment,1,1,9.3,10
+S076,Signals,8,internal,1,0,23.1,30
+S076,Signals,9,quiz,1,0,15.4,20
+S076,Signals,9,lab,1,0,10.0,10
+S076,Signals,10,assignment,1,0,9.2,10
+S076,VLSI,2,assignment,1,0,7.8,10
+S076,VLSI,3,quiz,1,0,15.4,20
+S076,VLSI,3,lab,1,0,10.0,10
+S076,VLSI,4,assignment,1,0,9.5,10
+S076,VLSI,6,assignment,1,0,7.9,10
+S076,VLSI,6,quiz,1,0,14.7,20
+S076,VLSI,6,lab,1,0,10.0,10
+S076,VLSI,8,assignment,1,0,9.2,10
+S076,VLSI,8,internal,1,0,22.5,30
+S076,VLSI,9,quiz,1,0,15.1,20
+S076,VLSI,9,lab,1,0,10.0,10
+S076,VLSI,10,assignment,1,0,7.6,10
+S076,Microprocessors,2,assignment,1,0,8.2,10
+S076,Microprocessors,3,quiz,1,0,14.4,20
+S076,Microprocessors,3,lab,1,0,10.0,10
+S076,Microprocessors,4,assignment,1,0,7.5,10
+S076,Microprocessors,6,assignment,1,0,9.2,10
+S076,Microprocessors,6,quiz,1,0,15.2,20
+S076,Microprocessors,6,lab,1,0,10.0,10
+S076,Microprocessors,8,assignment,1,0,8.2,10
+S076,Microprocessors,8,internal,1,0,20.9,30
+S076,Microprocessors,9,quiz,1,0,14.3,20
+S076,Microprocessors,9,lab,1,0,10.0,10
+S076,Microprocessors,10,assignment,1,0,6.3,10
+S076,CN,2,assignment,1,0,7.5,10
+S076,CN,3,quiz,1,0,16.8,20
+S076,CN,3,lab,1,0,10.0,10
+S076,CN,4,assignment,1,0,8.6,10
+S076,CN,6,assignment,1,0,8.8,10
+S076,CN,6,quiz,1,0,14.8,20
+S076,CN,6,lab,1,0,10.0,10
+S076,CN,8,assignment,1,0,8.6,10
+S076,CN,8,internal,1,0,22.3,30
+S076,CN,9,quiz,1,0,15.0,20
+S076,CN,9,lab,1,0,10.0,10
+S076,CN,10,assignment,1,0,8.2,10
+S077,DSA,2,assignment,1,0,9.1,10
+S077,DSA,3,quiz,1,0,16.5,20
+S077,DSA,3,lab,1,0,10.0,10
+S077,DSA,4,assignment,1,0,8.1,10
+S077,DSA,6,assignment,1,0,6.6,10
+S077,DSA,6,quiz,1,0,16.4,20
+S077,DSA,6,lab,1,0,10.0,10
+S077,DSA,8,assignment,1,0,8.7,10
+S077,DSA,8,internal,1,0,25.7,30
+S077,DSA,9,quiz,1,0,16.4,20
+S077,DSA,9,lab,1,0,10.0,10
+S077,DSA,10,assignment,1,0,6.7,10
+S077,DBMS,2,assignment,1,0,6.8,10
+S077,DBMS,3,quiz,1,0,16.0,20
+S077,DBMS,3,lab,0,0,0.0,10
+S077,DBMS,4,assignment,1,0,9.6,10
+S077,DBMS,6,assignment,1,0,9.0,10
+S077,DBMS,6,quiz,1,0,16.2,20
+S077,DBMS,6,lab,1,0,10.0,10
+S077,DBMS,8,assignment,1,0,8.4,10
+S077,DBMS,8,internal,1,0,24.8,30
+S077,DBMS,9,quiz,1,0,16.0,20
+S077,DBMS,9,lab,1,0,10.0,10
+S077,DBMS,10,assignment,1,0,8.3,10
+S077,OS,2,assignment,1,0,8.5,10
+S077,OS,3,quiz,1,0,15.6,20
+S077,OS,3,lab,1,0,10.0,10
+S077,OS,4,assignment,1,0,8.9,10
+S077,OS,6,assignment,1,0,7.1,10
+S077,OS,6,quiz,1,0,14.5,20
+S077,OS,6,lab,1,0,10.0,10
+S077,OS,8,assignment,1,0,6.8,10
+S077,OS,8,internal,1,0,22.0,30
+S077,OS,9,quiz,1,0,15.0,20
+S077,OS,9,lab,1,0,10.0,10
+S077,OS,10,assignment,1,0,6.9,10
+S077,CN,2,assignment,1,0,7.7,10
+S077,CN,3,quiz,1,0,15.8,20
+S077,CN,3,lab,1,0,10.0,10
+S077,CN,4,assignment,1,0,6.8,10
+S077,CN,6,assignment,1,0,6.3,10
+S077,CN,6,quiz,1,0,16.6,20
+S077,CN,6,lab,0,0,0.0,10
+S077,CN,8,assignment,1,0,8.8,10
+S077,CN,8,internal,1,0,25.3,30
+S077,CN,9,quiz,1,0,15.3,20
+S077,CN,9,lab,1,0,10.0,10
+S077,CN,10,assignment,1,0,8.6,10
+S078,DSA,2,assignment,1,0,7.1,10
+S078,DSA,3,quiz,1,0,20.0,20
+S078,DSA,3,lab,1,0,10.0,10
+S078,DSA,4,assignment,1,0,7.3,10
+S078,DSA,6,assignment,1,0,7.1,10
+S078,DSA,6,quiz,1,0,20.0,20
+S078,DSA,6,lab,1,0,10.0,10
+S078,DSA,8,assignment,1,0,6.8,10
+S078,DSA,8,internal,1,0,15.6,30
+S078,DSA,9,quiz,1,0,14.3,20
+S078,DSA,9,lab,1,0,10.0,10
+S078,DSA,10,assignment,1,1,7.1,10
+S078,DBMS,2,assignment,1,0,8.6,10
+S078,DBMS,3,quiz,1,0,17.0,20
+S078,DBMS,3,lab,1,0,10.0,10
+S078,DBMS,4,assignment,1,0,9.0,10
+S078,DBMS,6,assignment,1,0,6.8,10
+S078,DBMS,6,quiz,1,0,17.1,20
+S078,DBMS,6,lab,1,0,10.0,10
+S078,DBMS,8,assignment,1,0,6.4,10
+S078,DBMS,8,internal,1,0,15.7,30
+S078,DBMS,9,quiz,1,0,10.6,20
+S078,DBMS,9,lab,1,0,10.0,10
+S078,DBMS,10,assignment,1,0,6.1,10
+S078,OS,2,assignment,1,0,7.0,10
+S078,OS,3,quiz,1,0,20.0,20
+S078,OS,3,lab,1,0,10.0,10
+S078,OS,4,assignment,1,0,6.2,10
+S078,OS,6,assignment,1,0,8.7,10
+S078,OS,6,quiz,1,0,19.9,20
+S078,OS,6,lab,1,0,10.0,10
+S078,OS,8,assignment,0,0,0.0,10
+S078,OS,8,internal,1,0,18.2,30
+S078,OS,9,quiz,1,0,12.5,20
+S078,OS,9,lab,1,0,10.0,10
+S078,OS,10,assignment,1,0,7.3,10
+S078,CN,2,assignment,1,0,9.6,10
+S078,CN,3,quiz,1,0,20.0,20
+S078,CN,3,lab,1,0,10.0,10
+S078,CN,4,assignment,1,0,8.3,10
+S078,CN,6,assignment,1,0,6.3,10
+S078,CN,6,quiz,1,0,20.0,20
+S078,CN,6,lab,1,0,10.0,10
+S078,CN,8,assignment,1,0,6.4,10
+S078,CN,8,internal,1,0,18.3,30
+S078,CN,9,quiz,1,0,13.5,20
+S078,CN,9,lab,1,0,10.0,10
+S078,CN,10,assignment,1,0,10.0,10
+S079,Signals,2,assignment,1,1,6.5,10
+S079,Signals,3,quiz,1,0,14.6,20
+S079,Signals,3,lab,0,0,0.0,10
+S079,Signals,4,assignment,1,1,9.1,10
+S079,Signals,6,assignment,1,0,8.3,10
+S079,Signals,6,quiz,1,0,14.5,20
+S079,Signals,6,lab,0,0,0.0,10
+S079,Signals,8,assignment,0,0,0.0,10
+S079,Signals,8,internal,1,0,15.4,30
+S079,Signals,9,quiz,1,0,9.8,20
+S079,Signals,9,lab,0,0,0.0,10
+S079,Signals,10,assignment,0,0,0.0,10
+S079,VLSI,2,assignment,1,0,8.5,10
+S079,VLSI,3,quiz,1,0,16.6,20
+S079,VLSI,3,lab,0,0,0.0,10
+S079,VLSI,4,assignment,1,0,9.5,10
+S079,VLSI,6,assignment,1,0,8.3,10
+S079,VLSI,6,quiz,1,0,15.7,20
+S079,VLSI,6,lab,0,0,0.0,10
+S079,VLSI,8,assignment,0,0,0.0,10
+S079,VLSI,8,internal,1,0,13.9,30
+S079,VLSI,9,quiz,1,0,9.0,20
+S079,VLSI,9,lab,1,0,10.0,10
+S079,VLSI,10,assignment,0,0,0.0,10
+S079,Microprocessors,2,assignment,1,0,8.4,10
+S079,Microprocessors,3,quiz,1,0,15.0,20
+S079,Microprocessors,3,lab,1,0,10.0,10
+S079,Microprocessors,4,assignment,1,1,6.8,10
+S079,Microprocessors,6,assignment,1,1,10.0,10
+S079,Microprocessors,6,quiz,1,0,12.5,20
+S079,Microprocessors,6,lab,0,0,0.0,10
+S079,Microprocessors,8,assignment,0,0,0.0,10
+S079,Microprocessors,8,internal,1,0,15.4,30
+S079,Microprocessors,9,quiz,1,0,9.4,20
+S079,Microprocessors,9,lab,0,0,0.0,10
+S079,Microprocessors,10,assignment,0,0,0.0,10
+S079,CN,2,assignment,1,1,8.7,10
+S079,CN,3,quiz,1,0,13.6,20
+S079,CN,3,lab,0,0,0.0,10
+S079,CN,4,assignment,1,0,9.8,10
+S079,CN,6,assignment,1,0,6.7,10
+S079,CN,6,quiz,1,0,16.1,20
+S079,CN,6,lab,0,0,0.0,10
+S079,CN,8,assignment,0,0,0.0,10
+S079,CN,8,internal,1,0,16.0,30
+S079,CN,9,quiz,1,0,9.5,20
+S079,CN,9,lab,0,0,0.0,10
+S079,CN,10,assignment,1,1,8.4,10
+S080,Thermodynamics,2,assignment,1,0,8.7,10
+S080,Thermodynamics,3,quiz,1,0,14.6,20
+S080,Thermodynamics,3,lab,0,0,0.0,10
+S080,Thermodynamics,4,assignment,1,0,6.1,10
+S080,Thermodynamics,6,assignment,1,0,9.1,10
+S080,Thermodynamics,6,quiz,1,0,15.3,20
+S080,Thermodynamics,6,lab,0,0,0.0,10
+S080,Thermodynamics,8,assignment,1,0,8.4,10
+S080,Thermodynamics,8,internal,1,0,23.6,30
+S080,Thermodynamics,9,quiz,1,0,15.4,20
+S080,Thermodynamics,9,lab,1,0,10.0,10
+S080,Thermodynamics,10,assignment,1,0,9.2,10
+S080,Fluid Mechanics,2,assignment,1,0,9.8,10
+S080,Fluid Mechanics,3,quiz,1,0,13.9,20
+S080,Fluid Mechanics,3,lab,0,0,0.0,10
+S080,Fluid Mechanics,4,assignment,1,0,7.6,10
+S080,Fluid Mechanics,6,assignment,1,0,6.6,10
+S080,Fluid Mechanics,6,quiz,1,0,18.0,20
+S080,Fluid Mechanics,6,lab,0,0,0.0,10
+S080,Fluid Mechanics,8,assignment,1,0,8.3,10
+S080,Fluid Mechanics,8,internal,1,0,22.9,30
+S080,Fluid Mechanics,9,quiz,1,0,14.7,20
+S080,Fluid Mechanics,9,lab,0,0,0.0,10
+S080,Fluid Mechanics,10,assignment,1,0,8.3,10
+S080,Machine Design,2,assignment,1,0,8.4,10
+S080,Machine Design,3,quiz,1,0,14.4,20
+S080,Machine Design,3,lab,0,0,0.0,10
+S080,Machine Design,4,assignment,1,0,6.1,10
+S080,Machine Design,6,assignment,1,0,7.7,10
+S080,Machine Design,6,quiz,1,0,14.8,20
+S080,Machine Design,6,lab,1,0,10.0,10
+S080,Machine Design,8,assignment,1,0,6.3,10
+S080,Machine Design,8,internal,1,0,23.8,30
+S080,Machine Design,9,quiz,1,0,15.2,20
+S080,Machine Design,9,lab,0,0,0.0,10
+S080,Machine Design,10,assignment,1,0,9.5,10
+S080,Manufacturing,2,assignment,1,1,8.6,10
+S080,Manufacturing,3,quiz,1,0,15.3,20
+S080,Manufacturing,3,lab,1,0,10.0,10
+S080,Manufacturing,4,assignment,1,0,9.5,10
+S080,Manufacturing,6,assignment,1,1,6.8,10
+S080,Manufacturing,6,quiz,1,0,14.6,20
+S080,Manufacturing,6,lab,0,0,0.0,10
+S080,Manufacturing,8,assignment,1,0,8.9,10
+S080,Manufacturing,8,internal,1,0,23.7,30
+S080,Manufacturing,9,quiz,1,0,14.3,20
+S080,Manufacturing,9,lab,1,0,10.0,10
+S080,Manufacturing,10,assignment,1,0,10.0,10
+S081,DSA,2,assignment,1,0,9.9,10
+S081,DSA,3,quiz,1,0,17.2,20
+S081,DSA,3,lab,0,0,0.0,10
+S081,DSA,4,assignment,1,1,6.2,10
+S081,DSA,6,assignment,1,1,7.3,10
+S081,DSA,6,quiz,1,0,15.9,20
+S081,DSA,6,lab,1,0,10.0,10
+S081,DSA,8,assignment,0,0,0.0,10
+S081,DSA,8,internal,1,0,24.5,30
+S081,DSA,9,quiz,1,0,16.3,20
+S081,DSA,9,lab,1,0,10.0,10
+S081,DSA,10,assignment,0,0,0.0,10
+S081,DBMS,2,assignment,1,1,9.8,10
+S081,DBMS,3,quiz,1,0,15.8,20
+S081,DBMS,3,lab,1,0,10.0,10
+S081,DBMS,4,assignment,1,1,6.3,10
+S081,DBMS,6,assignment,1,0,6.8,10
+S081,DBMS,6,quiz,1,0,15.2,20
+S081,DBMS,6,lab,1,0,10.0,10
+S081,DBMS,8,assignment,0,0,0.0,10
+S081,DBMS,8,internal,1,0,23.7,30
+S081,DBMS,9,quiz,1,0,14.4,20
+S081,DBMS,9,lab,1,0,10.0,10
+S081,DBMS,10,assignment,0,0,0.0,10
+S081,OS,2,assignment,1,0,7.1,10
+S081,OS,3,quiz,1,0,14.3,20
+S081,OS,3,lab,1,0,10.0,10
+S081,OS,4,assignment,1,0,9.2,10
+S081,OS,6,assignment,1,1,7.3,10
+S081,OS,6,quiz,1,0,15.5,20
+S081,OS,6,lab,1,0,10.0,10
+S081,OS,8,assignment,0,0,0.0,10
+S081,OS,8,internal,1,0,22.5,30
+S081,OS,9,quiz,1,0,15.2,20
+S081,OS,9,lab,1,0,10.0,10
+S081,OS,10,assignment,0,0,0.0,10
+S081,CN,2,assignment,1,1,6.5,10
+S081,CN,3,quiz,1,0,15.2,20
+S081,CN,3,lab,1,0,10.0,10
+S081,CN,4,assignment,1,0,8.7,10
+S081,CN,6,assignment,1,0,6.3,10
+S081,CN,6,quiz,1,0,14.7,20
+S081,CN,6,lab,1,0,10.0,10
+S081,CN,8,assignment,1,0,6.8,10
+S081,CN,8,internal,1,0,23.4,30
+S081,CN,9,quiz,1,0,16.3,20
+S081,CN,9,lab,1,0,10.0,10
+S081,CN,10,assignment,0,0,0.0,10
+S082,Thermodynamics,2,assignment,1,0,6.3,10
+S082,Thermodynamics,3,quiz,1,0,11.1,20
+S082,Thermodynamics,3,lab,1,0,10.0,10
+S082,Thermodynamics,4,assignment,1,0,8.3,10
+S082,Thermodynamics,6,assignment,1,0,9.2,10
+S082,Thermodynamics,6,quiz,1,0,12.8,20
+S082,Thermodynamics,6,lab,1,0,10.0,10
+S082,Thermodynamics,8,assignment,1,0,6.5,10
+S082,Thermodynamics,8,internal,1,0,19.8,30
+S082,Thermodynamics,9,quiz,1,0,15.7,20
+S082,Thermodynamics,9,lab,0,0,0.0,10
+S082,Thermodynamics,10,assignment,1,0,6.6,10
+S082,Fluid Mechanics,2,assignment,1,0,8.5,10
+S082,Fluid Mechanics,3,quiz,1,0,12.9,20
+S082,Fluid Mechanics,3,lab,1,0,10.0,10
+S082,Fluid Mechanics,4,assignment,1,0,6.3,10
+S082,Fluid Mechanics,6,assignment,1,0,7.8,10
+S082,Fluid Mechanics,6,quiz,1,0,11.2,20
+S082,Fluid Mechanics,6,lab,1,0,10.0,10
+S082,Fluid Mechanics,8,assignment,1,0,7.2,10
+S082,Fluid Mechanics,8,internal,1,0,17.7,30
+S082,Fluid Mechanics,9,quiz,1,0,10.7,20
+S082,Fluid Mechanics,9,lab,1,0,10.0,10
+S082,Fluid Mechanics,10,assignment,1,1,8.9,10
+S082,Machine Design,2,assignment,1,0,8.3,10
+S082,Machine Design,3,quiz,1,0,14.1,20
+S082,Machine Design,3,lab,1,0,10.0,10
+S082,Machine Design,4,assignment,1,0,9.4,10
+S082,Machine Design,6,assignment,1,0,7.3,10
+S082,Machine Design,6,quiz,1,0,13.7,20
+S082,Machine Design,6,lab,1,0,10.0,10
+S082,Machine Design,8,assignment,1,0,8.2,10
+S082,Machine Design,8,internal,1,0,19.1,30
+S082,Machine Design,9,quiz,1,0,13.8,20
+S082,Machine Design,9,lab,1,0,10.0,10
+S082,Machine Design,10,assignment,1,0,6.8,10
+S082,Manufacturing,2,assignment,1,1,8.0,10
+S082,Manufacturing,3,quiz,1,0,12.9,20
+S082,Manufacturing,3,lab,1,0,10.0,10
+S082,Manufacturing,4,assignment,1,0,7.9,10
+S082,Manufacturing,6,assignment,1,0,9.4,10
+S082,Manufacturing,6,quiz,1,0,14.7,20
+S082,Manufacturing,6,lab,1,0,10.0,10
+S082,Manufacturing,8,assignment,1,1,7.4,10
+S082,Manufacturing,8,internal,1,0,19.1,30
+S082,Manufacturing,9,quiz,1,0,14.0,20
+S082,Manufacturing,9,lab,1,0,10.0,10
+S082,Manufacturing,10,assignment,1,0,7.3,10
+S083,Thermodynamics,2,assignment,1,0,6.8,10
+S083,Thermodynamics,3,quiz,1,0,14.7,20
+S083,Thermodynamics,3,lab,1,0,10.0,10
+S083,Thermodynamics,4,assignment,1,1,8.0,10
+S083,Thermodynamics,6,assignment,1,0,8.6,10
+S083,Thermodynamics,6,quiz,1,0,14.4,20
+S083,Thermodynamics,6,lab,1,0,10.0,10
+S083,Thermodynamics,8,assignment,1,0,6.9,10
+S083,Thermodynamics,8,internal,1,0,16.1,30
+S083,Thermodynamics,9,quiz,1,0,13.7,20
+S083,Thermodynamics,9,lab,1,0,10.0,10
+S083,Thermodynamics,10,assignment,1,0,8.6,10
+S083,Fluid Mechanics,2,assignment,1,0,6.6,10
+S083,Fluid Mechanics,3,quiz,1,0,11.5,20
+S083,Fluid Mechanics,3,lab,1,0,10.0,10
+S083,Fluid Mechanics,4,assignment,1,0,7.1,10
+S083,Fluid Mechanics,6,assignment,1,1,6.9,10
+S083,Fluid Mechanics,6,quiz,1,0,13.1,20
+S083,Fluid Mechanics,6,lab,1,0,10.0,10
+S083,Fluid Mechanics,8,assignment,1,1,6.7,10
+S083,Fluid Mechanics,8,internal,1,0,18.4,30
+S083,Fluid Mechanics,9,quiz,1,0,13.6,20
+S083,Fluid Mechanics,9,lab,1,0,10.0,10
+S083,Fluid Mechanics,10,assignment,1,0,9.7,10
+S083,Machine Design,2,assignment,1,0,9.9,10
+S083,Machine Design,3,quiz,1,0,11.7,20
+S083,Machine Design,3,lab,1,0,10.0,10
+S083,Machine Design,4,assignment,1,0,7.5,10
+S083,Machine Design,6,assignment,1,0,9.2,10
+S083,Machine Design,6,quiz,1,0,13.0,20
+S083,Machine Design,6,lab,1,0,10.0,10
+S083,Machine Design,8,assignment,1,0,7.5,10
+S083,Machine Design,8,internal,1,0,19.4,30
+S083,Machine Design,9,quiz,1,0,12.0,20
+S083,Machine Design,9,lab,1,0,10.0,10
+S083,Machine Design,10,assignment,1,0,9.4,10
+S083,Manufacturing,2,assignment,0,0,0.0,10
+S083,Manufacturing,3,quiz,1,0,12.3,20
+S083,Manufacturing,3,lab,1,0,10.0,10
+S083,Manufacturing,4,assignment,1,0,8.7,10
+S083,Manufacturing,6,assignment,1,0,6.9,10
+S083,Manufacturing,6,quiz,1,0,13.3,20
+S083,Manufacturing,6,lab,1,0,10.0,10
+S083,Manufacturing,8,assignment,1,0,6.9,10
+S083,Manufacturing,8,internal,1,0,18.7,30
+S083,Manufacturing,9,quiz,1,0,13.3,20
+S083,Manufacturing,9,lab,1,0,10.0,10
+S083,Manufacturing,10,assignment,1,1,7.1,10
+S084,Signals,2,assignment,1,0,8.5,10
+S084,Signals,3,quiz,1,0,16.4,20
+S084,Signals,3,lab,1,0,10.0,10
+S084,Signals,4,assignment,1,0,7.8,10
+S084,Signals,6,assignment,1,0,7.4,10
+S084,Signals,6,quiz,1,0,17.5,20
+S084,Signals,6,lab,1,0,10.0,10
+S084,Signals,8,assignment,1,0,9.7,10
+S084,Signals,8,internal,1,0,24.6,30
+S084,Signals,9,quiz,1,0,16.3,20
+S084,Signals,9,lab,1,0,10.0,10
+S084,Signals,10,assignment,1,0,7.9,10
+S084,VLSI,2,assignment,1,0,9.0,10
+S084,VLSI,3,quiz,1,0,17.0,20
+S084,VLSI,3,lab,1,0,10.0,10
+S084,VLSI,4,assignment,0,0,0.0,10
+S084,VLSI,6,assignment,1,0,7.7,10
+S084,VLSI,6,quiz,1,0,15.9,20
+S084,VLSI,6,lab,1,0,10.0,10
+S084,VLSI,8,assignment,1,0,9.1,10
+S084,VLSI,8,internal,1,0,27.4,30
+S084,VLSI,9,quiz,1,0,16.7,20
+S084,VLSI,9,lab,1,0,10.0,10
+S084,VLSI,10,assignment,1,0,6.8,10
+S084,Microprocessors,2,assignment,1,0,7.4,10
+S084,Microprocessors,3,quiz,1,0,19.5,20
+S084,Microprocessors,3,lab,1,0,10.0,10
+S084,Microprocessors,4,assignment,1,0,9.6,10
+S084,Microprocessors,6,assignment,1,0,8.0,10
+S084,Microprocessors,6,quiz,1,0,17.3,20
+S084,Microprocessors,6,lab,1,0,10.0,10
+S084,Microprocessors,8,assignment,1,0,6.1,10
+S084,Microprocessors,8,internal,1,0,22.5,30
+S084,Microprocessors,9,quiz,1,0,18.8,20
+S084,Microprocessors,9,lab,1,0,10.0,10
+S084,Microprocessors,10,assignment,1,0,6.1,10
+S084,CN,2,assignment,1,0,7.8,10
+S084,CN,3,quiz,1,0,16.5,20
+S084,CN,3,lab,1,0,10.0,10
+S084,CN,4,assignment,1,0,8.4,10
+S084,CN,6,assignment,1,0,7.1,10
+S084,CN,6,quiz,1,0,17.4,20
+S084,CN,6,lab,1,0,10.0,10
+S084,CN,8,assignment,1,0,9.2,10
+S084,CN,8,internal,1,0,27.8,30
+S084,CN,9,quiz,1,0,16.5,20
+S084,CN,9,lab,1,0,10.0,10
+S084,CN,10,assignment,1,0,6.9,10
+S085,DSA,8,assignment,1,0,7.5,10
+S085,DSA,8,internal,1,0,27.1,30
+S085,DSA,9,quiz,1,0,19.2,20
+S085,DSA,9,lab,1,0,10.0,10
+S085,DSA,10,assignment,1,0,9.1,10
+S085,DBMS,8,assignment,1,0,6.9,10
+S085,DBMS,8,internal,1,0,26.6,30
+S085,DBMS,9,quiz,1,0,17.9,20
+S085,DBMS,9,lab,1,0,10.0,10
+S085,DBMS,10,assignment,1,0,9.8,10
+S085,OS,8,assignment,1,0,8.7,10
+S085,OS,8,internal,1,0,26.7,30
+S085,OS,9,quiz,1,0,18.2,20
+S085,OS,9,lab,1,0,10.0,10
+S085,OS,10,assignment,1,0,8.4,10
+S085,CN,8,assignment,1,0,8.7,10
+S085,CN,8,internal,1,0,28.2,30
+S085,CN,9,quiz,1,0,17.5,20
+S085,CN,9,lab,1,0,10.0,10
+S085,CN,10,assignment,1,0,9.8,10
+S086,Signals,2,assignment,1,0,7.1,10
+S086,Signals,3,quiz,1,0,14.8,20
+S086,Signals,3,lab,1,0,10.0,10
+S086,Signals,4,assignment,1,0,8.5,10
+S086,Signals,6,assignment,1,0,10.0,10
+S086,Signals,6,quiz,1,0,14.8,20
+S086,Signals,6,lab,1,0,10.0,10
+S086,Signals,8,assignment,1,0,7.2,10
+S086,Signals,8,internal,1,0,19.8,30
+S086,Signals,9,quiz,1,0,13.5,20
+S086,Signals,9,lab,1,0,10.0,10
+S086,Signals,10,assignment,1,0,7.8,10
+S086,VLSI,2,assignment,1,0,7.0,10
+S086,VLSI,3,quiz,1,0,14.8,20
+S086,VLSI,3,lab,1,0,10.0,10
+S086,VLSI,4,assignment,1,0,9.7,10
+S086,VLSI,6,assignment,1,0,6.7,10
+S086,VLSI,6,quiz,1,0,13.3,20
+S086,VLSI,6,lab,1,0,10.0,10
+S086,VLSI,8,assignment,1,0,7.5,10
+S086,VLSI,8,internal,1,0,19.0,30
+S086,VLSI,9,quiz,1,0,14.1,20
+S086,VLSI,9,lab,1,0,10.0,10
+S086,VLSI,10,assignment,1,0,9.9,10
+S086,Microprocessors,2,assignment,1,0,7.8,10
+S086,Microprocessors,3,quiz,1,0,12.1,20
+S086,Microprocessors,3,lab,1,0,10.0,10
+S086,Microprocessors,4,assignment,1,0,7.9,10
+S086,Microprocessors,6,assignment,1,0,8.6,10
+S086,Microprocessors,6,quiz,1,0,13.8,20
+S086,Microprocessors,6,lab,1,0,10.0,10
+S086,Microprocessors,8,assignment,0,0,0.0,10
+S086,Microprocessors,8,internal,1,0,21.9,30
+S086,Microprocessors,9,quiz,1,0,14.6,20
+S086,Microprocessors,9,lab,1,0,10.0,10
+S086,Microprocessors,10,assignment,1,0,8.3,10
+S086,CN,2,assignment,1,0,9.6,10
+S086,CN,3,quiz,1,0,14.3,20
+S086,CN,3,lab,1,0,10.0,10
+S086,CN,4,assignment,1,0,6.2,10
+S086,CN,6,assignment,1,0,6.0,10
+S086,CN,6,quiz,1,0,14.5,20
+S086,CN,6,lab,1,0,10.0,10
+S086,CN,8,assignment,1,0,6.8,10
+S086,CN,8,internal,1,0,19.2,30
+S086,CN,9,quiz,1,0,15.5,20
+S086,CN,9,lab,1,0,10.0,10
+S086,CN,10,assignment,1,0,7.6,10
+S087,DSA,2,assignment,1,0,7.3,10
+S087,DSA,3,quiz,1,0,16.7,20
+S087,DSA,3,lab,1,0,10.0,10
+S087,DSA,4,assignment,1,0,6.8,10
+S087,DSA,6,assignment,1,0,6.7,10
+S087,DSA,6,quiz,1,0,18.7,20
+S087,DSA,6,lab,1,0,10.0,10
+S087,DSA,8,assignment,1,0,9.3,10
+S087,DSA,8,internal,1,0,27.3,30
+S087,DSA,9,quiz,1,0,17.2,20
+S087,DSA,9,lab,1,0,10.0,10
+S087,DSA,10,assignment,1,0,8.0,10
+S087,DBMS,2,assignment,1,0,7.2,10
+S087,DBMS,3,quiz,1,0,16.5,20
+S087,DBMS,3,lab,1,0,10.0,10
+S087,DBMS,4,assignment,1,0,6.7,10
+S087,DBMS,6,assignment,1,0,6.5,10
+S087,DBMS,6,quiz,1,0,19.8,20
+S087,DBMS,6,lab,1,0,10.0,10
+S087,DBMS,8,assignment,1,0,7.4,10
+S087,DBMS,8,internal,1,0,28.0,30
+S087,DBMS,9,quiz,1,0,19.1,20
+S087,DBMS,9,lab,1,0,10.0,10
+S087,DBMS,10,assignment,0,0,0.0,10
+S087,OS,2,assignment,1,0,8.3,10
+S087,OS,3,quiz,1,0,18.6,20
+S087,OS,3,lab,1,0,10.0,10
+S087,OS,4,assignment,1,0,7.6,10
+S087,OS,6,assignment,1,0,7.3,10
+S087,OS,6,quiz,1,0,18.1,20
+S087,OS,6,lab,1,0,10.0,10
+S087,OS,8,assignment,1,0,9.2,10
+S087,OS,8,internal,1,0,27.0,30
+S087,OS,9,quiz,1,0,16.9,20
+S087,OS,9,lab,1,0,10.0,10
+S087,OS,10,assignment,1,0,9.9,10
+S087,CN,2,assignment,1,0,6.9,10
+S087,CN,3,quiz,1,0,18.0,20
+S087,CN,3,lab,1,0,10.0,10
+S087,CN,4,assignment,1,0,9.0,10
+S087,CN,6,assignment,1,0,6.1,10
+S087,CN,6,quiz,1,0,17.1,20
+S087,CN,6,lab,1,0,10.0,10
+S087,CN,8,assignment,0,0,0.0,10
+S087,CN,8,internal,1,0,24.1,30
+S087,CN,9,quiz,1,0,18.4,20
+S087,CN,9,lab,1,0,10.0,10
+S087,CN,10,assignment,1,0,9.9,10
+S088,DSA,2,assignment,1,0,7.4,10
+S088,DSA,3,quiz,1,0,14.3,20
+S088,DSA,3,lab,0,0,0.0,10
+S088,DSA,4,assignment,1,0,6.9,10
+S088,DSA,6,assignment,1,0,8.5,10
+S088,DSA,6,quiz,1,0,16.6,20
+S088,DSA,6,lab,1,0,10.0,10
+S088,DSA,8,assignment,1,0,7.0,10
+S088,DSA,8,internal,1,0,19.3,30
+S088,DSA,9,quiz,1,0,15.8,20
+S088,DSA,9,lab,1,0,10.0,10
+S088,DSA,10,assignment,1,0,9.3,10
+S088,DBMS,2,assignment,0,0,0.0,10
+S088,DBMS,3,quiz,1,0,14.7,20
+S088,DBMS,3,lab,1,0,10.0,10
+S088,DBMS,4,assignment,1,0,7.4,10
+S088,DBMS,6,assignment,1,0,7.5,10
+S088,DBMS,6,quiz,1,0,16.1,20
+S088,DBMS,6,lab,0,0,0.0,10
+S088,DBMS,8,assignment,1,0,9.2,10
+S088,DBMS,8,internal,1,0,20.5,30
+S088,DBMS,9,quiz,1,0,14.1,20
+S088,DBMS,9,lab,0,0,0.0,10
+S088,DBMS,10,assignment,1,0,6.3,10
+S088,OS,2,assignment,1,0,7.9,10
+S088,OS,3,quiz,1,0,16.0,20
+S088,OS,3,lab,0,0,0.0,10
+S088,OS,4,assignment,1,0,6.9,10
+S088,OS,6,assignment,1,0,7.5,10
+S088,OS,6,quiz,1,0,14.7,20
+S088,OS,6,lab,0,0,0.0,10
+S088,OS,8,assignment,1,0,9.2,10
+S088,OS,8,internal,1,0,21.5,30
+S088,OS,9,quiz,1,0,15.9,20
+S088,OS,9,lab,1,0,10.0,10
+S088,OS,10,assignment,1,0,7.8,10
+S088,CN,2,assignment,1,1,7.2,10
+S088,CN,3,quiz,1,0,15.0,20
+S088,CN,3,lab,0,0,0.0,10
+S088,CN,4,assignment,1,0,8.1,10
+S088,CN,6,assignment,1,0,6.1,10
+S088,CN,6,quiz,1,0,15.2,20
+S088,CN,6,lab,0,0,0.0,10
+S088,CN,8,assignment,1,0,7.9,10
+S088,CN,8,internal,1,0,20.4,30
+S088,CN,9,quiz,1,0,14.4,20
+S088,CN,9,lab,0,0,0.0,10
+S088,CN,10,assignment,1,0,8.6,10
+S089,Thermodynamics,2,assignment,1,0,6.3,10
+S089,Thermodynamics,3,quiz,1,0,15.6,20
+S089,Thermodynamics,3,lab,1,0,10.0,10
+S089,Thermodynamics,4,assignment,1,0,8.5,10
+S089,Thermodynamics,6,assignment,1,0,9.8,10
+S089,Thermodynamics,6,quiz,1,0,16.4,20
+S089,Thermodynamics,6,lab,1,0,10.0,10
+S089,Thermodynamics,8,assignment,1,0,8.6,10
+S089,Thermodynamics,8,internal,1,0,24.5,30
+S089,Thermodynamics,9,quiz,1,0,15.9,20
+S089,Thermodynamics,9,lab,1,0,10.0,10
+S089,Thermodynamics,10,assignment,1,0,8.2,10
+S089,Fluid Mechanics,2,assignment,1,0,7.6,10
+S089,Fluid Mechanics,3,quiz,1,0,17.0,20
+S089,Fluid Mechanics,3,lab,0,0,0.0,10
+S089,Fluid Mechanics,4,assignment,1,0,8.4,10
+S089,Fluid Mechanics,6,assignment,0,0,0.0,10
+S089,Fluid Mechanics,6,quiz,1,0,17.0,20
+S089,Fluid Mechanics,6,lab,1,0,10.0,10
+S089,Fluid Mechanics,8,assignment,1,0,7.5,10
+S089,Fluid Mechanics,8,internal,1,0,24.2,30
+S089,Fluid Mechanics,9,quiz,1,0,16.3,20
+S089,Fluid Mechanics,9,lab,1,0,10.0,10
+S089,Fluid Mechanics,10,assignment,1,0,7.4,10
+S089,Machine Design,2,assignment,1,0,7.7,10
+S089,Machine Design,3,quiz,1,0,17.7,20
+S089,Machine Design,3,lab,1,0,10.0,10
+S089,Machine Design,4,assignment,1,1,6.3,10
+S089,Machine Design,6,assignment,1,0,7.6,10
+S089,Machine Design,6,quiz,1,0,17.9,20
+S089,Machine Design,6,lab,1,0,10.0,10
+S089,Machine Design,8,assignment,1,0,6.7,10
+S089,Machine Design,8,internal,1,0,25.3,30
+S089,Machine Design,9,quiz,1,0,16.2,20
+S089,Machine Design,9,lab,1,0,10.0,10
+S089,Machine Design,10,assignment,1,0,6.2,10
+S089,Manufacturing,2,assignment,1,0,7.7,10
+S089,Manufacturing,3,quiz,1,0,15.1,20
+S089,Manufacturing,3,lab,0,0,0.0,10
+S089,Manufacturing,4,assignment,1,0,8.0,10
+S089,Manufacturing,6,assignment,1,0,8.9,10
+S089,Manufacturing,6,quiz,1,0,16.9,20
+S089,Manufacturing,6,lab,1,0,10.0,10
+S089,Manufacturing,8,assignment,1,0,9.8,10
+S089,Manufacturing,8,internal,1,0,25.4,30
+S089,Manufacturing,9,quiz,1,0,16.3,20
+S089,Manufacturing,9,lab,1,0,10.0,10
+S089,Manufacturing,10,assignment,1,0,9.7,10
+S090,Signals,2,assignment,1,0,7.6,10
+S090,Signals,3,quiz,1,0,20.0,20
+S090,Signals,3,lab,1,0,10.0,10
+S090,Signals,4,assignment,1,0,8.7,10
+S090,Signals,6,assignment,0,0,0.0,10
+S090,Signals,6,quiz,1,0,20.0,20
+S090,Signals,6,lab,1,0,10.0,10
+S090,Signals,8,assignment,1,0,7.7,10
+S090,Signals,8,internal,1,0,17.7,30
+S090,Signals,9,quiz,1,0,15.1,20
+S090,Signals,9,lab,1,0,10.0,10
+S090,Signals,10,assignment,1,0,9.3,10
+S090,VLSI,2,assignment,1,0,8.2,10
+S090,VLSI,3,quiz,1,0,15.8,20
+S090,VLSI,3,lab,1,0,10.0,10
+S090,VLSI,4,assignment,1,0,7.5,10
+S090,VLSI,6,assignment,1,0,9.7,10
+S090,VLSI,6,quiz,1,0,17.2,20
+S090,VLSI,6,lab,1,0,10.0,10
+S090,VLSI,8,assignment,1,0,7.0,10
+S090,VLSI,8,internal,1,0,16.5,30
+S090,VLSI,9,quiz,1,0,9.7,20
+S090,VLSI,9,lab,1,0,10.0,10
+S090,VLSI,10,assignment,1,0,7.2,10
+S090,Microprocessors,2,assignment,1,0,8.3,10
+S090,Microprocessors,3,quiz,1,0,20.0,20
+S090,Microprocessors,3,lab,1,0,10.0,10
+S090,Microprocessors,4,assignment,1,1,7.1,10
+S090,Microprocessors,6,assignment,1,0,6.0,10
+S090,Microprocessors,6,quiz,1,0,20.0,20
+S090,Microprocessors,6,lab,1,0,10.0,10
+S090,Microprocessors,8,assignment,1,0,9.9,10
+S090,Microprocessors,8,internal,1,0,16.4,30
+S090,Microprocessors,9,quiz,1,0,13.3,20
+S090,Microprocessors,9,lab,1,0,10.0,10
+S090,Microprocessors,10,assignment,1,0,7.4,10
+S090,CN,2,assignment,1,0,8.7,10
+S090,CN,3,quiz,1,0,20.0,20
+S090,CN,3,lab,1,0,10.0,10
+S090,CN,4,assignment,1,0,7.1,10
+S090,CN,6,assignment,1,0,10.0,10
+S090,CN,6,quiz,1,0,20.0,20
+S090,CN,6,lab,1,0,10.0,10
+S090,CN,8,assignment,0,0,0.0,10
+S090,CN,8,internal,1,0,16.7,30
+S090,CN,9,quiz,1,0,12.7,20
+S090,CN,9,lab,1,0,10.0,10
+S090,CN,10,assignment,1,0,8.8,10
+S091,DSA,2,assignment,1,1,8.5,10
+S091,DSA,3,quiz,1,0,12.4,20
+S091,DSA,3,lab,0,0,0.0,10
+S091,DSA,4,assignment,1,0,8.2,10
+S091,DSA,6,assignment,1,0,7.7,10
+S091,DSA,6,quiz,1,0,12.1,20
+S091,DSA,6,lab,0,0,0.0,10
+S091,DSA,8,assignment,0,0,0.0,10
+S091,DSA,8,internal,1,0,14.5,30
+S091,DSA,9,quiz,1,0,6.4,20
+S091,DSA,9,lab,1,0,10.0,10
+S091,DSA,10,assignment,0,0,0.0,10
+S091,DBMS,2,assignment,1,0,6.4,10
+S091,DBMS,3,quiz,1,0,12.0,20
+S091,DBMS,3,lab,1,0,10.0,10
+S091,DBMS,4,assignment,1,0,6.9,10
+S091,DBMS,6,assignment,1,1,6.1,10
+S091,DBMS,6,quiz,1,0,13.5,20
+S091,DBMS,6,lab,0,0,0.0,10
+S091,DBMS,8,assignment,0,0,0.0,10
+S091,DBMS,8,internal,1,0,11.7,30
+S091,DBMS,9,quiz,1,0,3.9,20
+S091,DBMS,9,lab,0,0,0.0,10
+S091,DBMS,10,assignment,0,0,0.0,10
+S091,OS,2,assignment,1,1,6.2,10
+S091,OS,3,quiz,1,0,13.2,20
+S091,OS,3,lab,0,0,0.0,10
+S091,OS,4,assignment,1,0,7.6,10
+S091,OS,6,assignment,1,0,6.1,10
+S091,OS,6,quiz,1,0,12.6,20
+S091,OS,6,lab,0,0,0.0,10
+S091,OS,8,assignment,0,0,0.0,10
+S091,OS,8,internal,1,0,11.2,30
+S091,OS,9,quiz,1,0,6.4,20
+S091,OS,9,lab,0,0,0.0,10
+S091,OS,10,assignment,0,0,0.0,10
+S091,CN,2,assignment,1,0,9.9,10
+S091,CN,3,quiz,1,0,11.4,20
+S091,CN,3,lab,0,0,0.0,10
+S091,CN,4,assignment,1,0,8.8,10
+S091,CN,6,assignment,1,0,7.1,10
+S091,CN,6,quiz,1,0,13.5,20
+S091,CN,6,lab,1,0,10.0,10
+S091,CN,8,assignment,0,0,0.0,10
+S091,CN,8,internal,1,0,11.3,30
+S091,CN,9,quiz,1,0,4.7,20
+S091,CN,9,lab,0,0,0.0,10
+S091,CN,10,assignment,0,0,0.0,10
+S092,Thermodynamics,2,assignment,1,0,9.7,10
+S092,Thermodynamics,3,quiz,1,0,17.1,20
+S092,Thermodynamics,3,lab,1,0,10.0,10
+S092,Thermodynamics,4,assignment,0,0,0.0,10
+S092,Thermodynamics,6,assignment,1,0,7.3,10
+S092,Thermodynamics,6,quiz,1,0,16.3,20
+S092,Thermodynamics,6,lab,0,0,0.0,10
+S092,Thermodynamics,8,assignment,1,0,9.5,10
+S092,Thermodynamics,8,internal,1,0,21.5,30
+S092,Thermodynamics,9,quiz,1,0,16.9,20
+S092,Thermodynamics,9,lab,1,0,10.0,10
+S092,Thermodynamics,10,assignment,1,0,7.3,10
+S092,Fluid Mechanics,2,assignment,0,0,0.0,10
+S092,Fluid Mechanics,3,quiz,1,0,17.9,20
+S092,Fluid Mechanics,3,lab,1,0,10.0,10
+S092,Fluid Mechanics,4,assignment,1,0,6.6,10
+S092,Fluid Mechanics,6,assignment,1,0,8.3,10
+S092,Fluid Mechanics,6,quiz,1,0,14.9,20
+S092,Fluid Mechanics,6,lab,1,0,10.0,10
+S092,Fluid Mechanics,8,assignment,1,0,9.2,10
+S092,Fluid Mechanics,8,internal,1,0,24.9,30
+S092,Fluid Mechanics,9,quiz,1,0,17.7,20
+S092,Fluid Mechanics,9,lab,1,0,10.0,10
+S092,Fluid Mechanics,10,assignment,1,0,6.6,10
+S092,Machine Design,2,assignment,1,0,7.1,10
+S092,Machine Design,3,quiz,1,0,16.1,20
+S092,Machine Design,3,lab,0,0,0.0,10
+S092,Machine Design,4,assignment,1,0,8.7,10
+S092,Machine Design,6,assignment,1,0,6.2,10
+S092,Machine Design,6,quiz,1,0,15.5,20
+S092,Machine Design,6,lab,1,0,10.0,10
+S092,Machine Design,8,assignment,1,0,6.1,10
+S092,Machine Design,8,internal,1,0,28.2,30
+S092,Machine Design,9,quiz,1,0,16.4,20
+S092,Machine Design,9,lab,1,0,10.0,10
+S092,Machine Design,10,assignment,1,0,6.8,10
+S092,Manufacturing,2,assignment,1,0,8.6,10
+S092,Manufacturing,3,quiz,1,0,17.8,20
+S092,Manufacturing,3,lab,1,0,10.0,10
+S092,Manufacturing,4,assignment,1,0,9.6,10
+S092,Manufacturing,6,assignment,1,0,7.2,10
+S092,Manufacturing,6,quiz,1,0,16.9,20
+S092,Manufacturing,6,lab,1,0,10.0,10
+S092,Manufacturing,8,assignment,1,0,6.9,10
+S092,Manufacturing,8,internal,1,0,23.6,30
+S092,Manufacturing,9,quiz,1,0,16.7,20
+S092,Manufacturing,9,lab,1,0,10.0,10
+S092,Manufacturing,10,assignment,0,0,0.0,10
+S093,Signals,2,assignment,1,0,9.3,10
+S093,Signals,3,quiz,1,0,15.2,20
+S093,Signals,3,lab,1,0,10.0,10
+S093,Signals,4,assignment,1,0,9.0,10
+S093,Signals,6,assignment,1,0,7.4,10
+S093,Signals,6,quiz,1,0,16.0,20
+S093,Signals,6,lab,1,0,10.0,10
+S093,Signals,8,assignment,1,0,8.7,10
+S093,Signals,8,internal,1,0,23.9,30
+S093,Signals,9,quiz,1,0,16.1,20
+S093,Signals,9,lab,1,0,10.0,10
+S093,Signals,10,assignment,1,0,10.0,10
+S093,VLSI,2,assignment,1,0,6.6,10
+S093,VLSI,3,quiz,1,0,16.9,20
+S093,VLSI,3,lab,0,0,0.0,10
+S093,VLSI,4,assignment,1,0,8.3,10
+S093,VLSI,6,assignment,1,0,9.5,10
+S093,VLSI,6,quiz,1,0,17.4,20
+S093,VLSI,6,lab,1,0,10.0,10
+S093,VLSI,8,assignment,1,0,7.2,10
+S093,VLSI,8,internal,1,0,27.9,30
+S093,VLSI,9,quiz,1,0,15.7,20
+S093,VLSI,9,lab,1,0,10.0,10
+S093,VLSI,10,assignment,1,0,7.6,10
+S093,Microprocessors,2,assignment,1,0,7.7,10
+S093,Microprocessors,3,quiz,1,0,17.0,20
+S093,Microprocessors,3,lab,1,0,10.0,10
+S093,Microprocessors,4,assignment,1,0,9.4,10
+S093,Microprocessors,6,assignment,1,0,6.8,10
+S093,Microprocessors,6,quiz,1,0,14.4,20
+S093,Microprocessors,6,lab,1,0,10.0,10
+S093,Microprocessors,8,assignment,1,0,9.7,10
+S093,Microprocessors,8,internal,1,0,25.9,30
+S093,Microprocessors,9,quiz,1,0,16.9,20
+S093,Microprocessors,9,lab,1,0,10.0,10
+S093,Microprocessors,10,assignment,1,0,8.2,10
+S093,CN,2,assignment,1,1,9.1,10
+S093,CN,3,quiz,1,0,17.0,20
+S093,CN,3,lab,1,0,10.0,10
+S093,CN,4,assignment,1,0,7.0,10
+S093,CN,6,assignment,1,0,9.5,10
+S093,CN,6,quiz,1,0,15.6,20
+S093,CN,6,lab,1,0,10.0,10
+S093,CN,8,assignment,1,0,6.4,10
+S093,CN,8,internal,1,0,25.8,30
+S093,CN,9,quiz,1,0,16.8,20
+S093,CN,9,lab,1,0,10.0,10
+S093,CN,10,assignment,1,0,7.3,10
+S094,Thermodynamics,2,assignment,1,0,8.7,10
+S094,Thermodynamics,3,quiz,1,0,14.1,20
+S094,Thermodynamics,3,lab,1,0,10.0,10
+S094,Thermodynamics,4,assignment,1,0,7.1,10
+S094,Thermodynamics,6,assignment,1,0,9.1,10
+S094,Thermodynamics,6,quiz,1,0,17.7,20
+S094,Thermodynamics,6,lab,1,0,10.0,10
+S094,Thermodynamics,8,assignment,1,0,6.9,10
+S094,Thermodynamics,8,internal,1,0,22.2,30
+S094,Thermodynamics,9,quiz,1,0,16.6,20
+S094,Thermodynamics,9,lab,1,0,10.0,10
+S094,Thermodynamics,10,assignment,1,0,8.5,10
+S094,Fluid Mechanics,2,assignment,1,0,9.0,10
+S094,Fluid Mechanics,3,quiz,1,0,16.1,20
+S094,Fluid Mechanics,3,lab,1,0,10.0,10
+S094,Fluid Mechanics,4,assignment,1,0,9.4,10
+S094,Fluid Mechanics,6,assignment,1,1,6.2,10
+S094,Fluid Mechanics,6,quiz,1,0,14.9,20
+S094,Fluid Mechanics,6,lab,1,0,10.0,10
+S094,Fluid Mechanics,8,assignment,1,0,8.9,10
+S094,Fluid Mechanics,8,internal,1,0,23.4,30
+S094,Fluid Mechanics,9,quiz,1,0,13.7,20
+S094,Fluid Mechanics,9,lab,1,0,10.0,10
+S094,Fluid Mechanics,10,assignment,1,0,9.7,10
+S094,Machine Design,2,assignment,1,1,7.3,10
+S094,Machine Design,3,quiz,1,0,15.5,20
+S094,Machine Design,3,lab,1,0,10.0,10
+S094,Machine Design,4,assignment,1,0,6.3,10
+S094,Machine Design,6,assignment,1,0,7.0,10
+S094,Machine Design,6,quiz,1,0,15.8,20
+S094,Machine Design,6,lab,1,0,10.0,10
+S094,Machine Design,8,assignment,1,1,6.1,10
+S094,Machine Design,8,internal,1,0,22.2,30
+S094,Machine Design,9,quiz,1,0,17.8,20
+S094,Machine Design,9,lab,1,0,10.0,10
+S094,Machine Design,10,assignment,1,0,8.2,10
+S094,Manufacturing,2,assignment,1,0,6.7,10
+S094,Manufacturing,3,quiz,1,0,16.9,20
+S094,Manufacturing,3,lab,1,0,10.0,10
+S094,Manufacturing,4,assignment,1,0,9.9,10
+S094,Manufacturing,6,assignment,1,0,6.2,10
+S094,Manufacturing,6,quiz,1,0,14.6,20
+S094,Manufacturing,6,lab,1,0,10.0,10
+S094,Manufacturing,8,assignment,1,0,9.6,10
+S094,Manufacturing,8,internal,1,0,26.2,30
+S094,Manufacturing,9,quiz,1,0,17.8,20
+S094,Manufacturing,9,lab,1,0,10.0,10
+S094,Manufacturing,10,assignment,1,0,8.0,10
+S095,DSA,2,assignment,1,0,7.4,10
+S095,DSA,3,quiz,1,0,15.7,20
+S095,DSA,3,lab,1,0,10.0,10
+S095,DSA,4,assignment,1,0,6.6,10
+S095,DSA,6,assignment,1,0,8.9,10
+S095,DSA,6,quiz,1,0,16.6,20
+S095,DSA,6,lab,1,0,10.0,10
+S095,DSA,8,assignment,1,0,7.2,10
+S095,DSA,8,internal,1,0,26.6,30
+S095,DSA,9,quiz,1,0,16.1,20
+S095,DSA,9,lab,0,0,0.0,10
+S095,DSA,10,assignment,1,0,9.6,10
+S095,DBMS,2,assignment,1,0,9.2,10
+S095,DBMS,3,quiz,1,0,17.0,20
+S095,DBMS,3,lab,1,0,10.0,10
+S095,DBMS,4,assignment,1,0,9.8,10
+S095,DBMS,6,assignment,1,0,7.2,10
+S095,DBMS,6,quiz,1,0,17.0,20
+S095,DBMS,6,lab,1,0,10.0,10
+S095,DBMS,8,assignment,1,0,6.0,10
+S095,DBMS,8,internal,1,0,22.4,30
+S095,DBMS,9,quiz,1,0,15.1,20
+S095,DBMS,9,lab,1,0,10.0,10
+S095,DBMS,10,assignment,1,0,8.6,10
+S095,OS,2,assignment,1,0,8.5,10
+S095,OS,3,quiz,1,0,15.6,20
+S095,OS,3,lab,1,0,10.0,10
+S095,OS,4,assignment,1,0,8.9,10
+S095,OS,6,assignment,1,0,7.3,10
+S095,OS,6,quiz,1,0,15.9,20
+S095,OS,6,lab,1,0,10.0,10
+S095,OS,8,assignment,1,0,8.7,10
+S095,OS,8,internal,1,0,20.8,30
+S095,OS,9,quiz,1,0,16.6,20
+S095,OS,9,lab,1,0,10.0,10
+S095,OS,10,assignment,1,0,6.5,10
+S095,CN,2,assignment,1,1,6.4,10
+S095,CN,3,quiz,1,0,15.1,20
+S095,CN,3,lab,1,0,10.0,10
+S095,CN,4,assignment,1,0,7.6,10
+S095,CN,6,assignment,0,0,0.0,10
+S095,CN,6,quiz,1,0,16.1,20
+S095,CN,6,lab,1,0,10.0,10
+S095,CN,8,assignment,1,0,8.9,10
+S095,CN,8,internal,1,0,23.2,30
+S095,CN,9,quiz,1,0,16.1,20
+S095,CN,9,lab,1,0,10.0,10
+S095,CN,10,assignment,1,1,6.0,10
+S096,DSA,2,assignment,1,0,6.1,10
+S096,DSA,3,quiz,1,0,14.8,20
+S096,DSA,3,lab,1,0,10.0,10
+S096,DSA,4,assignment,1,0,9.8,10
+S096,DSA,6,assignment,1,0,8.3,10
+S096,DSA,6,quiz,1,0,13.8,20
+S096,DSA,6,lab,1,0,10.0,10
+S096,DSA,8,assignment,1,0,8.1,10
+S096,DSA,8,internal,1,0,20.6,30
+S096,DSA,9,quiz,1,0,12.8,20
+S096,DSA,9,lab,1,0,10.0,10
+S096,DSA,10,assignment,1,0,7.5,10
+S096,DBMS,2,assignment,1,0,8.4,10
+S096,DBMS,3,quiz,1,0,12.2,20
+S096,DBMS,3,lab,1,0,10.0,10
+S096,DBMS,4,assignment,1,1,6.4,10
+S096,DBMS,6,assignment,1,0,7.3,10
+S096,DBMS,6,quiz,1,0,13.0,20
+S096,DBMS,6,lab,0,0,0.0,10
+S096,DBMS,8,assignment,1,0,6.4,10
+S096,DBMS,8,internal,1,0,22.6,30
+S096,DBMS,9,quiz,1,0,11.1,20
+S096,DBMS,9,lab,1,0,10.0,10
+S096,DBMS,10,assignment,1,0,9.5,10
+S096,OS,2,assignment,1,0,10.0,10
+S096,OS,3,quiz,1,0,14.9,20
+S096,OS,3,lab,1,0,10.0,10
+S096,OS,4,assignment,1,0,7.3,10
+S096,OS,6,assignment,0,0,0.0,10
+S096,OS,6,quiz,1,0,14.0,20
+S096,OS,6,lab,1,0,10.0,10
+S096,OS,8,assignment,1,0,7.2,10
+S096,OS,8,internal,1,0,23.0,30
+S096,OS,9,quiz,1,0,12.7,20
+S096,OS,9,lab,1,0,10.0,10
+S096,OS,10,assignment,1,0,8.7,10
+S096,CN,2,assignment,1,1,7.3,10
+S096,CN,3,quiz,1,0,14.0,20
+S096,CN,3,lab,1,0,10.0,10
+S096,CN,4,assignment,1,0,6.5,10
+S096,CN,6,assignment,0,0,0.0,10
+S096,CN,6,quiz,1,0,12.7,20
+S096,CN,6,lab,1,0,10.0,10
+S096,CN,8,assignment,1,0,8.3,10
+S096,CN,8,internal,1,0,22.1,30
+S096,CN,9,quiz,1,0,14.7,20
+S096,CN,9,lab,1,0,10.0,10
+S096,CN,10,assignment,1,0,9.0,10
+S097,Signals,8,assignment,1,1,8.5,10
+S097,Signals,8,internal,1,0,24.3,30
+S097,Signals,9,quiz,1,0,14.9,20
+S097,Signals,9,lab,1,0,10.0,10
+S097,Signals,10,assignment,1,0,8.5,10
+S097,VLSI,8,assignment,1,0,9.4,10
+S097,VLSI,8,internal,1,0,24.6,30
+S097,VLSI,9,quiz,1,0,16.4,20
+S097,VLSI,9,lab,1,0,10.0,10
+S097,VLSI,10,assignment,1,0,9.9,10
+S097,Microprocessors,8,assignment,1,0,6.4,10
+S097,Microprocessors,8,internal,1,0,28.8,30
+S097,Microprocessors,9,quiz,1,0,16.0,20
+S097,Microprocessors,9,lab,1,0,10.0,10
+S097,Microprocessors,10,assignment,1,0,8.2,10
+S097,CN,8,assignment,1,0,6.3,10
+S097,CN,8,internal,1,0,26.8,30
+S097,CN,9,quiz,1,0,19.0,20
+S097,CN,9,lab,1,0,10.0,10
+S097,CN,10,assignment,1,0,6.9,10
+S098,Thermodynamics,2,assignment,1,0,8.0,10
+S098,Thermodynamics,3,quiz,1,0,11.2,20
+S098,Thermodynamics,3,lab,1,0,10.0,10
+S098,Thermodynamics,4,assignment,1,0,7.2,10
+S098,Thermodynamics,6,assignment,1,0,8.5,10
+S098,Thermodynamics,6,quiz,1,0,13.1,20
+S098,Thermodynamics,6,lab,1,0,10.0,10
+S098,Thermodynamics,8,assignment,1,0,9.6,10
+S098,Thermodynamics,8,internal,1,0,18.9,30
+S098,Thermodynamics,9,quiz,1,0,13.6,20
+S098,Thermodynamics,9,lab,1,0,10.0,10
+S098,Thermodynamics,10,assignment,1,0,8.9,10
+S098,Fluid Mechanics,2,assignment,1,0,7.5,10
+S098,Fluid Mechanics,3,quiz,1,0,11.7,20
+S098,Fluid Mechanics,3,lab,1,0,10.0,10
+S098,Fluid Mechanics,4,assignment,1,0,6.8,10
+S098,Fluid Mechanics,6,assignment,1,0,8.8,10
+S098,Fluid Mechanics,6,quiz,1,0,14.4,20
+S098,Fluid Mechanics,6,lab,1,0,10.0,10
+S098,Fluid Mechanics,8,assignment,1,0,8.2,10
+S098,Fluid Mechanics,8,internal,1,0,19.5,30
+S098,Fluid Mechanics,9,quiz,1,0,12.0,20
+S098,Fluid Mechanics,9,lab,1,0,10.0,10
+S098,Fluid Mechanics,10,assignment,1,0,6.1,10
+S098,Machine Design,2,assignment,1,0,7.3,10
+S098,Machine Design,3,quiz,1,0,11.2,20
+S098,Machine Design,3,lab,1,0,10.0,10
+S098,Machine Design,4,assignment,1,0,8.7,10
+S098,Machine Design,6,assignment,1,0,7.6,10
+S098,Machine Design,6,quiz,1,0,13.5,20
+S098,Machine Design,6,lab,1,0,10.0,10
+S098,Machine Design,8,assignment,1,0,9.0,10
+S098,Machine Design,8,internal,1,0,15.0,30
+S098,Machine Design,9,quiz,1,0,11.1,20
+S098,Machine Design,9,lab,1,0,10.0,10
+S098,Machine Design,10,assignment,1,0,9.7,10
+S098,Manufacturing,2,assignment,1,0,7.0,10
+S098,Manufacturing,3,quiz,1,0,12.5,20
+S098,Manufacturing,3,lab,1,0,10.0,10
+S098,Manufacturing,4,assignment,1,0,9.9,10
+S098,Manufacturing,6,assignment,1,0,7.5,10
+S098,Manufacturing,6,quiz,1,0,11.3,20
+S098,Manufacturing,6,lab,1,0,10.0,10
+S098,Manufacturing,8,assignment,1,1,6.2,10
+S098,Manufacturing,8,internal,1,0,18.5,30
+S098,Manufacturing,9,quiz,1,0,10.1,20
+S098,Manufacturing,9,lab,1,0,10.0,10
+S098,Manufacturing,10,assignment,1,0,6.6,10
+S099,Thermodynamics,2,assignment,1,0,7.4,10
+S099,Thermodynamics,3,quiz,1,0,14.0,20
+S099,Thermodynamics,3,lab,1,0,10.0,10
+S099,Thermodynamics,4,assignment,1,0,9.5,10
+S099,Thermodynamics,6,assignment,1,0,7.7,10
+S099,Thermodynamics,6,quiz,1,0,14.7,20
+S099,Thermodynamics,6,lab,1,0,10.0,10
+S099,Thermodynamics,8,assignment,1,0,7.5,10
+S099,Thermodynamics,8,internal,1,0,21.3,30
+S099,Thermodynamics,9,quiz,1,0,16.8,20
+S099,Thermodynamics,9,lab,1,0,10.0,10
+S099,Thermodynamics,10,assignment,1,0,8.6,10
+S099,Fluid Mechanics,2,assignment,1,0,6.2,10
+S099,Fluid Mechanics,3,quiz,1,0,15.3,20
+S099,Fluid Mechanics,3,lab,0,0,0.0,10
+S099,Fluid Mechanics,4,assignment,1,0,6.6,10
+S099,Fluid Mechanics,6,assignment,1,0,7.9,10
+S099,Fluid Mechanics,6,quiz,1,0,15.0,20
+S099,Fluid Mechanics,6,lab,1,0,10.0,10
+S099,Fluid Mechanics,8,assignment,1,0,8.4,10
+S099,Fluid Mechanics,8,internal,1,0,19.6,30
+S099,Fluid Mechanics,9,quiz,1,0,16.4,20
+S099,Fluid Mechanics,9,lab,0,0,0.0,10
+S099,Fluid Mechanics,10,assignment,0,0,0.0,10
+S099,Machine Design,2,assignment,1,0,7.4,10
+S099,Machine Design,3,quiz,1,0,14.6,20
+S099,Machine Design,3,lab,1,0,10.0,10
+S099,Machine Design,4,assignment,1,0,6.7,10
+S099,Machine Design,6,assignment,1,0,8.9,10
+S099,Machine Design,6,quiz,1,0,13.9,20
+S099,Machine Design,6,lab,1,0,10.0,10
+S099,Machine Design,8,assignment,1,0,6.8,10
+S099,Machine Design,8,internal,1,0,22.5,30
+S099,Machine Design,9,quiz,1,0,14.2,20
+S099,Machine Design,9,lab,1,0,10.0,10
+S099,Machine Design,10,assignment,1,0,8.4,10
+S099,Manufacturing,2,assignment,1,0,9.5,10
+S099,Manufacturing,3,quiz,1,0,13.0,20
+S099,Manufacturing,3,lab,1,0,10.0,10
+S099,Manufacturing,4,assignment,1,0,9.2,10
+S099,Manufacturing,6,assignment,1,0,8.2,10
+S099,Manufacturing,6,quiz,1,0,15.8,20
+S099,Manufacturing,6,lab,1,0,10.0,10
+S099,Manufacturing,8,assignment,1,0,6.3,10
+S099,Manufacturing,8,internal,1,0,23.6,30
+S099,Manufacturing,9,quiz,1,0,15.0,20
+S099,Manufacturing,9,lab,1,0,10.0,10
+S099,Manufacturing,10,assignment,1,0,7.6,10
+S100,DSA,2,assignment,1,1,7.7,10
+S100,DSA,3,quiz,1,0,12.2,20
+S100,DSA,3,lab,0,0,0.0,10
+S100,DSA,4,assignment,1,1,9.8,10
+S100,DSA,6,assignment,1,1,9.0,10
+S100,DSA,6,quiz,1,0,13.1,20
+S100,DSA,6,lab,0,0,0.0,10
+S100,DSA,8,assignment,0,0,0.0,10
+S100,DSA,8,internal,1,0,11.9,30
+S100,DSA,9,quiz,1,0,3.7,20
+S100,DSA,9,lab,1,0,10.0,10
+S100,DSA,10,assignment,0,0,0.0,10
+S100,DBMS,2,assignment,1,1,7.1,10
+S100,DBMS,3,quiz,1,0,13.5,20
+S100,DBMS,3,lab,1,0,10.0,10
+S100,DBMS,4,assignment,0,0,0.0,10
+S100,DBMS,6,assignment,1,0,6.2,10
+S100,DBMS,6,quiz,1,0,12.2,20
+S100,DBMS,6,lab,0,0,0.0,10
+S100,DBMS,8,assignment,0,0,0.0,10
+S100,DBMS,8,internal,1,0,13.0,30
+S100,DBMS,9,quiz,1,0,5.7,20
+S100,DBMS,9,lab,0,0,0.0,10
+S100,DBMS,10,assignment,1,0,9.8,10
+S100,OS,2,assignment,1,1,6.1,10
+S100,OS,3,quiz,1,0,12.4,20
+S100,OS,3,lab,1,0,10.0,10
+S100,OS,4,assignment,1,1,6.5,10
+S100,OS,6,assignment,1,1,7.8,10
+S100,OS,6,quiz,1,0,13.8,20
+S100,OS,6,lab,1,0,10.0,10
+S100,OS,8,assignment,0,0,0.0,10
+S100,OS,8,internal,1,0,12.2,30
+S100,OS,9,quiz,1,0,5.2,20
+S100,OS,9,lab,0,0,0.0,10
+S100,OS,10,assignment,0,0,0.0,10
+S100,CN,2,assignment,1,1,7.8,10
+S100,CN,3,quiz,1,0,13.3,20
+S100,CN,3,lab,0,0,0.0,10
+S100,CN,4,assignment,1,0,7.4,10
+S100,CN,6,assignment,1,0,9.2,10
+S100,CN,6,quiz,1,0,14.2,20
+S100,CN,6,lab,1,0,10.0,10
+S100,CN,8,assignment,0,0,0.0,10
+S100,CN,8,internal,1,0,13.8,30
+S100,CN,9,quiz,1,0,6.3,20
+S100,CN,9,lab,0,0,0.0,10
+S100,CN,10,assignment,0,0,0.0,10
